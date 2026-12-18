@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" width="64" height="48" role="img" aria-label="1910">
+  <ellipse cx="32" cy="24" rx="30" ry="22" fill="#F4E6CC" stroke="#23201D" stroke-width="2.5"/>
+  <ellipse cx="32" cy="24" rx="25.5" ry="18" fill="none" stroke="#23201D" stroke-width="1.2" stroke-dasharray="1.6 2.4"/>
+  <ellipse cx="32" cy="24" rx="20.5" ry="13.5" fill="#FBF6EC" stroke="#9E3B26" stroke-width="1.6"/>
+  <text x="32" y="29.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#23201D" letter-spacing="0.5">1910</text>
+</svg>

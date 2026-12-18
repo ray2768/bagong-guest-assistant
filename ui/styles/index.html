@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴公房子住客助手 · 风格样张</title>
+<style>
+  :root {
+    --bg: #f2f2f3;
+    --panel: #ffffff;
+    --line: #dcdcdf;
+    --ink: #1f2023;
+    --ink-2: #55575d;
+    --ink-3: #75777d;
+    --frame: #2a2b2e;
+    --phone-w: 390;
+    --phone-h: 844;
+    --bezel: 10;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .page { max-width: 1440px; margin: 0 auto; padding: 32px 32px 56px; }
+  header.top { padding: 8px 0 24px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+  header.top h1 { margin: 0 0 6px; font-size: 26px; font-weight: 650; letter-spacing: 0.01em; }
+  header.top p { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+  .row {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .desc { flex: 0 0 300px; position: sticky; top: 24px; }
+  .tag {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 8px;
+    background: var(--ink); color: #fff; font-weight: 700; font-size: 17px;
+    margin-bottom: 12px;
+  }
+  .desc h2 { margin: 0 0 8px; font-size: 21px; font-weight: 650; }
+  .desc p { margin: 0 0 12px; color: var(--ink-2); }
+  .desc ul { margin: 0; padding-left: 18px; color: var(--ink-3); font-size: 13.5px; }
+  .desc li { margin: 2px 0; }
+
+  .phones { flex: 1 1 auto; min-width: 0; display: flex; gap: 32px; flex-wrap: nowrap; }
+  .device { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .device .label { font-size: 13px; color: var(--ink-3); }
+  /* 外框按缩放后的真实尺寸占位，里面的手机按 390 × 844 渲染再整体缩放 */
+  .slot {
+    width: calc((var(--phone-w) + var(--bezel) * 2) * var(--s, 1) * 1px);
+    height: calc((var(--phone-h) + var(--bezel) * 2) * var(--s, 1) * 1px);
+    position: relative;
+  }
+  .phone {
+    position: absolute; left: 0; top: 0;
+    width: calc((var(--phone-w) + var(--bezel) * 2) * 1px);
+    height: calc((var(--phone-h) + var(--bezel) * 2) * 1px);
+    padding: calc(var(--bezel) * 1px);
+    background: var(--frame);
+    border-radius: 54px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 12px 32px rgba(0,0,0,.14);
+    transform: scale(var(--s, 1));
+    transform-origin: 0 0;
+  }
+  .screen {
+    width: calc(var(--phone-w) * 1px);
+    height: calc(var(--phone-h) * 1px);
+    border-radius: 44px;
+    overflow: hidden;
+    background: #e6e6e8;
+    position: relative;
+  }
+  .screen iframe { display: block; width: 100%; height: 100%; border: 0; background: transparent; }
+  .screen .empty {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #8a8b90; font-size: 14px; pointer-events: none;
+  }
+  .open {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 44px; padding: 0 14px;
+    color: var(--ink); text-decoration: none; font-size: 14px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--panel);
+  }
+  .open:hover { border-color: #b9babe; }
+  .open:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+  footer.note { padding-top: 24px; color: var(--ink-3); font-size: 13px; }
+
+  @media (max-width: 860px) {
+    .page { padding: 20px 16px 40px; }
+    .row { flex-direction: column; gap: 16px; }
+    .desc { position: static; flex-basis: auto; }
+    .phones { gap: 16px; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <h1>巴公房子住客助手 · 风格样张</h1>
+    <p>三套内容完全一样，只有视觉不同。选一套，或者说想把哪套的哪一点拿到另一套里。</p>
+  </header>
+
+  <section class="row" data-key="a">
+    <div class="desc">
+      <div class="tag">A</div>
+      <h2>红砖赭黄</h2>
+      <p>白天站在楼下看到的样子，砖红、赭黄、铁黑。</p>
+      <ul>
+        <li>圆形浮雕徽章做小标记</li>
+        <li>高窗形画框装实景照片</li>
+        <li>横向砖带做分隔，问题像小牌子</li>
+      </ul>
+    </div>
+    <div class="phones"></div>
+  </section>
+
+  <section class="row" data-key="b">
+    <div class="desc">
+      <div class="tag">B</div>
+      <h2>茶商旧札</h2>
+      <p>1910 年茶商和旅店的旧纸品，票据、邮戳、索引卡。</p>
+      <ul>
+        <li>钢笔线描的楼 + 「1910 · HANKOW」邮戳</li>
+        <li>回答像旧票据，出处像档案索引卡</li>
+        <li>「转前台」是一只黄铜服务铃</li>
+      </ul>
+    </div>
+    <div class="phones"></div>
+  </section>
+
+  <section class="row" data-key="c">
+    <div class="desc">
+      <div class="tag">C</div>
+      <h2>夜色窗灯</h2>
+      <p>夜里回到酒店，深色背景，高窗透出暖光。</p>
+      <ul>
+        <li>夜景线描：三角街角、亮灯高窗、穹顶</li>
+        <li>深色面板，边缘一圈细暖金线</li>
+        <li>点缀铜绿和少量砖红</li>
+      </ul>
+    </div>
+    <div class="phones"></div>
+  </section>
+
+  <footer class="note">手机框里的页面按 390 × 844 渲染；窗口窄时整体等比缩小。点「单独打开」可以看原尺寸。</footer>
+</div>
+
+<script>
+(function () {
+  var PAGES = [
+    { file: 'home.html', name: '首页' },
+    { file: 'chat.html', name: '对话' }
+  ];
+  var FULL_W = 390 + 20, FULL_H = 844 + 20, GAP = 32;
+
+  document.querySelectorAll('.row').forEach(function (row) {
+    var key = row.getAttribute('data-key');
+    var box = row.querySelector('.phones');
+    PAGES.forEach(function (p) {
+      var url = key + '/' + p.file;
+      var dev = document.createElement('div');
+      dev.className = 'device';
+      dev.innerHTML =
+        '<div class="label">' + key.toUpperCase() + ' · ' + p.name + '</div>' +
+        '<div class="slot"><div class="phone"><div class="screen">' +
+          '<div class="empty">' + url + ' 还没做好</div>' +
+          '<iframe title="' + key.toUpperCase() + ' ' + p.name + '"></iframe>' +
+        '</div></div></div>' +
+        '<a class="open" href="' + url + '" target="_blank" rel="noopener">单独打开 ' + p.file + ' ↗</a>';
+      box.appendChild(dev);
+      var frame = dev.querySelector('iframe');
+      var empty = dev.querySelector('.empty');
+      frame.style.visibility = 'hidden';
+      // 先确认页面存在再装进框里；还没做好就显示占位，每 5 秒再看一次
+      (function check(tries) {
+        fetch(url, { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+          if (r.ok) {
+            frame.addEventListener('load', function () {
+              frame.style.visibility = 'visible';
+              empty.style.display = 'none';
+            }, { once: true });
+            frame.src = url;
+          } else if (tries < 120) {
+            setTimeout(function () { check(tries + 1); }, 5000);
+          }
+        }).catch(function () {
+          if (tries < 120) setTimeout(function () { check(tries + 1); }, 5000);
+        });
+      })(0);
+    });
+  });
+
+  function fit() {
+    var box = document.querySelector('.phones');
+    var avail = box.clientWidth;
+    var s = Math.min(1, (avail - GAP) / (FULL_W * 2));
+    // 高度也别超过窗口太多，方便一眼看完一整行
+    var hCap = (window.innerHeight - 120) / FULL_H;
+    if (window.innerWidth > 860 && hCap > 0.55) s = Math.min(s, Math.max(hCap, 0.55));
+    s = Math.max(0.3, s);
+    document.documentElement.style.setProperty('--s', s.toFixed(4));
+  }
+  fit();
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>

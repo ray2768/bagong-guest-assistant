@@ -1,0 +1,36 @@
+{
+  "version": "fixture-2026-12-18",
+  "entries": [
+    {
+      "id": "P01",
+      "type": "public",
+      "topic": "checkin",
+      "zh": "【测试样例】入住时间 15:00 以后，退房 12:00 以前；前台 24 小时有人，入住需交押金。",
+      "en": "[Test fixture] Check-in from 3:00 pm, check-out by 12:00 noon; the front desk is staffed 24 hours and a deposit is taken at check-in.",
+      "label": { "zh": "酒店官网，2026-12-18 查", "en": "Hotel website, checked 18 Dec 2026" }
+    },
+    {
+      "id": "S01",
+      "type": "sample",
+      "topic": "wifi",
+      "zh": "【测试样例】Wi-Fi 网络名 Bagong-Guest，密码印在房卡套内侧。",
+      "en": "[Test fixture] Wi-Fi network \"Bagong-Guest\"; the password is printed inside the key-card sleeve."
+    },
+    {
+      "id": "H01",
+      "type": "history",
+      "topic": "history",
+      "zh": "【测试样例】巴公房子 1910 年建成。",
+      "en": "[Test fixture] Bagong House was completed in 1910.",
+      "source": { "title": "测试出处一", "url": "https://example.com/h01", "date": "2022-05-18", "publisher": "测试" }
+    },
+    {
+      "id": "H02",
+      "type": "history",
+      "topic": "history",
+      "zh": "【测试样例】2024 年 12 月作为酒店重新开门。",
+      "en": "[Test fixture] Reopened as a hotel in December 2024.",
+      "source": { "title": "测试出处二", "url": "https://example.com/h02", "date": "2024-12-01" }
+    }
+  ]
+}

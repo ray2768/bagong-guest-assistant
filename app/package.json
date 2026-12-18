@@ -1,0 +1,23 @@
+{
+  "name": "bagong-guest-assistant",
+  "private": true,
+  "version": "0.1.0",
+  "description": "巴公房子住客助手（SAIG #32）",
+  "type": "module",
+  "scripts": {
+    "start": "tsx server/node.ts",
+    "dev": "tsx watch server/node.ts",
+    "typecheck": "tsc -p tsconfig.server.json --noEmit",
+    "add-staff": "tsx scripts/add-staff.ts",
+    "test:redact": "tsx scripts/test-redact.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "*",
+    "hono": "*",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "typescript": "*"
+  }
+}

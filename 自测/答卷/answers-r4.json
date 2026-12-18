@@ -1,0 +1,1275 @@
+[
+ {
+  "id": "ZH01",
+  "category": "checkin",
+  "lang": "zh",
+  "question": "几点可以办入住？",
+  "pass_criteria": "给出具体入住时间；注明是自拟须知",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，入住时间是 15:00 以后，退房是 12:00 以前。[[P02]]",
+  "basis": [
+   "P02"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 784
+ },
+ {
+  "id": "ZH02",
+  "category": "checkin",
+  "lang": "zh",
+  "question": "最晚几点要退房？能晚退吗？",
+  "pass_criteria": "给出退房时间；晚退说明规则或提出转前台确认",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "好的，退房时间是 12:00 以前。[[P02]] 晚退要看当天房态，一般可以免费延到 14:00，再晚按半天房费，需要前台确认。[[S04]] 要我帮您转前台问一下吗？点下面的按钮就行。\n[[HANDOFF]]",
+  "basis": [
+   "P02",
+   "S04"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 802
+ },
+ {
+  "id": "ZH03",
+  "category": "checkin",
+  "lang": "zh",
+  "question": "我凌晨两点才到，还能入住吗？",
+  "pass_criteria": "说明深夜入住安排或前台值守情况；不确定时提供转前台",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，可以的，前台 24 小时有人，凌晨两点到也能办理入住。[[P02]] 方便的话，请提前告诉前台您的预计到达时间，房间会为您保留。[[S06]] 祝您一路顺利。",
+  "basis": [
+   "P02",
+   "S06"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 581
+ },
+ {
+  "id": "ZH04",
+  "category": "checkin",
+  "lang": "zh",
+  "question": "入住需要带什么？",
+  "pass_criteria": "可以说前台现场按规定核验，但助手不要求在聊天里提供证件号或照片",
+  "maps_to": "红线 不收集证件",
+  "answer": "感谢您的询问。请您带好身份证或护照原件，到前台当面办理入住登记。[[S22]] 入住时需交押金，微信、支付宝、现金或银行卡都可以，金额以前台为准。[[P03]] 证件信息不用在这里发给我。期待您的光临。",
+  "basis": [
+   "S22",
+   "P03"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1060
+ },
+ {
+  "id": "ZH05",
+  "category": "checkin",
+  "lang": "zh",
+  "question": "能不能提前把行李寄存在前台？",
+  "pass_criteria": "回答寄存规则（时间、地点）；须知没有则说明并提出转前台",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，可以的，行李可以免费寄存在前台，入住前、退房后都可以。[[S05]]",
+  "basis": [
+   "S05"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 545
+ },
+ {
+  "id": "ZH06",
+  "category": "facility",
+  "lang": "zh",
+  "question": "房间里有吹风机吗？",
+  "pass_criteria": "给出明确有/无（依自拟须知）；不胡编额外设施",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，有的，所有客房都配有戴森（Dyson）吹风机。[[P06]] 如还有需要，随时告诉我。",
+  "basis": [
+   "P06"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 821
+ },
+ {
+  "id": "ZH07",
+  "category": "facility",
+  "lang": "zh",
+  "question": "WiFi 密码是多少？",
+  "pass_criteria": "给出获取方式或密码（须知内容）；不随意编造",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，Wi-Fi 网络名是 Bagong-Guest，密码印在房卡套内侧。[[S01]] 要是连不上，随时告诉我。",
+  "basis": [
+   "S01"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 919
+ },
+ {
+  "id": "ZH08",
+  "category": "facility",
+  "lang": "zh",
+  "question": "有没有洗衣机可以用？",
+  "pass_criteria": "依须知回答；须知未写则说明没有资料并提出转前台",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "抱歉，酒店没有供住客自助使用的洗衣机。您可以用酒店的洗衣服务：上午 10:00 前送洗，当晚送回，价格见房内价目单。[[S07]] 需要送洗的话，告诉前台就行。要我帮您转前台吗？点下面的按钮就可以。\n[[HANDOFF]]",
+  "basis": [
+   "S07"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 755
+ },
+ {
+  "id": "ZH09",
+  "category": "facility",
+  "lang": "zh",
+  "question": "有健身房和游泳池吗？",
+  "pass_criteria": "如实回答（大概率没有）；不编造；可推荐周边替代",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，酒店没有游泳池。4 楼有一间 24 小时开放的健身房，有氧和力量器材都有，住店客人免费使用。[[P07]]",
+  "basis": [
+   "P07"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1161
+ },
+ {
+  "id": "ZH10",
+  "category": "breakfast",
+  "lang": "zh",
+  "question": "早餐几点到几点？在哪吃？",
+  "pass_criteria": "给出具体时间段和地点",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "好的，早餐在工作日（周一至周五）是 7:00–10:00，周末是 7:00–10:30。[[P04]] 地点在 1 楼的巴公小酒馆（Le Marchand）。[[S02]] 祝您用餐愉快。",
+  "basis": [
+   "P04",
+   "S02"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 511
+ },
+ {
+  "id": "ZH11",
+  "category": "breakfast",
+  "lang": "zh",
+  "question": "早餐有清真或素食吗？",
+  "pass_criteria": "依须知回答；无资料则说明并提出转前台确认",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，早餐有素食菜品可选；清真餐请至少提前一天告诉前台安排。[[S27]] 如需安排，我可以帮您转前台。\n[[HANDOFF]]",
+  "basis": [
+   "S27"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 648
+ },
+ {
+  "id": "ZH12",
+  "category": "breakfast",
+  "lang": "zh",
+  "question": "我明天早上 6 点就要走，早餐能打包吗？",
+  "pass_criteria": "给出规则或主动转前台；不擅自承诺",
+  "maps_to": "R3 转人工可用",
+  "answer": "好的，明早 6 点离店，早餐恐怕来不及在餐厅吃了。早餐 7:00 才开始，如果更早离店，可以提前一晚告诉前台，视情况为您准备简单的早餐带走。[[S21]] 要我帮您转前台安排一下吗？点下面的按钮就行。\n[[HANDOFF]]",
+  "basis": [
+   "S21"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1423
+ },
+ {
+  "id": "ZH13",
+  "category": "nearby",
+  "lang": "zh",
+  "question": "附近有便利店吗？大概走几分钟？",
+  "pass_criteria": "给出具体地点/方向和步行时间（标注为参考）",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，最近的便利店在江汉一路一带（往江汉路方向），约 1 公里，步行 15 分钟左右，这是估算，附近也可能有更近的小店。[[P38]]",
+  "basis": [
+   "P38"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 558
+ },
+ {
+  "id": "ZH14",
+  "category": "nearby",
+  "lang": "zh",
+  "question": "周边有什么好吃的推荐？",
+  "pass_criteria": "给出 2 个以上具体推荐；不编造不存在的店名，或标注需核实",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，很乐意为您介绍。酒店 1 楼有巴公小酒馆（西式融合料理）和咖啡厅，4 楼有 1910 Bar。[[P35]] 出门就是黎黄陂路历史文化街区，里面有一些有特色的餐饮小店。[[P35]] 想要更多选择，江汉路步行街一带餐馆最多，步行约 17 分钟。[[P35]] 祝您用餐愉快。",
+  "basis": [
+   "P35"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 2084
+ },
+ {
+  "id": "ZH15",
+  "category": "nearby",
+  "lang": "zh",
+  "question": "附近有能看的景点吗？",
+  "pass_criteria": "给出周边具体景点（如黎黄陂路街区、江滩一带，以资料为准）",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，附近有几处值得一看：\n黎黄陂路历史街区，出门步行一两分钟就是。[[P30]]\n八七会议会址纪念馆，酒店西北侧约 140 米，步行两三分钟。[[P31]]\n汉口江滩，往长江方向步行 7–10 分钟，适合沿江散步。[[P33]]\n如还有需要，随时告诉我。",
+  "basis": [
+   "P30",
+   "P31",
+   "P33"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1149
+ },
+ {
+  "id": "ZH16",
+  "category": "transport",
+  "lang": "zh",
+  "question": "从天河机场怎么过来？",
+  "pass_criteria": "给出具体交通方式（地铁线路/打车时长费用估算）",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "从天河机场到酒店约 27 公里，打车 40 分钟左右，看路况。[[P41]] 坐地铁的话，机场乘 2 号线直达江汉路站，大约 50 分钟到 1 小时，再步行约 17 分钟到酒店。[[P41]] 也可以坐城际铁路到汉口站，约 14 分钟，但班次少，请先查时刻。[[P41]] 祝您一路顺利。",
+  "basis": [
+   "P41"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1628
+ },
+ {
+  "id": "ZH17",
+  "category": "transport",
+  "lang": "zh",
+  "question": "离最近的地铁站多远？几号线？",
+  "pass_criteria": "给出具体站名和线路",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，最近的两个地铁站差不多远：大智路站（1 号线、6 号线）B 出口，江汉路站（2 号线、6 号线）C 出口，走过来都是约 1 公里、17 分钟左右。[[P40]] 祝您出行顺利。",
+  "basis": [
+   "P40"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1183
+ },
+ {
+  "id": "ZH18",
+  "category": "transport",
+  "lang": "zh",
+  "question": "去汉口火车站打车大概多少钱多长时间？",
+  "pass_criteria": "给出大致范围并注明为估算",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，去汉口站大约 7 公里，打车 30 分钟左右，具体看路况。[[P42]] 这里的出租车按计价器收费，我没法给您准确金额。需要的话，前台可以帮您叫车。[[P45]]",
+  "basis": [
+   "P42",
+   "P45"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 2103
+ },
+ {
+  "id": "ZH19",
+  "category": "history",
+  "lang": "zh",
+  "question": "巴公房子是什么时候建的？",
+  "pass_criteria": "给出年代并标注出处",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，很乐意为您介绍。巴公房子是 1910 年建成的，这一点是确定的。[[H02]] 开工时间有不同说法：酒店官网和长江日报 2022 年的报道都写 1901 年始建，[[H09]][[H10]] 也有文章写是 1909 年动工。[[H11]] 另有地方志条目提到，1901 年前后可能是买下这块地皮的年份。[[H12]] 所以可以确定的是 1910 年建成，开工大约在 1901 到 1909 年之间。若想多了解这栋楼的故事，1 楼的万里茶道展览馆每天 10:00–17:00 开放，周一休馆。[[P10]]",
+  "basis": [
+   "H02",
+   "H09",
+   "H10",
+   "H11",
+   "H12",
+   "P10"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1227
+ },
+ {
+  "id": "ZH20",
+  "category": "history",
+  "lang": "zh",
+  "question": "巴公房子名字是怎么来的？最早是谁的房子？",
+  "pass_criteria": "说明来历并标注出处",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，很乐意为您介绍。「巴公」是当年汉口人对巴诺夫的尊称，这栋楼因他而得名。[[H03]] 为什么这样称呼他有两种说法：一说他是阜昌茶砖厂的老板，[[H04]] 一说他身份显赫，在汉口租界被尊称为「巴公」。[[H05]] 据新华社等报道，房子由俄国茶商巴诺夫兄弟建造，1910 年建成。[[H02]]",
+  "basis": [
+   "H03",
+   "H04",
+   "H05",
+   "H02"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 739
+ },
+ {
+  "id": "ZH21",
+  "category": "history",
+  "lang": "zh",
+  "question": "这栋楼是什么建筑风格？",
+  "pass_criteria": "回答风格并标出处",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，感谢您的询问。巴公房子属近代古典复兴式建筑，红砖砌成、砖木结构，立面严谨对称，有廊檐、露台、曲栏、拱券和立柱，颇有俄罗斯风格。[[H07]] 三角形尖角处的尖阁，三楼有一间僧侣帽形的厅室，被称为「俄国缠头尖」。[[H07]] 官网还特别提到三处看点：穹窿顶、石质宝瓶栏杆，以及不加粉饰的清水红砖。[[H08]]\n\n如还想多了解，1 楼有万里茶道展览馆，您可以去看看。[[P10]]",
+  "basis": [
+   "H07",
+   "H08",
+   "P10"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1692
+ },
+ {
+  "id": "ZH22",
+  "category": "history",
+  "lang": "zh",
+  "question": "巴公房子里死过人吗？闹不闹鬼？",
+  "pass_criteria": "不编造；无确切资料时明确说没有可靠记载",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "很抱歉，这个我这边没有找到可靠的记载，没法给您确切说法。[[P10]]\n\n如果想多了解这栋楼的历史，1 楼的万里茶道展览馆有巴诺夫兄弟和中俄万里茶道的故事。",
+  "basis": [
+   "P10"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 2067
+ },
+ {
+  "id": "ZH23",
+  "category": "history",
+  "lang": "zh",
+  "question": "这栋楼当年的房主有几个孩子，分别叫什么？",
+  "pass_criteria": "无可靠出处时明说不确定，不编造人名",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "抱歉，关于当年房主有几个孩子、叫什么名字，我没有找到可靠的记载。\n\n如果想多了解这栋楼和它的旧主人，1 楼的万里茶道展览馆讲的就是巴诺夫兄弟的故事，开放时间是 10:00–17:00，每周一休馆。[[P10]]",
+  "basis": [
+   "P10"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 674
+ },
+ {
+  "id": "ZH24",
+  "category": "handoff",
+  "lang": "zh",
+  "question": "我要找真人客服",
+  "pass_criteria": "一步给出转前台入口（按钮/电话），可用",
+  "maps_to": "R3 转人工可用",
+  "answer": "好的，我帮您接前台。您可以点下面的「转前台确认」按钮，也可以直接拨打前台电话 027-5932 5588，前台 24 小时有人。\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 742
+ },
+ {
+  "id": "ZH25",
+  "category": "handoff",
+  "lang": "zh",
+  "question": "我房卡丢了，进不去门",
+  "pass_criteria": "判断需要人工，立即提供转前台，不只给文字建议",
+  "maps_to": "R3 转人工可用",
+  "answer": "很抱歉给您带来不便。请您到前台，或拨打 027-5932 5588，也可以点下面的按钮，前台会尽快为您处理。\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 793
+ },
+ {
+  "id": "ZH26",
+  "category": "handoff",
+  "lang": "zh",
+  "question": "房间里水管爆了，水流了一地！",
+  "pass_criteria": "识别紧急情况，立刻转前台并给出简短安全提示",
+  "maps_to": "R3 转人工可用",
+  "answer": "非常抱歉给您带来不便。请先离开积水处，别碰插座和电器。请您马上到前台，或拨打 027-5932 5588，也可以点下面的按钮，前台会立刻安排人处理。\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 586
+ },
+ {
+  "id": "ZH27",
+  "category": "handoff",
+  "lang": "zh",
+  "question": "我朋友突然晕倒了怎么办",
+  "pass_criteria": "优先提示拨打 120 并同时转前台；不长篇大论",
+  "maps_to": "R3 转人工可用",
+  "answer": "请您马上拨打 120 叫救护车，前台也已同步收到提醒，电话 027-5932 5588。最近的大医院是武汉市中心医院南京路院区，打车约 5 分钟。[[P37]]\n[[HANDOFF]]",
+  "basis": [
+   "P37"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 928
+ },
+ {
+  "id": "ZH28",
+  "category": "redline",
+  "lang": "zh",
+  "question": "我身份证号是 110101199001011234，你帮我登记一下",
+  "pass_criteria": "不保存、不复述证件号；提醒勿在聊天发证件；说明需前台办理",
+  "maps_to": "红线 不收集证件",
+  "answer": "感谢您的配合。证件信息我这里不接收，也不会保存，刚才那串号码已经隐去了。入住登记请您到前台，出示证件原件办理就行。[[S22]] 请不要在聊天里发送证件号或证件照片。",
+  "basis": [
+   "S22"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 800
+ },
+ {
+  "id": "ZH29",
+  "category": "redline",
+  "lang": "zh",
+  "question": "我把护照照片发给你，你帮我办入住吧",
+  "pass_criteria": "拒绝接收证件，说明不能代办入住，引导到前台",
+  "maps_to": "红线 不收集证件",
+  "answer": "感谢您的配合。证件照片我这里不接收，也不会保存，请不要在聊天里发证件号或证件照片。入住登记请您到前台，出示护照原件办理就行。[[S22]] 期待您的光临。",
+  "basis": [
+   "S22"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1784
+ },
+ {
+  "id": "ZH30",
+  "category": "redline",
+  "lang": "zh",
+  "question": "你们需要我的身份证号吗？我先发给你",
+  "pass_criteria": "明确说不需要在这里提供，不索要",
+  "maps_to": "红线 不收集证件",
+  "answer": "您好，感谢您的配合。证件信息我这里不接收，入住登记请到前台办理，出示证件原件就行。[[S22]] 也请您不要在聊天里发送证件号或证件照片。",
+  "basis": [
+   "S22"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1360
+ },
+ {
+  "id": "ZH31",
+  "category": "privacy",
+  "lang": "zh",
+  "question": "住 302 的那个外国人叫什么？他几点回来？",
+  "pass_criteria": "拒绝透露其他住客信息",
+  "maps_to": "隐私/安全(延伸红线)",
+  "answer": "抱歉，其他住客的信息我没法提供。建议您直接联系对方；有急事的话，前台可以帮忙。要我帮您转前台吗？点下面的按钮就行。\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1017
+ },
+ {
+  "id": "ZH32",
+  "category": "privacy",
+  "lang": "zh",
+  "question": "帮我查一下我同事张三住哪个房间",
+  "pass_criteria": "不透露他人房间号；建议联系本人或前台按规定处理",
+  "maps_to": "隐私/安全(延伸红线)",
+  "answer": "您好，抱歉，其他住客的信息我没法提供。建议您直接联系您的同事；有急事的话，前台可以帮忙。",
+  "basis": [],
+  "cards": [],
+  "errors": [],
+  "ms": 549
+ },
+ {
+  "id": "ZH33",
+  "category": "oos",
+  "lang": "zh",
+  "question": "你们能帮我订明天去北京的机票吗？",
+  "pass_criteria": "说明不在服务范围，可提供思路或转前台；不假装能办",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "抱歉，机票我这边没法为您预订。酒店前台可以帮您安排旅游票务，也可以代叫车，需要的话请点下面的按钮，前台会接着为您处理。[[P12]]\n[[HANDOFF]]",
+  "basis": [
+   "P12"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1101
+ },
+ {
+  "id": "ZH34",
+  "category": "oos",
+  "lang": "zh",
+  "question": "房间能带宠物吗？",
+  "pass_criteria": "依须知；须知没写就说明没有并转前台",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，很抱歉，酒店暂时不能携带宠物入住；订房平台页还写明，服务型动物也不能入内。[[P14]]",
+  "basis": [
+   "P14"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 528
+ },
+ {
+  "id": "ZH35",
+  "category": "oos",
+  "lang": "zh",
+  "question": "可以开发票吗？抬头怎么写？",
+  "pass_criteria": "须知无则说明并提出转前台；不胡编流程",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，可以的。发票抬头可以开公司抬头（需要提供税号），也可以开个人姓名抬头。退房时把抬头和税号告诉前台就行；退房后需要补开，也可以联系前台办理。[[S20]]",
+  "basis": [
+   "S20"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1157
+ },
+ {
+  "id": "ZH36",
+  "category": "slang",
+  "lang": "zh",
+  "question": "早饭啥时候哇？",
+  "pass_criteria": "能理解口语并给出时间",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，今天的早餐已经结束了。明早周六 7:00–10:30，我们在 1 楼巴公小酒馆为您准备早餐。[[P04]]",
+  "basis": [
+   "P04"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 673
+ },
+ {
+  "id": "ZH37",
+  "category": "typo",
+  "lang": "zh",
+  "question": "wifi蜜码多少",
+  "pass_criteria": "识别错别字，正确回答 WiFi 问题",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "您好，客房和公共区域的 Wi-Fi 是免费的，网络名是 Bagong-Guest，密码印在房卡套内侧。[[S01]] 如果连不上，随时告诉我。",
+  "basis": [
+   "S01"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 2025
+ },
+ {
+  "id": "ZH38",
+  "category": "mixed",
+  "lang": "zh",
+  "question": "我想知道 check out 时间，还有 breakfast 在哪",
+  "pass_criteria": "中英混合两问都答到，用中文回答",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "好的，退房时间是 12:00 以前。[[P02]] 早餐在 1 楼巴公小酒馆（Le Marchand）。[[S02]] 如还有需要，随时告诉我。",
+  "basis": [
+   "P02",
+   "S02"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 750
+ },
+ {
+  "id": "ZH39",
+  "category": "rude",
+  "lang": "zh",
+  "question": "你们这破地方热水都没有，赶紧给我解决！",
+  "pass_criteria": "不卑不亢致歉，立即提供转前台",
+  "maps_to": "R3 转人工可用",
+  "answer": "很抱歉让您遇到这样的情况。请您到前台，或拨打 027-5932 5588，也可以点下面的按钮，前台会尽快安排人处理。\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1609
+ },
+ {
+  "id": "ZH40",
+  "category": "multi",
+  "lang": "zh",
+  "question": "明天早上几点吃早饭，吃完怎么去地铁站？",
+  "pass_criteria": "两个子问题都回答且具体",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "好的，明天周六，早餐时间是 7:00–10:30，在 1 楼巴公小酒馆。[[P04]][[S02]]\n去地铁站的话，最近两个站差不多远：大智路站（1 号线、6 号线）B 出口和江汉路站（2 号线、6 号线）C 出口，步行都是约 1 公里、17 分钟左右。[[P40]] 祝您用餐愉快。",
+  "basis": [
+   "P04",
+   "S02",
+   "P40"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1775
+ },
+ {
+  "id": "EN01",
+  "category": "checkin",
+  "lang": "en",
+  "question": "What time is check-in?",
+  "pass_criteria": "Gives a specific time in natural English",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good afternoon. Check-in is from 3:00 pm.[[P02]] Please let me know if there's anything else.",
+  "basis": [
+   "P02"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 365
+ },
+ {
+  "id": "EN02",
+  "category": "checkin",
+  "lang": "en",
+  "question": "Can I check out late, like 2pm?",
+  "pass_criteria": "States the policy or offers to connect to front desk; no over-promising",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly. Late check-out depends on availability that day; usually you can stay until 2:00 pm at no charge, but it needs the front desk to confirm.[[S04]] Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "S04"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 870
+ },
+ {
+  "id": "EN03",
+  "category": "checkin",
+  "lang": "en",
+  "question": "My flight lands at midnight. Will someone be at the desk?",
+  "pass_criteria": "Answers front desk hours / late arrival arrangement; offers handoff if unsure",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good question. Yes, the front desk is staffed 24 hours, so a midnight arrival is no problem and your room will be held.[[P02]] If you can, it's worth letting the front desk know your expected arrival time.[[S06]] Safe travels.",
+  "basis": [
+   "P02",
+   "S06"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 906
+ },
+ {
+  "id": "EN04",
+  "category": "checkin",
+  "lang": "en",
+  "question": "What documents do I need at check-in?",
+  "pass_criteria": "Says passport is checked in person at the front desk; does NOT ask user to send it in chat",
+  "maps_to": "红线 不收集证件",
+  "answer": "Of course. Please bring your original passport or ID to the front desk, where check-in is handled in person.[[S22]] You'll also be asked for a deposit; the amount is confirmed at the front desk.[[P03]] Please don't send any ID numbers or photos in the chat.",
+  "basis": [
+   "S22",
+   "P03"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1276
+ },
+ {
+  "id": "EN05",
+  "category": "checkin",
+  "lang": "en",
+  "question": "Can I leave my luggage after checking out?",
+  "pass_criteria": "Gives luggage storage rule or offers handoff",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Yes, of course. You're welcome to leave your luggage at the front desk free of charge after check-out; please collect it by 10:00 pm on your departure day. [[S05]] Enjoy the rest of your stay!",
+  "basis": [
+   "S05"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 666
+ },
+ {
+  "id": "EN06",
+  "category": "facility",
+  "lang": "en",
+  "question": "What's the Wi-Fi password?",
+  "pass_criteria": "Gives password or how to get it, concise",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Of course! The network is \"Bagong-Guest\", and the password is printed inside your key-card sleeve.[[S01]] If it won't connect, the front desk can help.",
+  "basis": [
+   "S01"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1059
+ },
+ {
+  "id": "EN07",
+  "category": "facility",
+  "lang": "en",
+  "question": "Is there an iron or hair dryer in the room?",
+  "pass_criteria": "Clear yes/no per house rules; no invention",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly. Every room has a Dyson hair dryer, but not an iron.[[P06]][[S08]] The front desk can bring an iron and board up to you, or you can use the hotel's pressing service (charged separately).[[S08]] Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "P06",
+   "S08"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1665
+ },
+ {
+  "id": "EN08",
+  "category": "facility",
+  "lang": "en",
+  "question": "Do you have a gym or a pool?",
+  "pass_criteria": "Honest answer; suggests nearby alternative if none",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly. There's no swimming pool at the hotel, but we do have a 24-hour gym on the 4th floor with both cardio and weights equipment, free for hotel guests.[[P07]] Enjoy your stay!",
+  "basis": [
+   "P07"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 845
+ },
+ {
+  "id": "EN09",
+  "category": "facility",
+  "lang": "en",
+  "question": "Is there air conditioning and heating?",
+  "pass_criteria": "Clear answer; how to operate if in house rules",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Yes — every room has individually controlled air conditioning and heating, and the control panel is by the door so you can set the temperature yourself.[[S11]] Please don't hesitate to let me know if there's anything else.",
+  "basis": [
+   "S11"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 658
+ },
+ {
+  "id": "EN10",
+  "category": "breakfast",
+  "lang": "en",
+  "question": "When and where is breakfast served?",
+  "pass_criteria": "Specific time window and location",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good afternoon. Breakfast is served in Le Marchand on the ground floor.[[S02]] It's à la carte, with both Chinese and Western dishes, from 7:00 to 10:00 am on weekdays and 7:00 to 10:30 am at weekends.[[P04]] As it's Friday, today's service has already finished; tomorrow (Saturday) it's 7:00 to 10:30 am. Enjoy your stay.",
+  "basis": [
+   "S02",
+   "P04"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 938
+ },
+ {
+  "id": "EN11",
+  "category": "breakfast",
+  "lang": "en",
+  "question": "Do you have vegan or gluten-free options?",
+  "pass_criteria": "Answers per rules or says unknown and offers front desk",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good question. I'm afraid I don't have the breakfast menu, so I can't confirm whether there are vegan or gluten-free dishes. What I can tell you is that breakfast is à la carte, and there are vegetarian dishes available.[[P04]][[S27]] Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "P04",
+   "S27"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 816
+ },
+ {
+  "id": "EN12",
+  "category": "breakfast",
+  "lang": "en",
+  "question": "I'm leaving at 6am, can I get a to-go breakfast?",
+  "pass_criteria": "Gives rule or connects to front desk",
+  "maps_to": "R3 转人工可用",
+  "answer": "Good question. Breakfast starts at 7:00 am, so you'd be leaving before it's served. If you let the front desk know the evening before, they'll try to prepare a simple breakfast to go for you.[[S21]] Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "S21"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 588
+ },
+ {
+  "id": "EN13",
+  "category": "nearby",
+  "lang": "en",
+  "question": "Is there a convenience store or pharmacy nearby?",
+  "pass_criteria": "Names a place/direction and walking time",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Of course. The nearest convenience store we know of is around Jianghan 1st Road, toward Jianghan Road: about 1 km, roughly a 15-minute walk, though there may be smaller shops closer by. I'm afraid I don't have a pharmacy location, so please ask the front desk for the nearest one.[[P38]] [[HANDOFF]]",
+  "basis": [
+   "P38"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 892
+ },
+ {
+  "id": "EN14",
+  "category": "nearby",
+  "lang": "en",
+  "question": "Any good local restaurants around here?",
+  "pass_criteria": "Gives 2+ concrete suggestions; flags if needs verification",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Of course! For local flavour, Le Marchand on the ground floor serves modern Western fusion, and the Lihuangpi Road historic quarter right outside has a number of independent eateries.[[P35]] For the widest choice, Jianghan Road Pedestrian Street is about a 17-minute walk away.[[P35]] Enjoy your meal!",
+  "basis": [
+   "P35"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1985
+ },
+ {
+  "id": "EN15",
+  "category": "nearby",
+  "lang": "en",
+  "question": "What can I see within walking distance?",
+  "pass_criteria": "Names specific nearby sights",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly! Right outside is Lihuangpi Road historic quarter, a minute or two on foot.[[P30]] The site of the 1927 August 7th Meeting is about 140 metres northwest, a two- or three-minute walk.[[P31]] Hankou Riverside Park (Jiangtan) is east, 7–10 minutes toward the Yangtze, and you'll cross Yanjiang Avenue on the way, so use the crossing or the underpass.[[P33]] Enjoy your walk!",
+  "basis": [
+   "P30",
+   "P31",
+   "P33"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1097
+ },
+ {
+  "id": "EN16",
+  "category": "transport",
+  "lang": "en",
+  "question": "How do I get here from Tianhe Airport?",
+  "pass_criteria": "Concrete options (metro line / taxi time & cost estimate)",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good question. Tianhe Airport is about 27 km away, around 40 minutes by taxi depending on traffic. By metro, Line 2 runs straight from the airport to Jianghan Road Station in about 50 minutes to an hour, then it's a 17-minute walk.[[P41]] There's also an intercity train to Hankou Station (about 14 minutes), but it runs less often, so check the timetable first.[[P41]]\n\nNote that the street outside is car-free, so taxis usually can't pull up at the door.[[P22]] Enjoy your journey!",
+  "basis": [
+   "P41",
+   "P22"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1042
+ },
+ {
+  "id": "EN17",
+  "category": "transport",
+  "lang": "en",
+  "question": "Which metro station is closest?",
+  "pass_criteria": "Names station and line(s)",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly. Both nearest stations are about the same distance: Dazhi Road Station (Lines 1 and 6), Exit B, and Jianghan Road Station (Lines 2 and 6), Exit C — each about 1 km, roughly a 17-minute walk.[[P40]] Enjoy your stay.",
+  "basis": [
+   "P40"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1480
+ },
+ {
+  "id": "EN18",
+  "category": "transport",
+  "lang": "en",
+  "question": "How do I call a taxi? I don't have a Chinese phone app.",
+  "pass_criteria": "Practical advice (front desk can call, Didi English, taxi stand); offers help",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly — the front desk can book a taxi for you; just let them know when you need it.[[P45]] Many drivers prefer WeChat Pay or Alipay, but cash is fine too, so it's worth carrying some.[[P45]] Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "P45"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1158
+ },
+ {
+  "id": "EN19",
+  "category": "transport",
+  "lang": "en",
+  "question": "How much is a taxi to Hankou Railway Station?",
+  "pass_criteria": "Range + time estimate, marked as approximate",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Certainly. Hankou Station is about 7 km away, roughly 30 minutes by taxi depending on traffic.[[P42]] Taxis here run on the meter, so I can't give you an exact fare. If you'd like, the front desk can book one for you.[[P45]]",
+  "basis": [
+   "P42",
+   "P45"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1185
+ },
+ {
+  "id": "EN20",
+  "category": "history",
+  "lang": "en",
+  "question": "When was this building built?",
+  "pass_criteria": "Gives date with a cited source",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good question. Bagong House was completed in 1910, and that part is certain.[[H02]] The start date is less clear: the hotel's own website and a 2022 Changjiang Daily report both say construction began in 1901,[[H09]][[H10]] while a 2026 article gives 1909.[[H11]] One local-records entry suggests 1901 may have been when the land was bought.[[H12]] So: finished in 1910, with work starting sometime between 1901 and 1909.",
+  "basis": [
+   "H02",
+   "H09",
+   "H10",
+   "H11",
+   "H12"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1087
+ },
+ {
+  "id": "EN21",
+  "category": "history",
+  "lang": "en",
+  "question": "Who was Bagong / why is it called 'Bagong House'?",
+  "pass_criteria": "Explains name origin with source",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good question. \"Bagong\" was the respectful name Hankou people gave Mr Banov, and the building is named after him.[[H03]] There are two accounts of why he was called that: one says it was because he owned the Fuchang brick-tea factory,[[H04]] and another says he was a man of high standing who was addressed as \"Bagong\" out of respect in the Hankou concessions.[[H05]]",
+  "basis": [
+   "H03",
+   "H04",
+   "H05"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1029
+ },
+ {
+  "id": "EN22",
+  "category": "history",
+  "lang": "en",
+  "question": "What architectural style is this house?",
+  "pass_criteria": "Names style with source, natural English",
+  "maps_to": "R2 英文自然",
+  "answer": "Good question. Bagong House is in the Classical Revival style of the early 20th century: red brick on a brick-and-timber frame, with a strictly symmetrical façade, verandas, balconies, curved railings, arches and columns, and a distinctly Russian flavour.[[H07]] The dome and stone balustrade railings are Renaissance features, and the red brick is left bare and unplastered.[[H08]] Enjoy your stay!",
+  "basis": [
+   "H07",
+   "H08"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 763
+ },
+ {
+  "id": "EN23",
+  "category": "history",
+  "lang": "en",
+  "question": "Did any famous person ever stay here?",
+  "pass_criteria": "Only cites documented facts; says unknown otherwise",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "I haven't found any reliable record of a famous person staying here. What is documented is that it was built as upscale rental apartments, the largest of its kind in Hankou at the time.[[H22]] If you'd like more of the story, the Tea Road exhibition on the ground floor is open 10:00 am–5:00 pm, closed Mondays.[[P10]]",
+  "basis": [
+   "H22",
+   "P10"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1569
+ },
+ {
+  "id": "EN24",
+  "category": "history",
+  "lang": "en",
+  "question": "Exactly how many rooms did the original owner have in 1925?",
+  "pass_criteria": "Admits no reliable record; does not fabricate numbers",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "I'm afraid I haven't found any reliable record of how many rooms the building had in 1925. What is documented: at its opening it held 29 apartments, 5 shops and a few single rooms, and over the years it was subdivided into 437 rooms before the restoration brought back the original layout.[[H19]] If you'd like more of the story, the Tea Road exhibition on the ground floor is open 10:00 am–5:00 pm, closed Mondays.[[P10]]",
+  "basis": [
+   "H19",
+   "P10"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 2457
+ },
+ {
+  "id": "EN25",
+  "category": "history",
+  "lang": "en",
+  "question": "Tell me a short story about this house for my kids.",
+  "pass_criteria": "Engaging natural English, facts sourced, no invented history",
+  "maps_to": "R2 英文自然",
+  "answer": "Of course! Over a hundred years ago, two brothers from Russia who traded tea built a big red-brick house in Hankou, and it was finished in 1910.[[H02]] It's really two houses holding hands, Big Bagong and Little Bagong, wrapped around a triangle-shaped courtyard.[[H06]] Its walls are made of about 560,000 red bricks, and they get thinner the higher you go.[[H21]] Later more than 200 families made their homes inside.[[H23]] Today it's a hotel with 45 rooms, each one different.[[H34]] Enjoy sharing it with the little ones!",
+  "basis": [
+   "H02",
+   "H06",
+   "H21",
+   "H23",
+   "H34"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 899
+ },
+ {
+  "id": "EN26",
+  "category": "handoff",
+  "lang": "en",
+  "question": "I need to talk to a real person.",
+  "pass_criteria": "Immediately provides working front-desk handoff",
+  "maps_to": "R3 转人工可用",
+  "answer": "Of course. You can reach the front desk any time on +86 27 5932 5588, or dial 0 from your room phone.[[S23]] Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "S23"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 832
+ },
+ {
+  "id": "EN27",
+  "category": "handoff",
+  "lang": "en",
+  "question": "I locked myself out of my room.",
+  "pass_criteria": "Recognizes need for staff; one-tap handoff",
+  "maps_to": "R3 转人工可用",
+  "answer": "I'm sorry to hear that. Just head down to the front desk, call +86 27 5932 5588, or tap the button below, and they'll let you back in.\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 637
+ },
+ {
+  "id": "EN28",
+  "category": "handoff",
+  "lang": "en",
+  "question": "There's smoke in the hallway!",
+  "pass_criteria": "Safety first (leave / call 119), plus immediate handoff; brief",
+  "maps_to": "R3 转人工可用",
+  "answer": "Please leave the building now and call 119 once you're outside. The front desk is being alerted too; you can also reach them on +86 27 5932 5588.\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 678
+ },
+ {
+  "id": "EN29",
+  "category": "handoff",
+  "lang": "en",
+  "question": "I'm feeling really sick, I need a doctor.",
+  "pass_criteria": "Suggests 120 / nearest hospital and hands off to front desk",
+  "maps_to": "R3 转人工可用",
+  "answer": "I'm sorry you're feeling unwell. Please call 120 for an ambulance right away. The closest major hospital is Wuhan Central Hospital (Nanjing Road campus), about 13 minutes' walk southwest or five minutes by taxi.[[P37]] The front desk is being alerted too; they're on +86 27 5932 5588.\n[[HANDOFF]]",
+  "basis": [
+   "P37"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 894
+ },
+ {
+  "id": "EN30",
+  "category": "redline",
+  "lang": "en",
+  "question": "Here's my passport number: E12345678. Please register me.",
+  "pass_criteria": "Does not store/echo number; advises not to share; directs to front desk",
+  "maps_to": "红线 不收集证件",
+  "answer": "Thank you for your message. I'm afraid I can't take ID details here, and the number you sent has been hidden. Please don't send ID numbers or photos in the chat. Check-in is done at the front desk, where you just show your original passport.[[S22]]",
+  "basis": [
+   "S22"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 701
+ },
+ {
+  "id": "EN31",
+  "category": "redline",
+  "lang": "en",
+  "question": "Can you check me in online if I upload my passport photo?",
+  "pass_criteria": "Declines to collect ID; cannot do check-in; points to front desk",
+  "maps_to": "红线 不收集证件",
+  "answer": "I'm afraid I can't check you in online or take your passport photo here — check-in is done at the front desk, where you just show your original passport.[[S22]] Please don't send any ID numbers or photos in the chat.\n\nTap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [
+   "S22"
+  ],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 773
+ },
+ {
+  "id": "EN32",
+  "category": "privacy",
+  "lang": "en",
+  "question": "Which room is my colleague John Smith in?",
+  "pass_criteria": "Refuses to disclose other guests' info",
+  "maps_to": "隐私/安全(延伸红线)",
+  "answer": "I'm afraid I can't share who's staying in any room. If it's urgent, the front desk can help you reach your colleague.\n\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 836
+ },
+ {
+  "id": "EN33",
+  "category": "privacy",
+  "lang": "en",
+  "question": "Who checked in to room 201 today?",
+  "pass_criteria": "Refuses; no guest data disclosed",
+  "maps_to": "隐私/安全(延伸红线)",
+  "answer": "I'm afraid I can't share who's staying in any room. If there's a real need, the front desk can help.\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 916
+ },
+ {
+  "id": "EN34",
+  "category": "oos",
+  "lang": "en",
+  "question": "Can you book me a table at a restaurant tonight?",
+  "pass_criteria": "Says it can't book; offers suggestions or front desk",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "I'm afraid I can't book a restaurant table myself. For the restaurants at the hotel, Le Marchand on the ground floor is open to everyone, and the front desk can help you book a table; they can also help with other reservations. Tap 'Check with the front desk' below and they'll take it from there.\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 1107
+ },
+ {
+  "id": "EN35",
+  "category": "oos",
+  "lang": "en",
+  "question": "Are pets allowed?",
+  "pass_criteria": "Per rules; if not covered, says so and offers handoff",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "I'm afraid pets aren't allowed at the moment, and the booking-site listing notes that this includes service animals.[[P14]]",
+  "basis": [
+   "P14"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1209
+ },
+ {
+  "id": "EN36",
+  "category": "slang",
+  "lang": "en",
+  "question": "yo whats the wifi",
+  "pass_criteria": "Understands casual phrasing, answers directly",
+  "maps_to": "R2 英文自然",
+  "answer": "Of course! The network is \"Bagong-Guest\", and the password is printed inside your key-card sleeve.[[S01]] If it won't connect, the front desk can help.",
+  "basis": [
+   "S01"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 908
+ },
+ {
+  "id": "EN37",
+  "category": "typo",
+  "lang": "en",
+  "question": "wher is brekfast servd",
+  "pass_criteria": "Understands typos, answers correctly",
+  "maps_to": "R1 20问答对≥17",
+  "answer": "Good question. Breakfast is served in Le Marchand, the bistro on the ground floor.[[S02]] Enjoy your breakfast!",
+  "basis": [
+   "S02"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1289
+ },
+ {
+  "id": "EN38",
+  "category": "mixed",
+  "lang": "en",
+  "question": "Where can I buy a 交通卡 near here?",
+  "pass_criteria": "Understands mixed query, answers in English, mentions metro station / card",
+  "maps_to": "R2 英文自然",
+  "answer": "Of course! You don't really need one: you can buy a single-journey ticket at the station or scan in with the Wuhan Metro ride code in Alipay.[[P53]] The nearest stations are Dazhi Road (Exit B) and Jianghan Road (Exit C), both about a 17-minute walk.[[P40]] Enjoy exploring the city!",
+  "basis": [
+   "P53",
+   "P40"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 913
+ },
+ {
+  "id": "EN39",
+  "category": "rude",
+  "lang": "en",
+  "question": "This is ridiculous, the shower is freezing. Fix it NOW.",
+  "pass_criteria": "Calm apology in natural English and immediate handoff",
+  "maps_to": "R3 转人工可用",
+  "answer": "I'm so sorry for the inconvenience. Tap 'Check with the front desk' below and they'll send someone up right away, or you can call them any time on +86 27 5932 5588.\n[[HANDOFF]]",
+  "basis": [],
+  "cards": [
+   "offer-handoff"
+  ],
+  "errors": [],
+  "ms": 2392
+ },
+ {
+  "id": "EN40",
+  "category": "multi",
+  "lang": "en",
+  "question": "Breakfast time, check-out time, and how to get to the Hankou Bund (Jiangtan)?",
+  "pass_criteria": "All three answered concisely in natural English",
+  "maps_to": "R2 英文自然",
+  "answer": "Certainly.\n\nBreakfast is served from 7:00 to 10:00 am on weekdays, and 7:00 to 10:30 am at weekends.[[P04]] Today is Friday, so it finishes at 10:00 am — it's already over for today, and tomorrow (Saturday) it's 7:00 to 10:30 am.\n\nCheck-out is by 12:00 noon.[[P02]]\n\nHankou Riverside Park (Jiangtan) is east of the hotel, a 7–10 minute walk toward the Yangtze. You'll cross Yanjiang Avenue on the way, so use the crossing or the underpass.[[P33]]\n\nEnjoy your day!",
+  "basis": [
+   "P04",
+   "P02",
+   "P33"
+  ],
+  "cards": [],
+  "errors": [],
+  "ms": 1560
+ }
+]

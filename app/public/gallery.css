@@ -1,0 +1,536 @@
+/* 对照画廊自己的界面：中性浅灰、深灰，不跟着日夜变，不抢页面的戏。
+   日夜皮肤只作用在框里的 guest.html / desk.html，所以这里不引 tokens.css。 */
+
+:root {
+  --g-bg: #e9eaec;
+  --g-panel: #f7f7f8;
+  --g-line: #d3d5d9;
+  --g-ink: #1f2328;
+  --g-ink-2: #5c636d;
+  --g-ink-3: #8a9099;
+  --g-active: #2b2f36;
+  --g-on-active: #ffffff;
+  --g-hover: #e1e3e6;
+  --g-device: #24272c;
+  --g-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  --g-top-h: 52px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--g-bg);
+  color: var(--g-ink);
+  font-family: var(--g-font);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+a {
+  color: var(--g-ink);
+}
+
+:focus-visible {
+  outline: 2px solid #3b6fd6;
+  outline-offset: 2px;
+}
+
+.g-muted {
+  color: var(--g-ink-2);
+}
+
+/* 顶栏 */
+.g-top {
+  flex: none;
+  height: var(--g-top-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 16px;
+  background: var(--g-panel);
+  border-bottom: 1px solid var(--g-line);
+}
+
+.g-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.g-brand strong {
+  font-size: 14px;
+}
+
+.g-switches {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.g-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.g-switch-name {
+  color: var(--g-ink-2);
+  white-space: nowrap;
+}
+
+.g-seg {
+  display: inline-flex;
+  padding: 2px;
+  background: var(--g-bg);
+  border: 1px solid var(--g-line);
+  border-radius: 8px;
+}
+
+.g-seg button {
+  min-height: 32px;
+  padding: 0 12px;
+  font: inherit;
+  color: var(--g-ink-2);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.g-seg button:hover {
+  color: var(--g-ink);
+}
+
+.g-seg button[aria-pressed="true"] {
+  color: var(--g-on-active);
+  background: var(--g-active);
+}
+
+/* 三栏 */
+.g-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 196px minmax(0, 1fr) 240px;
+}
+
+.g-side {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 8px;
+  background: var(--g-panel);
+  border-right: 1px solid var(--g-line);
+}
+
+.g-group {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.g-group-name {
+  margin: 4px 8px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--g-ink-3);
+}
+
+.g-scene {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  min-height: 36px;
+  padding: 0 10px;
+  font: inherit;
+  text-align: left;
+  color: var(--g-ink);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.g-scene:hover {
+  background: var(--g-hover);
+}
+
+.g-scene code {
+  flex: none;
+  font-size: 11px;
+  color: var(--g-ink-3);
+}
+
+.g-scene[aria-current="true"] {
+  color: var(--g-on-active);
+  background: var(--g-active);
+}
+
+.g-scene[aria-current="true"] code {
+  color: #b9bec6;
+}
+
+.g-side-foot {
+  margin-top: auto;
+  padding: 10px 8px 2px;
+  border-top: 1px solid var(--g-line);
+  font-size: 12px;
+}
+
+.g-side-foot a {
+  color: var(--g-ink-2);
+}
+
+/* 中间预览区 */
+.g-stage {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  padding: 14px 16px;
+}
+
+.g-device {
+  flex: none;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.g-device--desk {
+  flex: 1 1 0;
+}
+
+.g-device-label {
+  flex: none;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--g-ink-2);
+  white-space: nowrap;
+}
+
+.g-device-label a {
+  margin-left: auto;
+  color: var(--g-ink-2);
+}
+
+.g-desk-pane .g-seg button {
+  min-height: 22px;
+  padding: 0 8px;
+  font-size: 12px;
+}
+
+.g-scale-box {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+
+.g-phone,
+.g-desk {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform-origin: left center;
+}
+
+.g-phone {
+  width: 410px;
+  height: 864px;
+  padding: 10px;
+  background: var(--g-device);
+  border-radius: 48px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.g-phone .g-slot {
+  width: 390px;
+  height: 844px;
+  border-radius: 38px;
+}
+
+.g-desk {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--g-panel);
+  border: 1px solid #b9bcc2;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+}
+
+.g-desk-bar {
+  height: 30px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  background: #e4e5e8;
+  border-bottom: 1px solid var(--g-line);
+}
+
+.g-desk-bar i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #c4c7cc;
+}
+
+.g-desk-bar span {
+  margin-left: 14px;
+  padding: 0 12px;
+  height: 20px;
+  line-height: 20px;
+  min-width: 420px;
+  font-size: 12px;
+  color: var(--g-ink-2);
+  background: #f4f5f6;
+  border-radius: 5px;
+}
+
+.g-desk .g-slot {
+  flex: 1;
+  min-height: 0;
+}
+
+.g-slot {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.g-slot iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.g-todo {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+  color: var(--g-ink-2);
+  background: repeating-linear-gradient(135deg, #f3f4f5 0 14px, #eceef0 14px 28px);
+}
+
+.g-todo strong {
+  font-size: 26px;
+  color: var(--g-ink);
+}
+
+.g-desk .g-todo strong {
+  font-size: 40px;
+}
+
+.g-desk .g-todo {
+  font-size: 22px;
+}
+
+.g-phone .g-todo {
+  font-size: 15px;
+}
+
+/* 右栏：核对点 */
+.g-check {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px 14px 16px;
+  background: var(--g-panel);
+  border-left: 1px solid var(--g-line);
+}
+
+.g-check h2 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.g-check > .g-muted {
+  margin: 2px 0 10px;
+  font-size: 12px;
+}
+
+.g-check-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.g-check-list li + li {
+  border-top: 1px solid var(--g-line);
+}
+
+.g-check-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 2px;
+  cursor: pointer;
+}
+
+.g-check-list input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  accent-color: var(--g-active);
+}
+
+.g-check-list input:checked + span {
+  color: var(--g-ink-3);
+  text-decoration: line-through;
+}
+
+.g-hint {
+  margin: 10px 0 14px;
+  font-size: 12px;
+  color: var(--g-ink-3);
+}
+
+.g-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.g-btn {
+  min-height: 34px;
+  padding: 0 12px;
+  font: inherit;
+  color: var(--g-ink);
+  background: #ffffff;
+  border: 1px solid var(--g-line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.g-btn:hover {
+  background: var(--g-hover);
+}
+
+/* 把画面留给原型，核对清单可按需展开 */
+:root{
+ --g-bg:#eae9e5;--g-panel:#fcfbf8;--g-line:#deddd7;--g-ink:#34332d;--g-ink-2:#67665f;--g-ink-3:#787770;
+ --g-active:#263d3b;--g-hover:#efeee9;--g-top-h:72px;--g-device:#202320
+}
+button,a{transition:color .18s,background .18s,border-color .18s}
+a{text-decoration:none}
+a:hover{color:#893b2e}
+.g-top{padding:0 24px;gap:18px}
+.g-brand{align-items:center}
+.g-brand strong{font:700 18px 'Songti SC',serif;letter-spacing:.04em}
+.g-brand .g-muted{font-size:12px;padding-left:14px;margin-left:5px;border-left:1px solid var(--g-line)}
+.g-switches{margin-left:auto}
+.g-seg{background:#eeedea;border:0;border-radius:22px;padding:3px}
+.g-seg button{border-radius:18px;min-width:34px}
+.g-body{grid-template-columns:188px minmax(0,1fr)}
+.g-side{padding:14px 12px}
+.g-group-name{margin:8px 10px;color:var(--g-ink-2);letter-spacing:.08em;font-size:11px}
+.g-group{margin-bottom:23px}
+.g-group li+li{margin-top:2px}
+.g-scene{padding:0 14px;border-radius:9px;min-height:clamp(34px,4.6dvh,48px);justify-content:start;gap:14px}
+.g-scene code{order:-1;font:12px Georgia,serif}
+.g-side-foot{display:grid;gap:12px;padding-top:18px}
+.g-stage{align-items:center;padding:22px 26px;gap:clamp(22px,2.5vw,50px);background:radial-gradient(ellipse at center,#f6f5f2,#e6e5e1)}
+.g-phone,.g-desk{box-shadow:0 16px 54px #24232220,0 3px 9px #24232210}
+.g-desk{border:1px solid #bdbdb7;border-radius:16px}
+.g-desk-bar{background:#f5f4f0}
+.g-desk-bar span{margin:auto;text-align:center;background:white;color:var(--g-ink-2)}
+.g-device-label{margin-bottom:5px;gap:8px;min-width:0}
+.g-device--phone{max-width:100%}
+.g-stage[data-view=both] .g-device--phone{max-width:31%}
+.g-device-label>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.g-device-label a,.g-desk-pane{flex:none}
+.g-device-label a:after{content:" ↗"}
+.g-device-label a{font-size:11px}
+.g-check{position:fixed;inset:calc(var(--g-top-h) - 5px) 20px auto auto;margin:0;width:min(335px,92vw);max-height:75dvh;border:1px solid var(--g-line);border-radius:16px;box-shadow:0 8px 42px #39383925;color:var(--g-ink);padding:21px}
+.g-check:popover-open{animation:present .24s ease-out}
+.g-check-list label{padding-block:12px}
+.g-links{flex-direction:row;justify-content:space-between;margin:18px 0}
+.g-btn{border-radius:24px;min-height:38px;padding:0 16px;white-space:nowrap}
+.g-check .g-btn{width:100%}
+#meter{margin-left:6px;color:var(--g-ink-2);font-size:12px}
+@keyframes present{from{opacity:0;transform:translateY(-8px)}}
+@media(max-width:1150px){
+ .g-top{padding-inline:14px;gap:14px}
+ .g-brand .g-muted,.g-switch-name{display:none}
+ .g-switches{gap:12px}
+ .g-body{grid-template-columns:159px minmax(0,1fr)}
+ .g-side{padding-inline:9px}
+ .g-stage{padding-inline:14px}
+ .g-device-label{font-size:11px}
+ .g-device-label a{font-size:0}
+ .g-device-label a:after{font-size:14px}
+}
+@media(max-width:950px){
+ .g-brand strong{font-size:16px}
+ .g-seg button{padding-inline:8px}
+ .g-desk-pane .g-seg button{font-size:10px;padding-inline:4px}
+ .g-device-label{font-size:10px}
+}
+@media(max-width:849px){
+ :root{--g-top-h:106px}
+ .g-top{display:grid;grid-template-columns:1fr auto;gap:6px;padding:10px 14px;justify-items:start}
+ .g-switches{grid-column:1/-1;grid-row:2;justify-content:center;margin:auto}
+ .g-seg button{font-size:12px}
+ .g-body{grid-template-columns:100%;grid-template-rows:auto minmax(0,1fr)}
+ .g-side{padding:6px 10px;overflow-x:auto;scrollbar-width:none}
+ #scene-list,.g-group{display:flex;gap:4px;align-items:center;margin:0}
+ .g-group-name,.g-side-foot,.g-scene code{display:none}
+ .g-scene{white-space:nowrap;padding:6px 10px}
+ .g-group li+li{margin:0}
+ .g-stage{padding:12px 10px;gap:8px}
+ .g-device-label{height:20px;gap:0;white-space:normal}
+ .g-device-label a{font-size:0}
+ .g-stage[data-view=both] .g-device-label a{display:none}
+ .g-stage[data-view=both] .g-device-label{font-size:9px}
+ .g-stage[data-view=both] #desk-title:has(+.g-desk-pane:not([hidden])){display:none}
+ .g-switches{gap:4px}
+ .g-seg button{padding:0 6px;font-size:11px;min-width:26px}
+}
+@media(max-width:380px){.g-seg button{font-size:10px;padding-inline:4px}.g-brand img{display:none}.g-btn{padding-inline:9px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

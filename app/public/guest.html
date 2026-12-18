@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="format-detection" content="telephone=no">
+<title>巴公房子住客助手 · 演示版</title>
+<link rel="author" href="assets/CREDITS.md" type="text/markdown" title="图片来源与许可">
+<link rel="icon" href="assets/mark.svg">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="guest.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top" id="header">
+    <div class="signature">
+      <img src="assets/mark.svg" alt="">
+      <div>
+        <h1 data-t="title">巴公房子住客助手</h1>
+        <div class="subtitle" data-t="subtitle">BAGONG HOUSE</div>
+      </div>
+      <span class="demo" data-t="demo"></span>
+    </div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="切换到夜间版">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A8 8 0 0 1 9 4a8.6 8.6 0 1 0 11 11Z"/><path d="M16.5 3v5M14 5.5h5M20.5 9v2m-1-1h2" stroke-width="1.2"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12H4M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+    <button class="lang" id="langBtn" type="button" data-lang="zh" aria-label="切换语言"><span data-l="zh">中</span><span data-l="en">EN</span></button>
+  </header>
+
+  <aside class="postcard" id="postcard">
+    <div class="print" aria-hidden="true">
+      <div class="scene corner">
+        <img class="view-day" src="assets/corner-day.jpg" alt="" fetchpriority="high">
+        <img class="view-night" src="assets/corner-night.jpg" alt="" fetchpriority="high">
+      </div>
+      <div class="scene facade">
+        <img class="view-day" src="assets/hankow-day.jpg" alt="" fetchpriority="low">
+        <img class="view-night" src="assets/hankow-night.jpg" alt="" fetchpriority="low">
+      </div>
+    </div>
+    <div class="paper-edge" aria-hidden="true"></div>
+    <span class="ai-mark" data-t="aiMark">AI 生成</span>
+    <div class="plate">
+      <div class="location">
+        <div><p class="folio">HANKOW <i></i> 1910</p>
+          <h2 data-t="house"></h2>
+          <p class="address"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><span data-t="address"></span></p>
+        </div>
+        <img class="seal" src="assets/seal.svg" alt="">
+      </div>
+      <button type="button" class="stay" id="stay" aria-haspopup="dialog">
+        <span class="hours" id="hours"></span>
+        <span class="guide-label"><span data-t="glanceTitle"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main" id="scroll">
+    <section class="home" id="home">
+      <div class="copy">
+        <svg class="flourish" viewBox="0 0 238 62" fill="none" stroke="currentColor" stroke-width="1.15" aria-hidden="true">
+          <g id="wing">
+            <path d="M119 52 112 6 119 1M119 52 102 12 112 6M119 52 94 20 102 12M119 52 86 30 94 20M119 52 81 41 86 30M119 52H80l1-11M119 52 107 9m12 43L98 16m21 36L90 25m29 27L83 35m36 17L80.5 46M119 56h-16l-4-4M119 47 115 4"/>
+            <path d="M2 52h74m-27-4h21" stroke-width=".75"/>
+            <path d="m69 52 3-3 3 3-3 3Z" fill="currentColor"/>
+          </g>
+          <use href="#wing" transform="translate(238 0) scale(-1 1)"/>
+          <path d="M119 2v51"/><path d="m119 48 6 7-6 6-6-6Z" fill="currentColor"/>
+        </svg>
+        <h2 data-t="hello"></h2>
+        <p data-t="helloSub"></p>
+      </div>
+      <nav class="quick" id="quick" aria-label="快捷问题"></nav>
+      <button class="resume" type="button" id="resume" hidden><span data-t="resume"></span> <span aria-hidden="true">→</span></button>
+    </section>
+    <section class="dialogue" id="dialogue" hidden>
+      <nav class="chat-nav">
+        <button id="return" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5-7 7 7 7M3 12h18"/></svg><span data-t="back"></span></button>
+        <button id="details" type="button" aria-haspopup="dialog"><span data-t="glanceTitle"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></button>
+      </nav>
+      <div class="thread" id="thread" aria-live="polite"></div>
+      <nav class="follow" id="follow"></nav>
+    </section>
+  </main>
+  <footer class="dock" id="dock">
+    <form class="row" id="form" autocomplete="off">
+      <button class="desk-btn" id="deskBtn" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><g class="dome"><path d="M4 20a10 10 0 0 1 20 0M14 10V6M11.5 6h5M9 16q1-2 3-2.5"/></g><path d="M3 20h22M2 24h24"/><path class="chime" d="m4 6 2 2m16 0 2-2"/></svg>
+        <span data-t="deskBtn"></span>
+      </button>
+      <div class="write">
+        <input class="ask" id="ask" type="text" enterkeyhint="send" maxlength="1000">
+        <button class="send" id="sendBtn" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+        </button>
+      </div>
+    </form>
+  </footer>
+</div>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <button class="dismiss" id="dismiss" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="leaf">
+    <p class="folio">HOTEL BANOV</p>
+    <h2 id="guideTitle" data-t="glanceTitle"></h2>
+    <dl id="glance"></dl>
+    <p class="basis"><span class="tag tag--public" data-t="tagPublic"></span><span data-t="glanceSrc"></span></p>
+    <dl id="venues"></dl>
+    <p class="basis"><span class="tag tag--public" data-t="tagPublic"></span><a href="http://www.hotelbanov.com/" target="_blank" rel="noopener noreferrer" data-t="official"></a></p>
+  </div>
+</dialog>
+<dialog id="sheetWrap" aria-labelledby="sheetTitle">
+    <form class="sheet" id="sheet" autocomplete="off">
+      <h2 id="sheetTitle" tabindex="-1" data-t="sheetTitle">转给前台</h2>
+      <p class="sheet-sub" data-t="sheetSub">前台会看到这段对话的摘要。</p>
+      <label class="field"><span data-t="roomLabel">房号（选填）</span><input id="room" type="text" inputmode="numeric" maxlength="32"></label>
+      <label class="field"><span data-t="noteLabel">补充一句（选填）</span><input id="note" type="text" maxlength="80"></label>
+      <p class="sheet-fine" data-t="sheetFine">不需要填姓名和证件信息。</p>
+      <div class="sheet-actions">
+        <button class="btn" id="sheetCancel" type="button" data-t="sheetCancel">先不用</button>
+        <button class="btn btn--primary" id="sheetSend" type="submit" data-t="sheetSend">转给前台</button>
+      </div>
+    </form>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="icons.js"></script>
+<script src="api.js"></script>
+<script src="guest.js"></script>
+<script src="angles.js"></script>
+</body>
+</html>

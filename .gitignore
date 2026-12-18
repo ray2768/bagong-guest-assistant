@@ -1,0 +1,18 @@
+node_modules/
+.env
+.env.*
+!.env.example
+app/.runtime/
+app/data/accounts.json
+.DS_Store
+ui/_shots/
+ui/*.zip
+app/data/staff-passwords.local.txt
+ui/assets/photos/
+对话记录/
+
+# 可能带密码或运行痕迹的文件，一律不进仓库
+app/data/*.tmp
+app/data/*password*
+*.local.*
+*.log

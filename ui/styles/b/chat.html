@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>巴公房子住客助手 · 风格 B 茶商旧札</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <img class="mark" src="mark.svg" alt="">
+    <h1>巴公房子住客助手</h1>
+    <span class="demo">演示版</span>
+    <button class="lang" type="button" aria-label="语言切换"><b>中</b>&nbsp;/&nbsp;EN</button>
+  </header>
+  <main class="main">
+    <div class="thread">
+      <div class="guest">几点可以入住？几点退房？</div>
+      <div class="bot">
+        入住时间是 15:00 以后，退房是 12:00 以前。前台 24 小时有人，办理入住时需要交押金。
+        <div class="basis"><span class="tag public">公开信息</span><span>订房平台酒店页，2026-12-17 查</span></div>
+      </div>
+      <div class="guest">Wi-Fi 怎么连？</div>
+      <div class="bot">
+        客房和公共区域都有免费 Wi-Fi。网络名是 Bagong-Guest，密码印在房卡套内侧。
+        <div class="basis"><span class="tag sample">示例须知</span><span>待酒店确认</span></div>
+      </div>
+      <div class="guest">这栋楼有什么故事？</div>
+      <div class="bot">
+        巴公房子 1910 年建成，据新华社等报道，由俄国茶商巴诺夫兄弟出资建造。<sup>[1]</sup> 它是一栋红砖的三角形公寓楼，分「大巴公」和「小巴公」两座，中间围出一个三角形天井。<sup>[2]</sup>
+        <div class="index-card">
+          <span class="tab">出处</span>
+          <ol>
+            <li><b>[1]</b> 武汉启动「汉口历史风貌区」改造 · 新华网 · 2020-11-30</li>
+            <li><b>[2]</b> 百年巴公房子变身酒店对外开放 · 央视网 · 2024-12-07</li>
+          </ol>
+        </div>
+      </div>
+      <div class="status"><img src="bell.svg" alt=""><span>已通知前台，正在等待回复，一般几分钟内。</span></div>
+      <div class="desk-reply">
+        <div class="who">前台 · 人工</div>
+        您好，工程师傅 10 分钟内到您房间，请稍等。
+      </div>
+    </div>
+  </main>
+  <footer class="dock">
+    <div class="row">
+      <button class="desk" type="button"><img src="bell.svg" alt="">转前台</button>
+      <input class="ask" type="text" placeholder="问点什么…" aria-label="输入问题">
+      <button class="send" type="button" aria-label="发送"><svg viewBox="0 0 24 24" fill="none" stroke="#FBF5E6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="fine">回答由 AI 生成。住宿须知为示例，以酒店前台为准。请不要在这里发送证件信息。</p>
+  </footer>
+</div>
+</body>
+</html>

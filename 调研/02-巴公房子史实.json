@@ -1,0 +1,550 @@
+[
+ {
+  "id": "H01",
+  "topic": "位置与地块",
+  "claim_zh": "巴公房子在武汉汉口江岸区，位于鄱阳街、洞庭街、兰陵路和黎黄陂路交会处，整栋楼呈三角形。",
+  "claim_en": "Bagong House stands in Jiang'an District, Hankou, where Poyang Street, Dongting Street, Lanling Road and Lihuangpi Road meet. The whole building is laid out as a triangle.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "巴公房子位于江岸区鄱阳街、洞庭街、兰陵路、黎黄陂路交会处……最特殊的是整栋大楼呈三角形",
+    "type": "gov"
+   },
+   {
+    "title": "武汉启动“汉口历史风貌区”改造（新华网，2020-11-30）",
+    "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+    "quote": "位于武汉市汉口江岸区黎黄陂路到兰陵路间三角地带的红砖建筑巴公房子",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H02",
+  "topic": "建成年代与出资人",
+  "claim_zh": "巴公房子于1910年建成，由俄国茶商巴诺夫兄弟出资建造，哥哥 J·K·巴诺夫人称「大巴公」，弟弟齐诺·巴诺夫人称「小巴公」。",
+  "claim_en": "The building was completed in 1910 and paid for by two Russian tea merchants, the Banov (Panoff) brothers. Locals called the elder, J. K. Banov, \"Big Ba Gong\" and his younger brother Zino \"Little Ba Gong\".",
+  "sources": [
+   {
+    "title": "武汉启动“汉口历史风貌区”改造（新华网，2020-11-30）",
+    "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+    "quote": "它们于1910年由俄国茶商“大巴公”J·K·巴诺夫和“小巴公”齐诺·巴诺夫兄弟共同建造完成",
+    "type": "media"
+   },
+   {
+    "title": "百年巴公房子华丽归来（湖北日报客户端，2024-12）",
+    "url": "https://news.hubeidaily.net/pc/c_3412585.html",
+    "quote": "由俄国茶商巴诺夫兄弟(俗称“巴公”)出资兴建，于1910年建成",
+    "type": "media"
+   },
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "由俄国茶商“大巴公”J·K·巴诺夫和“小巴公”齐诺·巴诺夫兄弟共同建造，1901年始建，1910年建成",
+    "type": "gov"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H03",
+  "topic": "始建年份（有分歧）",
+  "claim_zh": "开工年份说法不一：长江日报 2022 年报道（武汉市政府网转载）写 1901 年始建、1910 年建成；长江日报 2026 年文章写 1909 年始建、1910 年竣工。能确定的只有 1910 年建成，建筑上还有「1910」的年份标记。",
+  "claim_en": "Sources disagree on when construction began: some say 1901, others 1909. What everyone agrees on is that it was finished in 1910, and that date is still on the building.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "1901年始建，1910年建成",
+    "type": "gov"
+   },
+   {
+    "title": "三岔口的巴公房子（中国作家网，2026-02-05，原载长江日报）",
+    "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+    "quote": "巴公房子建于1909年（1910年竣工），耗银15万两",
+    "type": "media"
+   },
+   {
+    "title": "百姓摄影·巴公房子（武汉地方志数字方志馆，作者董玉梅等，属投稿栏目）",
+    "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+    "quote": "巴公房子上标注了建成的时间（周光宇 摄）",
+    "type": "gazetteer"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "H04",
+  "topic": "名字由来",
+  "claim_zh": "「巴公」是当年汉口人对巴诺夫的尊称，这栋楼因主人而得名「巴公房子」，也有人叫它巴诺夫公寓。",
+  "claim_en": "\"Ba Gong\" — roughly \"Lord Ba\" — was the respectful nickname Hankou people gave Mr. Banov, and the building took its name from him. It is sometimes called the Banov Apartments.",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "巴公房子由俄国茶商巴诺夫兄弟（俗称“巴公”）建成于1910年",
+    "type": "media"
+   },
+   {
+    "title": "百姓摄影·巴公房子（武汉地方志数字方志馆，作者董玉梅等，属投稿栏目）",
+    "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+    "quote": "因巴诺夫是阜昌茶砖厂的老板，人们叫他巴公",
+    "type": "gazetteer"
+   },
+   {
+    "title": "三岔口的巴公房子（中国作家网，2026-02-05，原载长江日报）",
+    "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+    "quote": "J·K·巴诺夫因身份“显赫”，当年在汉口租界被尊称为“巴公”",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H05",
+  "topic": "主人生平（部分存疑）",
+  "claim_zh": "一般说法是：大巴公 1869 年来汉口做茶叶生意，1874 年参与开设阜昌砖茶厂，1896 年汉口俄租界设立后买下大片土地。不过他的身份细节一直有争议，连是否确有其人都有研究者质疑。",
+  "claim_en": "The usual story is that the elder Banov came to Hankou in 1869 for the tea trade, helped found the Fuchang brick-tea factory in 1874, and bought a large plot after the Russian Concession opened in 1896. Many details of his life are disputed, though, and some historians even question parts of the story altogether.",
+  "sources": [
+   {
+    "title": "三岔口的巴公房子（中国作家网，2026-02-05，原载长江日报）",
+    "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+    "quote": "1869年来汉口，先在新泰洋行工作，后于1874年同他人合资开设阜昌砖茶厂……1896年汉口俄租界设立，巴诺夫买下江边原英人跑马场的大片土地",
+    "type": "media"
+   },
+   {
+    "title": "百姓摄影·巴公房子（武汉地方志数字方志馆，作者董玉梅等，属投稿栏目）",
+    "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+    "quote": "1869年，他们兄弟俩为做茶叶生意来到了汉口……1874年巴诺夫在汉口办阜昌茶砖厂",
+    "type": "gazetteer"
+   },
+   {
+    "title": "三岔口的巴公房子（中国作家网，2026-02-05，原载长江日报）",
+    "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+    "quote": "2025年8月，王汗吾先生公开发表《大巴公和小巴公是兄弟吗》，对二人身份是否真实存在提出质疑。",
+    "type": "media"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "H06",
+  "topic": "大巴公与小巴公",
+  "claim_zh": "巴公房子由两座连在一起的公寓楼组成：靠兰陵路的叫「大巴公」，靠黎黄陂路的叫「小巴公」，中间是三角形天井。原来两楼之间有隔断，这次修缮时每层都打通了。",
+  "claim_en": "It's actually two joined apartment blocks: \"Big Ba Gong\" on the Lanling Road side and \"Little Ba Gong\" on the Lihuangpi Road side, wrapped around a triangular courtyard. They used to be walled off from each other; the restoration opened them up on every floor.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "巴公房子由两座连体大型公寓组成，靠黎黄陂路的叫‘小巴公’，靠兰陵路的叫‘大巴公’，两座公寓之间以前有隔断，互不联通。现在每一层都环行无阻了。",
+    "type": "gov"
+   },
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "巴公房子有“大巴公”（靠兰陵路）和“小巴公”（靠黎黄陂路）之分，大、小巴公各占一座，紧靠在一起，中部为三角形天井",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H07",
+  "topic": "建筑风格",
+  "claim_zh": "巴公房子是近代古典复兴式建筑，红砖砌成、砖木结构，立面对称，有廊檐、露台、曲栏、拱券和立柱，带俄罗斯风格；三角形尖角处的顶部是一个僧侣帽形的厅室，俗称「俄国缠头尖」。",
+  "claim_en": "The style is late-Classical Revival: red brick over a brick-and-timber frame, a symmetrical facade with arcades, balconies, curved railings and columns, plus a distinctly Russian touch. At the sharp tip of the triangle sits a domed room shaped like a monk's cap, nicknamed the \"Russian turban\".",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "巴公房子属近代古典复兴式建筑，用红砖砌成……整个大楼外观立面严谨对称，颇具俄罗斯建筑风格。最特殊的是整栋大楼呈三角形，其尖阁三楼是一僧侣帽形的厅室，被称为“俄国缠头尖”。",
+    "type": "gov"
+   },
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "巴公房子属近代古典复兴式建筑，用红砖砌成，砖木结构",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H08",
+  "topic": "层数（有分歧）",
+  "claim_zh": "多数报道说楼高四层，其中三层是清水红砖墙；新华社说地上四层、地下一层。也有报道写「地下一层、地上三层」，口径不一。酒店目前在四楼设有酒吧和屋顶花园。",
+  "claim_en": "Most reports describe it as four storeys, three of them in exposed red brick; Xinhua adds a basement level. A few sources say three storeys above a basement, so the counts vary. Today the hotel's bar and roof garden are on the fourth floor.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "楼高四层的巴公房子，有三层是用清水红砖砌成的……砖木结构共四层",
+    "type": "gov"
+   },
+   {
+    "title": "武汉启动“汉口历史风貌区”改造（新华网，2020-11-30）",
+    "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+    "quote": "为地上四层、地下一层砖木结构建筑",
+    "type": "media"
+   },
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "砖木结构，地下一层地上三层……酒店四楼设有精致的1910Bar",
+    "type": "media"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "H09",
+  "topic": "原始格局与房间数",
+  "claim_zh": "修缮设计方说，巴公房子建成时内部是 29 套公寓、5 套商铺和少量单间；后来住户越来越多，被隔成了 437 间房，修缮时又按原样恢复成 29 套。",
+  "claim_en": "According to the restoration architects, the building originally held 29 apartments, 5 shops and a few single rooms. Over the decades residents carved it up into 437 rooms, and the restoration took it back to the original 29-unit layout.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "建成之初，内部空间被设计成29套公寓、5套商铺及少数的单间……整个巴公房子里面已被后来的住户隔出了437间房",
+    "type": "gov"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "H10",
+  "topic": "清水红砖",
+  "claim_zh": "巴公房子的清水红砖墙约 8000 平方米，约 56 万块红砖；墙从一楼到四楼逐层变薄，一楼最厚约 70 厘米，四楼只有 24 厘米。",
+  "claim_en": "There are about 8,000 square metres of exposed brick wall — roughly 560,000 bricks. The walls get thinner as they go up: about 70 cm thick on the ground floor, just 24 cm on the fourth.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "巴公房子的清水墙面积约有8000平方米……大约有56万块红砖……一楼的砖墙最厚有70厘米，而四楼砖墙厚度只有24厘米",
+    "type": "gov"
+   },
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "清水墙面积约8000平方米，按一平方米墙面70块红砖计算，大约有56万块红砖",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H11",
+  "topic": "历史用途",
+  "claim_zh": "巴公房子当年是出租的高级公寓，是汉口当时最大的高等公寓楼，住客多是各洋行的外籍职员。",
+  "claim_en": "It was built as upscale rental apartments — the largest of its kind in Hankou at the time — mostly let to foreign staff of the trading houses.",
+  "sources": [
+   {
+    "title": "武汉启动“汉口历史风貌区”改造（新华网，2020-11-30）",
+    "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+    "quote": "在历史上曾作为高级公寓使用",
+    "type": "media"
+   },
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "是当时汉口最大的高等公寓楼",
+    "type": "gov"
+   },
+   {
+    "title": "三岔口的巴公房子（中国作家网，2026-02-05，原载长江日报）",
+    "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+    "quote": "内有房间220间，专供各洋行外籍员工租住",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H12",
+  "topic": "新中国成立后到腾退",
+  "claim_zh": "后来巴公房子成了普通住宅楼，曾住过 200 多户人家；2016 年因老旧失修开始腾退住户。",
+  "claim_en": "Later it became ordinary housing, home to more than 200 families at one point. In 2016, with the building in poor repair, residents were moved out to make way for restoration.",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "巴公房子曾供200多户租客使用的空间……2016年，106岁的巴公房子因为老旧失修，必须改造。腾退住户后",
+    "type": "media"
+   },
+   {
+    "title": "网易号自媒体文章（2025）",
+    "url": "https://c.m.163.com/news/a/K81OR08L0528NCP7.html",
+    "quote": "时光流转至2016年，一纸腾退公示悄然张贴",
+    "type": "other"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "H13",
+  "topic": "施工营造方与转卖（单一出处）",
+  "claim_zh": "武汉地方志网站上的一篇投稿说，巴公房子由广大昌营造厂营造，1912 年巴氏把楼卖给了广东银行。这两点目前只找到这一处出处，不宜当定论讲。",
+  "claim_en": "One article on Wuhan's local-gazetteer website says the builder was the Guang Da Chang construction firm and that the Banovs sold the building to the Bank of Canton in 1912. We've found only this single source, so treat it as unconfirmed.",
+  "sources": [
+   {
+    "title": "百姓摄影·巴公房子（武汉地方志数字方志馆，作者董玉梅等，属投稿栏目）",
+    "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+    "quote": "由广大昌营造厂营造……1912年巴氏将这栋大房子卖给了广东银行，一倒手，巴氏净赚白银3万两",
+    "type": "gazetteer"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "H14",
+  "topic": "原设计者",
+  "claim_zh": "巴公房子最初由谁设计，公开资料里没有查到可靠记载。",
+  "claim_en": "We couldn't find a reliable public record of who originally designed the building.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "S01",
+  "topic": "优秀历史建筑",
+  "claim_zh": "1993 年巴公房子被公布为武汉市首批一级优秀历史建筑。",
+  "claim_en": "In 1993 Wuhan named it one of the city's first Grade-One Outstanding Historic Buildings.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "巴公房子1993年被公布为武汉市首批一级优秀历史建筑",
+    "type": "gov"
+   },
+   {
+    "title": "武汉启动“汉口历史风貌区”改造（新华网，2020-11-30）",
+    "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+    "quote": "110岁的武汉市优秀历史建筑巴公房子",
+    "type": "media"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "S02",
+  "topic": "万里茶道申遗",
+  "claim_zh": "2019 年国家文物局把「万里茶道」列入《中国世界文化遗产预备名单》，官方报道把巴公房子算作这次入选的一部分，它也是中俄万里茶道的重要遗存。",
+  "claim_en": "In 2019 China's National Cultural Heritage Administration added the Tea Road to its World Heritage Tentative List. Official reports count Bagong House as part of that listing and as a key surviving site of the old China–Russia tea route.",
+  "sources": [
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "2019年被国家文物局列入《中国世界文化遗产预备名单》",
+    "type": "gov"
+   },
+   {
+    "title": "万里茶道等新列入《中国世界文化遗产预备名单》（澎湃新闻，2019-05-23）",
+    "url": "https://www.thepaper.cn/newsDetail_forward_3516085",
+    "quote": "万里茶道……列入《中国世界文化遗产预备名单》（2019-05-23）",
+    "type": "media"
+   },
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "也是中俄万里茶道的重要遗存",
+    "type": "media"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "S03",
+  "topic": "文物保护等级",
+  "claim_zh": "巴公房子是湖北省文物保护单位，属于第八批，类别是「近现代重要史迹和代表性建筑」。湖北省文旅厅 2022 年 1 月 12 日公布这批名单，媒体多写作「2021 年列入」。",
+  "claim_en": "It's a Hubei Provincial Cultural Heritage Site, listed in the eighth batch under \"important modern historic sites and representative buildings\". The provincial culture and tourism department published that list on 12 January 2022; many news reports date the listing to 2021.",
+  "sources": [
+   {
+    "title": "第八批湖北省文物保护单位公布，武汉这些单位上榜（人民号·湖北省文化和旅游厅，2022-01-12）",
+    "url": "https://www.peopleapp.com/rmharticle/30026229482",
+    "quote": "湖北省文化和旅游厅 公布了 第八批湖北省文物保护单位……近现代重要史迹和代表性建筑……巴公房子（江岸区）",
+    "type": "heritage"
+   },
+   {
+    "title": "第八批湖北省文物保护单位公布（湖北广播电视台长江云，2022-01-12）",
+    "url": "https://m.hbtv.com.cn/p/2117049.html",
+    "quote": "第八批湖北省文物保护单位公布（2022-01-12）……巴公房子（江岸区）",
+    "type": "media"
+   },
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "2021年被列入第八批湖北省文物保护单位",
+    "type": "gov"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "S04",
+  "topic": "保护范围",
+  "claim_zh": "2024 年 3 月湖北省政府办公厅公布了保护范围：巴公房子和对面的顺丰茶栈旧址整体保护，以两栋楼外墙为基准向外延伸 10 米。",
+  "claim_en": "In March 2024 the provincial government set its protection zone: Bagong House and the old Shunfeng Tea Warehouse across the street are protected as one site, extending 10 metres out from both buildings' outer walls.",
+  "sources": [
+   {
+    "title": "同上通知的政务公开转载（黄冈市英山县政府网，2024-03-28）",
+    "url": "http://www.chinays.gov.cn/zwgk/grassroots/6638551/1340097.html",
+    "quote": "42.巴公房子（武汉市江岸区）。保护范围：巴公房子与顺丰茶栈旧址实行整体保护。以两栋建筑外墙为基准向外延伸10米。",
+    "type": "gov"
+   },
+   {
+    "title": "湖北省人民政府办公厅关于公布第八批湖北省文物保护单位……保护范围与建设控制地带的通知（湖北省政府网，2024-03）",
+    "url": "https://www.hubei.gov.cn/zfwj/ezbf/202403/t20240318_5123570.shtml",
+    "quote": "（原文在湖北省政府网，有反爬，curl 打不开，标题见搜索结果）",
+    "type": "gov"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "R01",
+  "topic": "修缮开工",
+  "claim_zh": "2020 年 11 月 28 日巴公房子保护性改造项目开工，总建筑面积近 1.3 万平方米，总投资 1.4 亿元。",
+  "claim_en": "Restoration officially started on 28 November 2020. The project covered nearly 13,000 square metres of floor area with a budget of 140 million yuan.",
+  "sources": [
+   {
+    "title": "巴公房子改造进入收尾阶段（国际在线湖北，2021-10-12）",
+    "url": "https://hb.cri.cn/2021-10-12/397fb7a5-4995-6487-decc-ccc11e936773.html",
+    "quote": "2020年11月28日，巴公房子保护性改造项目举行开工仪式，项目总建筑面积近1.3万平方米，总投资达1.4亿元",
+    "type": "media"
+   },
+   {
+    "title": "武汉启动“汉口历史风貌区”改造（新华网，2020-11-30）",
+    "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+    "quote": "保护加固及内部改造工程日前开始实施……项目总建筑面积约12330平方米",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "R02",
+  "topic": "修缮方法",
+  "claim_zh": "修缮按「最小干预、修旧如旧」做：外墙红砖逐块检查、手工剥离旧粉刷，80 多位工匠花了近一年；原有的 10 座木楼梯完整保留。设计总负责人来自中信建筑设计研究总院。",
+  "claim_en": "The work followed a \"minimum intervention\" approach. More than 80 craftspeople spent almost a year hand-cleaning and repairing the brickwork, and all ten original wooden staircases were kept. The restoration was designed by CITIC Architectural Design & Research Institute.",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "80余位工匠花费近一年时间完成。巴公房子原本的10座木质楼梯完整地保留下来",
+    "type": "media"
+   },
+   {
+    "title": "巴公房子复活记（武汉市人民政府门户网站转载长江日报，2022-05-25）",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "quote": "中信工程子公司中信建筑院副总经理肖伟是巴公房子项目设计总负责人……我们遵循‘最小干预’原则",
+    "type": "gov"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "R03",
+  "topic": "修缮节点",
+  "claim_zh": "2021 年 10 月外立面基本完工；2023 年 5 月外立面全新亮相；2023 年「巴公房子保护修缮项目」获柏林设计奖建筑类银奖。",
+  "claim_en": "The facade was largely finished by October 2021 and officially unveiled in May 2023. That same year the restoration won a silver award for architecture at the Berlin Design Awards.",
+  "sources": [
+   {
+    "title": "巴公房子改造进入收尾阶段（国际在线湖北，2021-10-12）",
+    "url": "https://hb.cri.cn/2021-10-12/397fb7a5-4995-6487-decc-ccc11e936773.html",
+    "quote": "外墙立面基本完工",
+    "type": "media"
+   },
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "2023年5月，巴公房子外立面全新亮相",
+    "type": "media"
+   },
+   {
+    "title": "央广网武汉报道（凤凰网转载，2025-10-29）",
+    "url": "https://news.ifeng.com/c/8nqaSyLmO5X",
+    "quote": "2023年，“巴公房子保护修缮项目”获得柏林设计奖建筑类银奖",
+    "type": "media"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "N01",
+  "topic": "现在的用途与运营方",
+  "claim_zh": "2024 年 12 月 5 日，巴公房子以「武汉风貌巴公邸酒店」正式开业，由武汉文旅集团旗下的武汉城市风貌公司运营。",
+  "claim_en": "On 5 December 2024 the building reopened as a boutique hotel, Bagongdi (巴公邸), run by Wuhan City Fengmao Company, part of Wuhan Culture & Tourism Group. (The official English hotel name is not yet confirmed.)",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "12月5日，114岁的巴公房子变身武汉风貌巴公邸酒店，正式开业",
+    "type": "media"
+   },
+   {
+    "title": "百年巴公房子华丽归来（湖北日报客户端，2024-12）",
+    "url": "https://news.hubeidaily.net/pc/c_3412585.html",
+    "quote": "2024年12月5日……变身武汉风貌巴公邸酒店正式开业……焕新成为武汉文旅集团旗下的一处……精品酒店",
+    "type": "media"
+   },
+   {
+    "title": "界面新闻（2024-12-13）",
+    "url": "https://www.jiemian.com/article/12115880.html",
+    "quote": "在武汉文旅集团旗下城市风貌公司运营下",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "N02",
+  "topic": "客房",
+  "claim_zh": "酒店共 45 间客房，面积 45 到 170 平方米，因为尽量保留老格局，每间布局都不一样；最大的是 3 间约 170 平方米的巴公套房。",
+  "claim_en": "There are 45 rooms ranging from 45 to 170 square metres, and because the old floor plan was kept, no two are quite alike. The largest are the three Bagong Suites at about 170 square metres each.",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "改造为45间各具特色的客房，面积从45㎡到170㎡不等。最吸睛的巴公套房仅有3间，每间面积达170平方米",
+    "type": "media"
+   },
+   {
+    "title": "界面新闻（2024-12-13）",
+    "url": "https://www.jiemian.com/article/12115880.html",
+    "quote": "曾供200多户租客使用的空间被改造为45间各具特色的客房",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "N03",
+  "topic": "馆内设施（2024-12 报道）",
+  "claim_zh": "开业报道提到：巴公小酒馆（Le Marchand）、四楼 1910 Bar；一楼大巴公中庭有万里茶道展览馆，市民可预约参观；酒店区当时只对住客开放。",
+  "claim_en": "At opening, reports listed Le Marchand bistro, the 1910 Bar on the fourth floor, and a Tea Road exhibition hall off the Big Ba Gong courtyard on the ground floor, which visitors can book to see. The hotel areas themselves were open to guests only.",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "巴公小酒馆（LeMarchand）……酒店四楼设有精致的1910Bar……巴公房子酒店区目前仅对入住客人开放……市民游客可预约参观位于巴公邸酒店一楼大巴公中庭处的万里茶道展览馆",
+    "type": "media"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "N04",
+  "topic": "住客提示：老楼梯",
+  "claim_zh": "楼里保留的是百年木楼梯，老踏板中间有磨出的凹陷，上下楼请留意脚下。",
+  "claim_en": "The wooden staircases are over a century old and the treads are worn into dips in the middle, so please mind your step.",
+  "sources": [
+   {
+    "title": "百年巴公房子变身酒店对外开放（央视网转长江日报，2024-12-07）",
+    "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+    "quote": "工作人员提醒，楼梯踏板会有凹凸，请行走时注意",
+    "type": "media"
+   }
+  ],
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>对照画廊 · 巴公房子住客助手（原型）</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="gallery.css" />
+  </head>
+  <body>
+    <header class="g-top">
+      <div class="g-brand">
+        <strong>巴公房子住客助手</strong>
+        <span class="g-muted">UI 原型 · 对照画廊</span>
+      </div>
+      <div class="g-switches" id="switches"></div>
+    </header>
+
+    <div class="g-body">
+      <nav class="g-side" aria-label="场景清单">
+        <div id="scene-list"></div>
+        <div class="g-side-foot">
+          <a href="styles/index.html" target="_blank" rel="noopener">风格样张（存档）</a>
+        </div>
+      </nav>
+
+      <main class="g-stage" id="stage" aria-label="页面预览">
+        <section class="g-device g-device--phone" id="dev-phone">
+          <div class="g-device-label">
+            <span id="phone-title">手机 · 390 × 844</span>
+            <a id="phone-open" target="_blank" rel="noopener">新窗口打开</a>
+          </div>
+          <div class="g-scale-box" id="phone-box">
+            <div class="g-phone" id="phone-shell">
+              <div class="g-slot" id="phone-slot"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="g-device g-device--desk" id="dev-desk">
+          <div class="g-device-label">
+            <span id="desk-title">电脑 · 1280 × 800</span>
+            <span class="g-desk-pane" id="desk-pane" hidden></span>
+            <a id="desk-open" target="_blank" rel="noopener">新窗口打开</a>
+          </div>
+          <div class="g-scale-box" id="desk-box">
+            <div class="g-desk" id="desk-shell">
+              <div class="g-desk-bar" aria-hidden="true"><i></i><i></i><i></i><span id="desk-url"></span></div>
+              <div class="g-slot" id="desk-slot"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="g-check" aria-label="核对点">
+        <h2 id="check-title">核对点</h2>
+        <p class="g-muted" id="check-count"></p>
+        <ul class="g-check-list" id="check-list"></ul>
+        <p class="g-hint">勾选只记在这个页面里，刷新后清空。</p>
+        <div class="g-links">
+          <a id="open-guest" target="_blank" rel="noopener">单独打开住客页</a>
+          <a id="open-desk" target="_blank" rel="noopener">单独打开前台页</a>
+        </div>
+        <button type="button" class="g-btn" id="reload">两个框重新载入</button>
+      </aside>
+    </div>
+
+    <script src="gallery.js"></script>
+  </body>
+</html>

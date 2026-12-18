@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>前台工作台 · 巴公房子住客助手（演示版）</title>
+<link rel="icon" href="data:,">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="desk.css">
+<script src="desk.js" defer></script>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40"><rect class="mark-box" x="2" y="2" width="36" height="36"/><rect class="mark-inner" x="5" y="5" width="30" height="30"/><g class="mark-line"><path d="M20 8.5c-2 2-3.8 3.6-3.8 6.4h7.6c0-2.8-1.8-4.4-3.8-6.4z"/><path d="M11 31.5l9-14.6 9 14.6z"/><path d="M15.5 26h9"/></g></svg>
+    </span>
+    <h1 class="title"><span class="title-house" data-t="titleHouse"></span><span data-t="titleDesk"></span></h1>
+    <span class="demo" data-t="demo"></span>
+    <span class="top-gap"></span>
+    <span class="staff" id="staffBox" hidden>
+      <span class="staff-id"><span class="staff-label" data-t="staffLabel"></span> <b id="staffNoText"></b></span>
+      <button class="btn staff-out" id="logoutBtn" type="button" data-t="logout"></button>
+    </span>
+    <button class="theme-btn" id="themeBtn" type="button">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    </button>
+  </header>
+
+  <!-- 登录 -->
+  <main class="login" id="login" hidden>
+    <form class="login-card frame" id="loginForm" autocomplete="off" novalidate>
+      <h2 data-t="loginTitle"></h2>
+      <p class="muted" data-t="loginHint"></p>
+      <div class="fields">
+        <div class="field">
+          <label for="staffNo" data-t="idLabel"></label>
+          <input id="staffNo" type="text" class="input" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="staffNoErr">
+          <p class="field-err" id="staffNoErr" data-t="idEmpty" hidden></p>
+        </div>
+        <div class="field">
+          <label for="pwd" data-t="pwdLabel"></label>
+          <input id="pwd" type="password" class="input" autocomplete="current-password" aria-describedby="pwdErr">
+          <p class="field-err" id="pwdErr" data-t="pwdEmpty" hidden></p>
+        </div>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit" data-t="loginBtn"></button>
+      <p class="note"><span data-t="loginNote"></span><span data-t="loginLock"></span></p>
+      <p class="note" data-t="loginProto"></p>
+    </form>
+  </main>
+
+  <!-- 工作台 -->
+  <main class="work" id="work" data-view="list" hidden>
+    <aside class="queue" aria-labelledby="queueTitle">
+      <div class="queue-head">
+        <h2 id="queueTitle" data-t="queueTitle"></h2>
+        <div class="tabs" role="tablist">
+          <button class="tab-btn" type="button" role="tab" data-tab="open"><span data-t="tabOpen"></span> <b id="countOpen">0</b></button>
+          <button class="tab-btn" type="button" role="tab" data-tab="closed"><span data-t="tabClosed"></span> <b id="countClosed">0</b></button>
+        </div>
+      </div>
+      <button class="banner" id="banner" type="button" hidden aria-live="polite"></button>
+      <ul class="list" id="list"></ul>
+      <p class="list-empty muted" id="listEmpty" hidden></p>
+    </aside>
+
+    <section class="pane" id="pane" aria-live="polite">
+      <div class="pane-empty muted" id="paneEmpty" data-t="paneEmpty"></div>
+
+      <div class="convo" id="convo" hidden>
+        <div class="convo-head">
+          <button class="icon-btn back-btn" id="backBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            <span data-t="back"></span>
+          </button>
+          <div class="convo-meta" id="convoMeta"></div>
+          <button class="btn close-btn" id="closeBtn" type="button" data-t="closeBtn"></button>
+        </div>
+
+        <div class="scroll" id="scroll">
+          <div class="alert-bar" id="alertBar" hidden></div>
+          <div class="summary frame">
+            <div class="summary-label"><span class="tag tag--ai" data-t="summaryTag"></span><span class="muted" data-t="summaryNote"></span></div>
+            <p id="summaryText"></p>
+            <p class="summary-note muted" id="noteText" hidden></p>
+          </div>
+          <ol class="log" id="log"></ol>
+        </div>
+
+        <div class="composer" id="composer">
+          <div class="quick" id="quick" role="group"></div>
+          <form class="reply-row" id="replyForm">
+            <label class="sr-only" for="reply" data-t="replyLabel"></label>
+            <textarea id="reply" class="input reply" rows="1"></textarea>
+            <button class="btn btn--primary send-btn" id="sendBtn" type="submit" data-t="send"></button>
+          </form>
+          <p class="preview" id="preview" hidden><span class="preview-label" data-t="previewLabel"></span> <span id="previewText"></span></p>
+        </div>
+        <p class="closed-note muted" id="closedNote" hidden data-t="closedNote"></p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+</div>
+</body>
+</html>

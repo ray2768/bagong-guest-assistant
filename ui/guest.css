@@ -1,0 +1,1249 @@
+/* 巴公房子住客助手 · 住客页
+   颜色、字体、圆角只用 tokens.css 的变量。日夜两版共用同一套尺寸，
+   形状不同的地方用 [data-theme] 分开写，但不改变盒子大小，切换时版式不跳。 */
+
+/* ---------- 只在某一版出现的元素 ---------- */
+[data-theme="day"] .only-night,
+[data-theme="night"] .only-day {
+  display: none !important;
+}
+
+/* ---------- 整页骨架 ---------- */
+body {
+  overflow: hidden;
+}
+
+.app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg);
+}
+
+[data-theme="day"] .app {
+  background-image: url("assets/teabrick.svg");
+  background-size: 120px 80px;
+}
+
+[data-theme="night"] .app {
+  background-image: radial-gradient(120% 40% at 50% 0%, color-mix(in srgb, var(--accent) 8%, transparent), transparent 70%);
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ---------- 顶栏 ---------- */
+.top {
+  flex: none;
+  position: relative;
+  z-index: 3;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px 0 16px;
+  background: var(--bg);
+}
+
+.top::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+}
+
+[data-theme="day"] .top::after {
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+[data-theme="night"] .top::after {
+  border-bottom: 1px solid var(--line);
+}
+
+.mark {
+  flex: none;
+  width: 30px;
+  height: 30px;
+}
+
+.mark img {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.title h1 {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: var(--font-head);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+html[lang="en"] .title {
+  align-items: center;
+}
+
+html[lang="en"] .title h1 {
+  white-space: normal;
+  font-size: 15.5px;
+  line-height: 1.15;
+}
+
+.demo {
+  flex: none;
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
+/* 日夜切换按钮、语言切换的形状、尺寸、字体都在 tokens.css「公共样式四」，
+   日夜两版同一个设计，只换颜色；这里不再按主题另写。下面只定图标的画法。 */
+.theme-btn svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.top .lang {
+  margin-left: 2px;
+}
+
+/* 公共样式四的 ::after 用 inset:-4px，但它从边框内侧算起（1px 边框），
+   实际只补到 42 × 42；这里补到 -5px，可点范围正好 44 × 44（不分主题，不改外观）。 */
+.theme-btn::after,
+.lang::after {
+  inset: -5px;
+}
+
+/* ---------- 主体 ---------- */
+.layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.side {
+  display: none;
+}
+
+.chat {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 16px 18px;
+}
+
+/* ---------- 首屏 ---------- */
+.home {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+[data-theme="day"] .ticket {
+  outline: 1px solid var(--line-strong);
+  outline-offset: -5px;
+  overflow: visible;
+}
+
+.pic,
+.side-pic {
+  position: relative;
+  margin: 0;
+  flex: 1;
+  min-height: 210px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+/* 首屏实景照片：日夜是同一张照片的两个版本，叠在同一个相框里，按主题显示一张。
+   相框高度由剩下的空间决定（手机 390 × 844 下约 338 × 358），
+   照片按顶部对齐裁切，穹顶的尖不会被裁掉 */
+.pic > .hero,
+.side-pic > .hero {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+[data-theme="day"] .pic {
+  margin: 9px 9px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+[data-theme="night"] .pic {
+  margin: 9px 9px 0;
+  border-radius: calc(var(--radius-card) - 4px) calc(var(--radius-card) - 4px) 0 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.postmark {
+  position: absolute;
+  right: 6px;
+  bottom: 10px;
+  width: 84px;
+  height: 84px;
+  transform: rotate(-12deg);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.copy {
+  flex: none;
+  padding: 12px 18px 16px;
+}
+
+.copy h2 {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.copy p {
+  margin: 6px 0 0;
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+
+/* 快捷问题：日间是索引卡，夜间是一扇扇高窗。两版盒子一样大 */
+.quick {
+  flex: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.chip {
+  position: relative;
+  min-height: 52px;
+  padding: 9px 10px 9px 28px;
+  text-align: left;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-chip);
+  overflow-wrap: anywhere;
+  transition: transform var(--dur) var(--ease), background-color var(--dur) var(--ease);
+}
+
+.chip::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 8px;
+  height: 14px;
+  margin-top: -7px;
+}
+
+[data-theme="day"] .chip {
+  border-top: 1px solid var(--accent);
+  box-shadow: inset 0 1px 0 var(--accent), 2px 2px 0 color-mix(in srgb, var(--ink) 12%, transparent);
+}
+
+[data-theme="day"] .chip::before {
+  height: 8px;
+  margin-top: -4px;
+  border: 1px solid var(--accent);
+  transform: rotate(45deg);
+}
+
+[data-theme="day"] .chip:active {
+  transform: translate(1px, 1px);
+}
+
+[data-theme="night"] .chip::before {
+  border-radius: 4px 4px 1px 1px;
+  background: linear-gradient(var(--ornament), var(--accent));
+  box-shadow: var(--glow);
+}
+
+[data-theme="night"] .chip:active {
+  background: var(--surface-2);
+}
+
+/* ---------- 对话 ---------- */
+.thread {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.thread:empty {
+  display: none;
+}
+
+.msg {
+  max-width: 88%;
+  min-width: 0;
+}
+
+.bubble {
+  padding: 10px 14px;
+  overflow-wrap: anywhere;
+}
+
+.guest {
+  align-self: flex-end;
+  max-width: 80%;
+}
+
+.guest .bubble {
+  background: var(--guest-bg);
+  color: var(--guest-ink);
+  border-radius: 14px 14px 3px 14px;
+}
+
+.bot {
+  align-self: flex-start;
+  max-width: 94%;
+}
+
+.bot .bubble {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 3px var(--radius-card) var(--radius-card) var(--radius-card);
+}
+
+[data-theme="day"] .bot .bubble {
+  outline: 1px solid var(--line-strong);
+  outline-offset: -4px;
+  padding: 12px 15px;
+}
+
+[data-theme="night"] .bot .bubble {
+  padding: 12px 15px;
+}
+
+.para {
+  margin: 0;
+}
+
+.para--gap {
+  margin-top: 10px;
+}
+
+sup.ref {
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0 3px;
+  font-size: 10.5px;
+  line-height: 15px;
+  vertical-align: 4px;
+  font-weight: 700;
+  font-family: var(--font-type);
+  color: var(--accent);
+  border-radius: 3px;
+}
+
+[data-theme="night"] sup.ref {
+  background: var(--source);
+  color: var(--on-source);
+  font-family: var(--font-body);
+}
+
+/* 依据行 */
+.basis {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.basis-text {
+  min-width: 0;
+}
+
+.tag {
+  gap: 4px;
+  font-weight: 700;
+}
+
+.tag::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+}
+
+.tag--public::before {
+  background: var(--public);
+}
+
+[data-theme="night"] .tag--public::before {
+  border-radius: 50%;
+}
+
+[data-theme="night"] .tag--public {
+  background: color-mix(in srgb, var(--public) 14%, transparent);
+}
+
+.tag--sample::before {
+  border: 1px solid var(--sample);
+  transform: rotate(45deg);
+}
+
+[data-theme="day"] .tag--sample {
+  transform: rotate(-2deg);
+}
+
+.tag--source::before {
+  display: none;
+}
+
+/* 出处：日间是档案索引卡，夜间是深色小面板 */
+.sources {
+  position: relative;
+  margin-top: 12px;
+  padding: 6px 12px 6px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  border: 1px solid var(--line);
+}
+
+[data-theme="day"] .sources {
+  background: var(--bg);
+  border-top: 2px solid var(--accent);
+  padding-top: 5px;
+}
+
+[data-theme="night"] .sources {
+  background: var(--bg-deep);
+  border-radius: 10px;
+  border-top-width: 2px;
+  border-top-color: var(--line);
+  padding-top: 5px;
+}
+
+.sources-tab {
+  margin: 2px 0 4px;
+}
+
+.sources ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sources li {
+  display: flex;
+  gap: 8px;
+  padding: 5px 0;
+  border-top: 1px solid color-mix(in srgb, var(--line) 50%, transparent);
+}
+
+.sources .num {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  color: var(--accent);
+  font-family: var(--font-type);
+}
+
+[data-theme="night"] .sources .num {
+  border-radius: 9px 9px 2px 2px;
+  background: var(--source);
+  color: var(--on-source);
+  font-family: var(--font-body);
+}
+
+.sources a {
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+[data-theme="night"] .sources a {
+  color: var(--ink-2);
+}
+
+.photo {
+  margin: 12px 0 0;
+}
+
+.photo img {
+  display: block;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius-card) / 2);
+}
+
+/* 横幅：撑满气泡宽度，按原比例 */
+.photo--wide img {
+  width: 100%;
+  max-width: 440px; /* 电脑版气泡很宽，不限宽时图高超过半屏 */
+  height: auto;
+}
+
+/* 竖幅老照片：限高，按原比例不裁切，靠左 */
+.photo--tall img {
+  width: auto;
+  height: 260px;
+  object-fit: contain;
+}
+
+.photo figcaption {
+  padding: 4px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.bubble-actions {
+  margin-top: 10px;
+}
+
+/* 居中小字：隐去证件、服务结束 */
+.notice {
+  align-self: center;
+  max-width: 92%;
+  margin: -4px 0 0;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+.notice--closed {
+  margin: 0;
+  padding: 0 12px;
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+  line-height: 28px;
+}
+
+/* 状态卡：日间是行李牌，夜间是带呼吸灯的面板 */
+.status {
+  align-self: stretch;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px 11px 28px;
+  border: 1px solid var(--line);
+}
+
+.status p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+.status-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.status .status-hint {
+  margin-top: 2px;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.status-hint .tel {
+  white-space: nowrap;
+}
+
+.status .lamp,
+.status .status-bell {
+  flex: none;
+  width: 24px;
+  height: 24px;
+}
+
+[data-theme="day"] .status {
+  background: var(--bg-deep);
+  border-color: var(--ink-2);
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%);
+}
+
+[data-theme="day"] .status::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px var(--ink-2);
+}
+
+[data-theme="day"] .status .lamp {
+  display: none;
+}
+
+[data-theme="night"] .status {
+  border-radius: 12px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 12%, transparent), color-mix(in srgb, var(--accent) 2%, transparent));
+}
+
+[data-theme="night"] .status .status-bell {
+  display: none;
+}
+
+.lamp {
+  position: relative;
+}
+
+.lamp::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 12px;
+  height: 20px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(var(--ornament), var(--accent));
+  box-shadow: var(--glow);
+  animation: lamp 2.4s ease-in-out infinite;
+}
+
+.status--urgent .lamp::before {
+  background: var(--alert);
+}
+
+@keyframes lamp {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* 状态卡三态：等待（呼吸）→ 已接手（常亮）→ 已结束（熄灯、变淡） */
+.status--taken .lamp::before {
+  animation: none;
+}
+
+.status--closed,
+.status--upgraded {
+  opacity: 0.7;
+}
+
+.status--closed .lamp::before,
+.status--upgraded .lamp::before {
+  animation: none;
+  background: var(--line);
+  box-shadow: none;
+}
+
+/* 前台人工：日间是墨绿电报单，夜间是铜绿面板 */
+.staff {
+  align-self: flex-start;
+}
+
+.who {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--staff-label);
+}
+
+[data-theme="day"] .who {
+  font-family: var(--font-type);
+}
+
+.who svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.staff .bubble {
+  background: var(--staff-bg);
+  border: 1px solid var(--staff-line);
+  border-left-width: 4px;
+}
+
+[data-theme="night"] .staff .bubble {
+  border-radius: 3px 16px 16px 16px;
+}
+
+[data-theme="day"] .staff .para {
+  font-family: var(--font-type);
+}
+
+.translated {
+  margin: 6px 0 0;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.link-btn {
+  min-height: 32px;
+  padding: 0 2px;
+  background: none;
+  border: 0;
+  font-size: var(--fs-xs);
+  color: var(--staff-label);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link-btn::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  height: var(--tap);
+}
+
+.original {
+  margin: 4px 0 0;
+  padding: 6px 10px;
+  font-size: var(--fs-sm);
+  border-left: 2px solid var(--staff-line);
+  color: var(--ink-2);
+}
+
+/* 紧急卡：两版同形 */
+.urgent-card {
+  align-self: stretch;
+  padding: 14px 16px 12px;
+  background: var(--alert-bg);
+  border: 2px solid var(--alert);
+  border-radius: var(--radius-card);
+}
+
+.urgent-card h3 {
+  margin: 0 0 10px;
+  font-family: var(--font-head);
+  font-size: 20px;
+  line-height: 1.35;
+  color: var(--alert);
+}
+
+.urgent-call {
+  width: 100%;
+  min-height: 54px;
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.urgent-call svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.urgent-other {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.urgent-small {
+  color: var(--alert);
+  border-color: var(--alert);
+  background: transparent;
+  font-weight: 700;
+}
+
+.urgent-desk {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+/* ---------- 底栏 ---------- */
+.dock {
+  flex: none;
+  position: relative;
+  padding: 10px 12px calc(6px + env(safe-area-inset-bottom, 0px));
+  background: var(--dock-bg);
+}
+
+.dock::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 4px;
+}
+
+[data-theme="day"] .dock::before {
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+[data-theme="night"] .dock::before {
+  border-top: 1px solid var(--line);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.desk-btn {
+  flex: none;
+  height: var(--tap);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 12px 0 9px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.desk-btn img,
+.desk-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.desk-btn svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+[data-theme="night"] .desk-btn {
+  border-color: var(--staff-line);
+  background: var(--staff-bg);
+  color: var(--staff-label);
+}
+
+.ask {
+  flex: 1;
+  min-width: 0;
+  height: var(--tap);
+  padding: 0 12px;
+  font-size: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  color: var(--ink);
+}
+
+.ask::placeholder {
+  color: var(--ink-2);
+  font-size: var(--fs-sm);
+}
+
+[data-theme="day"] .ask {
+  border-color: transparent transparent var(--line-strong);
+  border-radius: 0;
+}
+
+.send {
+  flex: none;
+  width: var(--tap);
+  height: var(--tap);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: var(--glow);
+  border-radius: 50%;
+}
+
+[data-theme="day"] .send {
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 3px var(--accent), inset 0 0 0 4px var(--on-accent);
+}
+
+.send svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fine {
+  margin: 6px 0 0;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* ---------- 转前台确认卡 ---------- */
+.sheet-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--scrim);
+  animation: fade var(--dur) var(--ease);
+}
+
+.sheet {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 100%;
+  overflow-y: auto;
+  margin: 0;
+  padding: 20px 20px calc(16px + env(safe-area-inset-bottom, 0px));
+  box-shadow: var(--shadow);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  animation: rise var(--dur) var(--ease);
+}
+
+.sheet h2 {
+  margin: 0;
+  outline: none;
+  font-family: var(--font-head);
+  font-size: 20px;
+}
+
+.sheet-sub {
+  margin: 4px 0 12px;
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+
+.field {
+  display: block;
+  margin-top: 10px;
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+
+.field input {
+  display: block;
+  width: 100%;
+  height: var(--tap);
+  margin-top: 4px;
+  padding: 0 12px;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-btn);
+}
+
+.sheet-fine {
+  margin: 10px 0 0;
+  font-size: var(--fs-xs);
+  color: var(--ink-2);
+}
+
+.sheet-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* ---------- 轻提示 ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 120px;
+  z-index: 30;
+  max-width: calc(100% - 32px);
+  transform: translateX(-50%);
+  padding: 10px 16px;
+  font-size: var(--fs-sm);
+  color: var(--bg);
+  background: var(--ink);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow);
+  animation: fade var(--dur) var(--ease);
+}
+
+/* ---------- 动效：只有淡入和轻微位移 ---------- */
+.enter {
+  animation: rise var(--dur) var(--ease);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter,
+  .sheet,
+  .scrim,
+  .toast,
+  .lamp::before {
+    animation: none !important;
+  }
+}
+
+/* ---------- 窄屏微调 ---------- */
+@media (max-width: 360px) {
+  .title h1 {
+    font-size: 15.5px;
+  }
+
+  html[lang="en"] .title h1 {
+    font-size: 13px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .desk-btn span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* ---------- 电脑版：左侧楼图 + 住店速览，右侧对话栏 ---------- */
+@media (min-width: 900px) {
+  .top {
+    padding: 0 20px 0 24px;
+  }
+
+  .title h1 {
+    font-size: 19px;
+  }
+
+  .layout {
+    gap: 0;
+  }
+
+  .side {
+    flex: 0 0 clamp(320px, 34vw, 440px);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 0 20px 24px;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  .side-pic {
+    flex: 1;
+    min-height: 240px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-card);
+    background: var(--surface);
+  }
+
+  [data-theme="day"] .side-pic {
+    outline: 1px solid var(--line-strong);
+    outline-offset: -5px;
+  }
+
+  .side-pic > .hero {
+    inset: 9px;
+    width: calc(100% - 18px);
+    height: calc(100% - 18px);
+    border-radius: calc(var(--radius-card) - 4px);
+  }
+
+  .side-pic .postmark {
+    right: 16px;
+    bottom: 20px;
+  }
+
+  .glance {
+    flex: none;
+    padding: 16px 20px 14px;
+  }
+
+  .glance h2 {
+    margin: 0 0 8px;
+    font-family: var(--font-head);
+    font-size: var(--fs-lg);
+  }
+
+  .glance dl {
+    margin: 0;
+  }
+
+  .glance-row {
+    display: grid;
+    grid-template-columns: 5.5em 1fr;
+    gap: 8px;
+    padding: 6px 0;
+    border-top: 1px dashed var(--line);
+    font-size: var(--fs-sm);
+  }
+
+  .glance dt {
+    color: var(--ink-2);
+  }
+
+  .glance dd {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .glance-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    margin: 8px 0 0;
+    font-size: var(--fs-xs);
+    color: var(--ink-2);
+  }
+
+  .chat {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .main {
+    padding: 20px 0 20px;
+  }
+
+  .dock {
+    padding-left: 0;
+    padding-right: 0;
+    background: none;
+  }
+
+  .dock::before {
+    display: none;
+  }
+
+  .chat {
+    position: relative;
+  }
+
+  .home {
+    justify-content: center;
+  }
+
+  .ticket {
+    flex: none;
+  }
+
+  .ticket .pic {
+    display: none;
+  }
+
+  .copy {
+    padding: 20px 24px;
+  }
+
+  .copy h2 {
+    font-size: var(--fs-xl);
+  }
+
+  .quick {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .sheet-wrap {
+    align-items: center;
+  }
+
+  .sheet {
+    border-radius: var(--radius-card);
+  }
+}

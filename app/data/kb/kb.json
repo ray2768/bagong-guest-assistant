@@ -1,0 +1,1111 @@
+{
+  "version": "2026-12-18",
+  "entries": [
+    {
+      "id": "P01",
+      "type": "public",
+      "topic": "contact",
+      "zh": "巴公房子现在是「武汉风貌巴公邸酒店」（HOTEL BANOV TOWNSCAPE WUHAN），属武汉文旅集团旗下风貌公司的 FEELMORE 品牌。地址：武汉市江岸区洞庭街 73 号。前台电话 027-5932 5588，邮箱 banovhouse-wuhan@hotelbanov.com。",
+      "en": "Bagong House is now a boutique hotel, Hotel Banov Townscape Wuhan, part of the FEELMORE brand under Wuhan Culture & Tourism Group. The address is 73 Dongting Street, Jiang'an District, Wuhan. Front desk: +86 27 5932 5588; email banovhouse-wuhan@hotelbanov.com.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P02",
+      "type": "public",
+      "topic": "checkin",
+      "zh": "入住时间是 15:00 以后，退房是 12:00 以前。前台 24 小时有人，深夜到也可以办理入住。办理入住的主入住人需年满 18 岁。",
+      "en": "Check-in is from 3:00 pm and check-out is by 12:00 noon. The front desk is staffed 24 hours, so late-night arrivals are no problem. The main guest checking in must be 18 or over.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P03",
+      "type": "public",
+      "topic": "policy",
+      "zh": "入住时需要在前台交押金。押金和房费可以用手机支付（微信、支付宝等）、现金、信用卡或借记卡；押金在退房当天原路退回。押金金额请以前台为准。",
+      "en": "At check-in you'll be asked for a deposit. You can pay the deposit and your bill by mobile payment (WeChat Pay, Alipay and so on), cash, or credit or debit card. The deposit goes back to the same account on the day you check out; the front desk can confirm the amount.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P04",
+      "type": "public",
+      "topic": "breakfast",
+      "zh": "早餐是单点的，中式西式都有，不是自助。工作日（周一至周五）7:00–10:00，周末 7:00–10:30。房价不含早餐的话，按点的菜收费；含早房型以订单为准。",
+      "en": "Breakfast is à la carte rather than a buffet, with both Chinese and Western dishes. It's served 7:00–10:00 am Monday to Friday and 7:00–10:30 am at weekends. If your rate doesn't include breakfast, you pay for what you order; if it does, your booking confirmation will say so.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P05",
+      "type": "public",
+      "topic": "facility",
+      "zh": "酒店共 45 间客房，在 2 楼到 4 楼，以套房为主，有管家服务。房型有高级大床房、高级双床房（45–50 平方米）、精品套房、豪华套房、臻选套房，以及 3 间约 170 平方米的巴公套房（在小巴公穹顶之下）。",
+      "en": "There are 45 rooms on the 2nd to 4th floors, mostly suites, with butler service. Room types run from Superior King and Superior Twin rooms (45–50 m²) through several suite categories up to the three Banov Suites, about 170 m² each, under the dome of Little Bagong.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P06",
+      "type": "public",
+      "topic": "facility",
+      "zh": "所有客房都配戴森（Dyson）吹风机、可投屏的电视、金可儿床垫和 KARL LAGERFELD 洗浴用品；迷你吧有定制小罐茶、NESPRESSO 胶囊咖啡机、VOSS 矿泉水和小食；房内有 MARSHALL 音箱（臻选套房和巴公套房是 DEVIALET 音响）。",
+      "en": "Every room has a Dyson hair dryer, a TV you can cast to, a King Koil mattress and KARL LAGERFELD bath products. The minibar has tea, a Nespresso machine, VOSS water and snacks, and there's a Marshall speaker (Devialet in the top suites).",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P07",
+      "type": "public",
+      "topic": "facility",
+      "zh": "酒店没有游泳池。4 楼有 24 小时开放的健身房，有氧和力量器材都有，住店客人免费使用。",
+      "en": "There's no swimming pool, but there is a 24-hour gym on the 4th floor with cardio and weights, free for hotel guests.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P08",
+      "type": "public",
+      "topic": "facility",
+      "zh": "巴公小酒馆（Le Marchand，法语「商人」）在 1 楼，主打现代西式融合料理，有室内和户外（小巴公中庭）用餐区，对所有客人开放，也可定制私人宴会。餐厅电话 156 9717 8179。",
+      "en": "Le Marchand (French for \"the merchant\") is the bistro on the ground floor, serving modern Western fusion food indoors or out in the Little Bagong courtyard. It's open to everyone, not just hotel guests, and can host private dinners. Restaurant line: 156 9717 8179.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P09",
+      "type": "public",
+      "topic": "facility",
+      "zh": "4 楼有屋顶酒吧 1910 Bar（单一麦芽威士忌、特色调酒和小食）和屋顶花园。",
+      "en": "Up on the 4th floor you'll find the 1910 Bar, a rooftop bar with single malts, signature cocktails and small plates, and the rooftop garden.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P10",
+      "type": "public",
+      "topic": "facility",
+      "zh": "万里茶道展览馆在 1 楼大巴公中庭，讲巴诺夫兄弟和中俄万里茶道的故事。开放时间 10:00–17:00，每周一休馆；通过酒店微信公众号预约，咨询电话 027-5932 5588。",
+      "en": "The Tea Road exhibition is on the ground floor off the Big Bagong courtyard and tells the story of the Banov brothers and the old China–Russia tea route. It's open 10:00 am–5:00 pm and closed on Mondays; bookings are made through the hotel's WeChat account, or call +86 27 5932 5588.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P11",
+      "type": "public",
+      "topic": "facility",
+      "zh": "酒店设施：1 楼有大堂、约 240 平方米的大巴公中庭、巴公小酒馆、咖啡厅、万里茶道展览馆和文创、珠宝小店；4 楼有 24 小时健身房、1910 Bar、屋顶花园和一间可坐 15 人的会议室。",
+      "en": "Hotel facilities: on the ground floor, the lobby, the Big Bagong courtyard (about 240 m²), Le Marchand bistro, a café, the Tea Road exhibition and a few small shops; on the 4th floor, a 24-hour gym, the 1910 Bar, the rooftop garden and a meeting room for up to 15 people.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P12",
+      "type": "public",
+      "topic": "facility",
+      "zh": "酒店提供礼宾、行李员、叫醒、代叫车、旅游票务和送餐服务，可提供清真餐。洗衣、熨烫、干洗另外收费。前台会说英语和普通话。",
+      "en": "Services include a concierge, porters, wake-up calls, taxi booking, tour and ticket help, and room service, and halal meals are available. Laundry, pressing and dry cleaning are charged separately. Front desk staff speak English and Mandarin.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P13",
+      "type": "public",
+      "topic": "transport",
+      "zh": "酒店提供接送机服务。价格和预约方式官网没写，请联系前台安排。",
+      "en": "The hotel does offer airport transfers. Prices and booking details aren't published, so the front desk will arrange it for you.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P14",
+      "type": "public",
+      "topic": "policy",
+      "zh": "酒店暂时不能携带宠物入住；订房平台页还写明服务型动物也不能入内。",
+      "en": "Pets aren't allowed at the moment, and the booking-site listing notes that this includes service animals.",
+      "label": {
+        "zh": "酒店官网、订房平台酒店页，2026-12-18 查",
+        "en": "Hotel website and booking sites, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P15",
+      "type": "public",
+      "topic": "policy",
+      "zh": "欢迎带孩子。17 岁及以下使用现有床铺免费；1 岁及以下加婴儿床免费，所有房型都可以加婴儿床。",
+      "en": "Children are welcome. Kids 17 and under stay free using the existing beds, and a cot for babies up to one year old is free in any room type.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P16",
+      "type": "public",
+      "topic": "policy",
+      "zh": "客房不能用作婚房，也不接受婚庆、派对、聚会或商业拍摄。",
+      "en": "Rooms can't be used for weddings, parties, gatherings or commercial photo shoots.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P17",
+      "type": "public",
+      "topic": "transport",
+      "zh": "酒店在历史街区里，车辆通行受限，订房平台上也没有列出酒店停车场。开车来的话，请提前打前台电话 027-5932 5588 问清停车和进入方式。",
+      "en": "The hotel is in a historic quarter with limited vehicle access, and no hotel car park is listed. If you're driving, please call the front desk on +86 27 5932 5588 beforehand to check parking and how to get in.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P18",
+      "type": "public",
+      "topic": "facility",
+      "zh": "楼里有电梯和楼梯扶手，可以借轮椅。楼里保留了 10 座百年木楼梯，老踏板有凹凸，走楼梯时请留意脚下。",
+      "en": "There's a lift and handrails on the stairs, and wheelchairs are available to borrow. The building keeps its ten century-old wooden staircases, and some treads are worn and uneven, so please mind your step.",
+      "label": {
+        "zh": "订房平台酒店页、央视网报道，2026-12-17 查",
+        "en": "Booking-site listing and CCTV report, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P19",
+      "type": "public",
+      "topic": "wifi",
+      "zh": "公共区域 Wi-Fi 免费，行李寄存免费。",
+      "en": "Wi-Fi in the public areas is free, and so is luggage storage.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P20",
+      "type": "public",
+      "topic": "other",
+      "zh": "这栋楼很上镜，公共区域、走廊和窗边都适合拍照。据订房平台页和住客点评，入住可享一次免费旅拍（妆造另付），具体预约请问前台。",
+      "en": "The building is very photogenic: the public areas, corridors and windows all make great backdrops. According to the booking-site listing and guest reviews, a free photo session comes with your stay (styling is extra); the front desk can book it.",
+      "label": {
+        "zh": "订房平台酒店页及住客点评，2026-12-17 查",
+        "en": "Booking-site listing and guest reviews, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P21",
+      "type": "public",
+      "topic": "other",
+      "zh": "据订房平台介绍，入住时可以挑选枕头和香氛，迷你吧饮品免费。",
+      "en": "According to the booking-site listing, you can choose your pillow and room scent at check-in, and minibar drinks are complimentary.",
+      "label": {
+        "zh": "订房平台酒店页，2026-12-17 查",
+        "en": "Hotel listing on booking sites, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P22",
+      "type": "public",
+      "topic": "transport",
+      "zh": "酒店门前是步行街区，车一般开不到门口。据住客点评，到店前酒店常会打电话确认到达时间、提醒路线，工作人员会帮忙拿行李。",
+      "en": "The street outside is car-free, so taxis usually can't pull up at the door. Guests say the hotel often calls ahead to confirm your arrival time and directions, and staff will help with your luggage.",
+      "label": {
+        "zh": "订房平台酒店页及住客点评，2026-12-17 查",
+        "en": "Booking-site listing and guest reviews, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P30",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "一出门就是黎黄陂路历史街区，步行一两分钟，老洋房一栋挨一栋，适合慢慢逛。酒店所在的汉口历史风貌区是 3A 级旅游景区。",
+      "en": "Lihuangpi Road, a historic street lined with century-old Western-style buildings, is right outside, a minute or two on foot. The whole Hankou historic quarter around the hotel is a listed 3A scenic area.",
+      "label": {
+        "zh": "酒店官网、地图估算，2026-12-18 查",
+        "en": "Hotel website and map estimate, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P31",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "八七会议会址纪念馆在酒店西北侧，约 140 米，步行两三分钟。1927 年 8 月 7 日中共中央在这里召开紧急会议，楼本身是 1920 年英国人建的西式公寓。",
+      "en": "The site of the 1927 August 7th Meeting of the Communist Party is just northwest of the hotel, about 140 metres away, a two- or three-minute walk. The building itself is a 1920 British-built apartment block.",
+      "label": {
+        "zh": "酒店官网、订房平台酒店页，2026-12-18 查",
+        "en": "Hotel website and booking sites, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P32",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "酒店四周还有几处老建筑：东北侧的汉口信义公所（1924 年建成）、东南侧的健康幼儿园（邦可花园旧址）、西南侧的高氏老宅（三层红砖民居）。",
+      "en": "A few more historic buildings are right around the hotel: the old Lutheran mission building, Hankou Xinyi Gongsuo (completed 1924), to the northeast, the former Bangke Garden, now Jiankang Kindergarten, to the southeast, and the Gao family house, a three-storey red-brick home, to the southwest.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P33",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "汉口江滩在酒店东边，往长江方向步行 7–10 分钟，适合沿江散步、看夜景。中间要过沿江大道，请走斑马线或地下通道。",
+      "en": "Hankou Riverside Park (Jiangtan) is east of the hotel, a 7–10 minute walk toward the Yangtze, and lovely for a riverside stroll, especially at night. You'll cross Yanjiang Avenue on the way, so use the crossing or the underpass.",
+      "label": {
+        "zh": "地图估算（OpenStreetMap），2026-12-17 查",
+        "en": "Map estimate (OpenStreetMap), checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P34",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "江汉路步行街离酒店约 1.2 公里，往西南步行 17 分钟左右，吃饭逛街的选择最多；江汉关博物馆（老海关大楼）也在那一带。",
+      "en": "Jianghan Road Pedestrian Street is about 1.2 km southwest, roughly a 17-minute walk, and has the widest choice of food and shopping. The Hankow Customs House Museum is in the same area.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P35",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "吃饭的话：酒店 1 楼有巴公小酒馆（西式融合料理）和咖啡厅，4 楼有 1910 Bar。出门就是黎黄陂路历史文化街区，街区里引进了一些有特色的餐饮小店。想要更多选择，江汉路步行街一带（步行约 17 分钟）餐馆最多。",
+      "en": "For food, the hotel has Le Marchand (modern Western fusion) and a café on the ground floor, and the 1910 Bar on the 4th floor. Right outside, the Lihuangpi Road historic quarter has a number of independent eateries. For the widest choice, head to the Jianghan Road area, about a 17-minute walk, which has the most restaurants.",
+      "label": {
+        "zh": "酒店官网、澎湃新闻（2023-03-07，黎黄陂路历史文化街区入选国家级旅游休闲街区）、地图估算，2026-12-18 查",
+        "en": "Hotel website; The Paper (7 Mar 2023, Lihuangpi Road named a national tourism and leisure quarter); map estimate; checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P36",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "附近有一家中国银行（青岛路 9 号，往南步行约 9 分钟）。外币可以在有兑换标志的银行网点兑换，也可以用境外银行卡在 ATM 取人民币，具体以银行为准。",
+      "en": "There's a Bank of China at 9 Qingdao Road, about a 9-minute walk south. You can change foreign currency at bank branches showing an exchange sign, or withdraw yuan from ATMs with an overseas card; check with the bank for details.",
+      "label": {
+        "zh": "地图估算、文旅部外宾支付指南，2026-12-17 查",
+        "en": "Map estimate and China tourism payment guide, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P37",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "最近的大医院是武汉市中心医院南京路院区，往西南步行约 13 分钟，打车约 5 分钟。急症请直接打 120。",
+      "en": "The closest major hospital is Wuhan Central Hospital (Nanjing Road campus), about 13 minutes' walk southwest or five minutes by taxi. In an emergency, call 120 for an ambulance.",
+      "label": {
+        "zh": "地图估算（OpenStreetMap），2026-12-17 查",
+        "en": "Map estimate (OpenStreetMap), checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P38",
+      "type": "public",
+      "topic": "nearby",
+      "zh": "已知最近的便利店在江汉一路一带（往江汉路方向），约 1 公里，步行 15 分钟左右（估算），附近也可能有更近的小店。药店的位置没有可靠信息，最近的一家请问前台。",
+      "en": "The nearest convenience store we know of is around Jianghan 1st Road, toward Jianghan Road: about 1 km, roughly a 15-minute walk, though there may be smaller shops closer by. I'm afraid I don't have a pharmacy location, so please ask the front desk for the nearest one.",
+      "label": {
+        "zh": "地图估算（OpenStreetMap），2026-12-17 查",
+        "en": "Map estimate (OpenStreetMap), checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P40",
+      "type": "public",
+      "topic": "transport",
+      "zh": "最近的两个地铁站差不多远：大智路站（1 号线、6 号线）B 出口，江汉路站（2 号线、6 号线）C 出口，走过来都是约 1 公里、17 分钟左右。门口还有鄱阳街兰陵路公交站，步行 1 分钟。",
+      "en": "The two nearest metro stations are about the same distance: Dazhi Road Station (Lines 1 and 6), Exit B, and Jianghan Road Station (Lines 2 and 6), Exit C. Both are about 1 km, roughly a 17-minute walk. The Poyang St / Lanling Rd bus stop is just a minute from the door.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P41",
+      "type": "public",
+      "topic": "transport",
+      "zh": "天河机场离酒店约 27 公里，打车约 40 分钟（看路况）。坐地铁的话，机场坐 2 号线直达江汉路站，大约 50 分钟到 1 小时，再步行约 17 分钟到酒店。也可以坐城际铁路到汉口站（约 14 分钟），班次少，请先查时刻。",
+      "en": "Tianhe Airport is about 27 km away, around 40 minutes by taxi depending on traffic. By metro, Line 2 runs straight from the airport to Jianghan Road Station in about 50 minutes to an hour, then it's a 17-minute walk. There's also an intercity train between the airport and Hankou Station (about 14 minutes), but it runs less often, so check the timetable first.",
+      "label": {
+        "zh": "酒店官网、公开交通资料（地铁时长为估算），2026-12-18 查",
+        "en": "Hotel website and public transport info (metro time estimated), checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P42",
+      "type": "public",
+      "topic": "transport",
+      "zh": "开车或打车到各火车站：汉口站约 7 公里、30 分钟左右；武昌站约 9 公里、35 分钟左右；武汉站（高铁）约 18 公里、45 分钟左右，都看路况。",
+      "en": "By car or taxi: Hankou Station is about 7 km, roughly 30 minutes; Wuchang Station about 9 km, roughly 35 minutes; and Wuhan Station (the high-speed rail hub) about 18 km, roughly 45 minutes, all depending on traffic.",
+      "label": {
+        "zh": "酒店官网，2026-12-18 查",
+        "en": "Hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P43",
+      "type": "public",
+      "topic": "transport",
+      "zh": "坐地铁去火车站（时长为估算）：汉口站从江汉路站坐 2 号线，约 20 分钟；武昌站从三阳路站坐 7 号线直达，约 25 分钟；武汉站坐 2 号线到洪山广场换 4 号线，约 1 小时。出发前请用地图 App 查实时路线。",
+      "en": "By metro (times are estimates): for Hankou Station, take Line 2 from Jianghan Road, about 20 minutes; for Wuchang Station, Line 7 runs direct from Sanyang Road, about 25 minutes; for Wuhan Station, take Line 2 to Hongshan Square and change to Line 4, about an hour in all. Do check a map app for live routes before you set off.",
+      "label": {
+        "zh": "公开交通资料，时长为估算，2026-12-17 查",
+        "en": "Public transport info; times are estimates, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P44",
+      "type": "public",
+      "topic": "transport",
+      "zh": "过江可以坐轮渡：从武汉关码头到武昌中华路码头，票价 1.5 元，平时大约 20–30 分钟一班，末班大约晚上 8 点，以码头公告为准。码头离酒店步行约 19 分钟。",
+      "en": "You can cross the Yangtze by ferry, from Wuhanguan Pier to Zhonghua Road Pier in Wuchang. It's 1.5 yuan and usually runs every 20–30 minutes until about 8:00 pm; check the notices at the pier. The pier is about a 19-minute walk from the hotel.",
+      "label": {
+        "zh": "酒店官网、光明网报道，2026-12-18 查",
+        "en": "Hotel website and Guangming Online report, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P45",
+      "type": "public",
+      "topic": "transport",
+      "zh": "前台可以帮您叫车。很多司机习惯用微信或支付宝，现金也可以，建议身上带一些。回酒店时把地址「洞庭街73号 巴公房子」给司机看就行。",
+      "en": "The front desk can book a taxi for you. Many drivers prefer WeChat Pay or Alipay, but cash is fine too, so it's worth carrying some. To get back, just show the driver this address: 洞庭街73号 巴公房子.",
+      "label": {
+        "zh": "订房平台酒店页、Trip.com 出行指南，2026-12-17 查",
+        "en": "Booking-site listing and Trip.com travel guide, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P46",
+      "type": "public",
+      "topic": "other",
+      "zh": "外国客人可以下载微信或支付宝，绑定 Visa、Mastercard 等境外卡付款；建议也带点现金备用。",
+      "en": "Visitors can download WeChat or Alipay and link an overseas card such as Visa or Mastercard. It's still worth carrying a little cash as backup.",
+      "label": {
+        "zh": "文旅部外宾支付指南，2026-12-17 查",
+        "en": "China tourism payment guide, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P50",
+      "type": "public",
+      "topic": "contact",
+      "zh": "中国的紧急电话都可以免费拨打：报警 110，火警 119，急救 120，交通事故 122。酒店前台 24 小时：027-5932 5588。",
+      "en": "Emergency calls are free in China: 110 for police, 119 for fire, 120 for an ambulance and 122 for traffic accidents. The hotel front desk is on +86 27 5932 5588, 24 hours.",
+      "label": {
+        "zh": "国泰航空出行指南、酒店官网，2026-12-18 查",
+        "en": "Cathay Pacific travel guide and hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P51",
+      "type": "public",
+      "topic": "other",
+      "zh": "中国大陆电压 220V，插座有 A、C、I 三种，建议带万能转换插头；北美来的客人请确认电器支持 220V，必要时带变压器。",
+      "en": "Mainland China runs on 220V with type A, C and I sockets, so a universal adapter is handy. If you're coming from North America, check your devices can take 220V or bring a converter.",
+      "label": {
+        "zh": "国泰航空出行指南，2026-12-17 查",
+        "en": "Cathay Pacific travel guide, checked 17 Dec 2026"
+      }
+    },
+    {
+      "id": "P52",
+      "type": "public",
+      "topic": "other",
+      "zh": "自来水不建议直接喝，请喝烧开的水或瓶装水；客房迷你吧里有 VOSS 矿泉水。",
+      "en": "Tap water isn't safe to drink straight, so stick to boiled or bottled water; there's VOSS water in your minibar.",
+      "label": {
+        "zh": "Travel China Guide、酒店官网，2026-12-18 查",
+        "en": "Travel China Guide and hotel website, checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "P53",
+      "type": "public",
+      "topic": "transport",
+      "zh": "坐武汉地铁可以刷武汉通卡、在车站买单程票，或者用手机扫码进站：打开支付宝，在首页「出行」里选「武汉地铁乘车码」。车站有客服中心可以咨询。",
+      "en": "On the Wuhan Metro you can use a Wuhan Tong transit card, buy a single-journey ticket at the station, or scan in with your phone: open Alipay, go to \"出行\" (Travel) on the home screen and choose the Wuhan Metro ride code. Stations have a customer service centre if you need help.",
+      "label": {
+        "zh": "长江日报《武汉地铁票务政策调整》（光明网转载，2024-07-08）、极目新闻（2026-08-26），2026-12-18 查",
+        "en": "Changjiang Daily via Guangming Online (8 Jul 2024); Jimu News (26 Aug 2026); checked 18 Dec 2026"
+      }
+    },
+    {
+      "id": "S01",
+      "type": "sample",
+      "topic": "wifi",
+      "zh": "客房和公共区域都有免费 Wi-Fi。网络名是 Bagong-Guest，密码印在房卡套内侧。连不上可以找前台。",
+      "en": "Wi-Fi is free in the rooms and public areas. The network is \"Bagong-Guest\" and the password is printed inside your key-card sleeve. If it won't connect, the front desk can help."
+    },
+    {
+      "id": "S02",
+      "type": "sample",
+      "topic": "breakfast",
+      "zh": "早餐在 1 楼巴公小酒馆（Le Marchand）。",
+      "en": "Breakfast is served in Le Marchand, the ground-floor bistro."
+    },
+    {
+      "id": "S03",
+      "type": "sample",
+      "topic": "checkin",
+      "zh": "提前入住要看当天房态，需前台确认；房间没准备好之前，可以先把行李免费寄存在前台。",
+      "en": "Early check-in depends on availability that day and needs the front desk to confirm. If your room isn't ready, you can leave your bags at the front desk free of charge."
+    },
+    {
+      "id": "S04",
+      "type": "sample",
+      "topic": "checkin",
+      "zh": "延迟退房要看当天房态：一般可免费延到 14:00；再晚按半天房费收取。需前台确认后才算数。",
+      "en": "Late check-out depends on availability. Usually you can stay until 2:00 pm at no charge; later than that is charged at a half-day rate. It needs to be confirmed by the front desk."
+    },
+    {
+      "id": "S05",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "行李可以免费寄存在前台，入住前、退房后都可以；退房当天最晚 22:00 前取走。",
+      "en": "You can leave luggage at the front desk free of charge, before check-in or after check-out; please collect it by 10:00 pm on your departure day."
+    },
+    {
+      "id": "S06",
+      "type": "sample",
+      "topic": "checkin",
+      "zh": "深夜或凌晨到店没问题，前台 24 小时有人，房间会为您保留。方便的话请提前告诉前台预计到达时间。",
+      "en": "Arriving late at night is fine: the front desk is staffed around the clock and your room will be held. If you can, let the front desk know your expected arrival time."
+    },
+    {
+      "id": "S07",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "酒店没有供住客自助使用的洗衣机。可以用洗衣服务：上午 10:00 前送洗，当晚送回，价格见房内价目单。需要送洗请告诉前台。",
+      "en": "There's no self-service washing machine for guests, but there is a laundry service: hand it in by 10:00 am and it comes back the same evening. Prices are on the list in your room. Just let the front desk know."
+    },
+    {
+      "id": "S08",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "房内不配熨斗，可以请前台送熨斗和熨衣板到房间，也可以用酒店的熨烫服务（另收费）。",
+      "en": "Rooms don't come with an iron, but the front desk can bring an iron and board up to you, or you can use the hotel's pressing service (charged separately)."
+    },
+    {
+      "id": "S09",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "每间客房都有电热水壶，每天另有 2 瓶免费瓶装水。",
+      "en": "Every room has an electric kettle, plus two complimentary bottles of water a day."
+    },
+    {
+      "id": "S10",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "客房有保险箱。转换插头可以向前台免费借用。",
+      "en": "Rooms have an in-room safe, and you can borrow a plug adapter from the front desk free of charge."
+    },
+    {
+      "id": "S11",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "客房有独立控制的冷暖空调，开关面板在房门边，可以自己调温度。",
+      "en": "Rooms have individually controlled air conditioning and heating; the control panel is by the door, so you can set the temperature yourself."
+    },
+    {
+      "id": "S12",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "加床要看房型，价格各不相同，请向前台询价确认。",
+      "en": "Extra beds depend on the room type and prices vary, so please check with the front desk for a quote."
+    },
+    {
+      "id": "S13",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "全楼禁烟，包括客房和走廊；在室内吸烟会收取 500 元清洁费。",
+      "en": "The whole building is non-smoking, including rooms and corridors. Smoking indoors incurs a cleaning fee of 500 yuan."
+    },
+    {
+      "id": "S14",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "22:00 到次日 8:00 是安静时段，请在房间和走廊轻声。",
+      "en": "Quiet hours are 10:00 pm to 8:00 am; please keep noise down in rooms and corridors."
+    },
+    {
+      "id": "S15",
+      "type": "sample",
+      "topic": "transport",
+      "zh": "开车来的住客请提前一天打前台电话，由前台安排车辆进入街区和停放位置，住客停车免费。",
+      "en": "If you're driving, call the front desk a day ahead and they'll arrange access to the quarter and a place to park. Parking is free for hotel guests."
+    },
+    {
+      "id": "S16",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "前台可以刷境外 Visa、Mastercard，但不办理外币兑换。",
+      "en": "The front desk accepts overseas Visa and Mastercard, but doesn't exchange foreign currency."
+    },
+    {
+      "id": "S17",
+      "type": "sample",
+      "topic": "transport",
+      "zh": "接送机由前台代订专车，按实际里程计费，请至少提前 24 小时预约。",
+      "en": "Airport transfers are booked through the front desk by private car and charged by distance. Please book at least 24 hours ahead."
+    },
+    {
+      "id": "S18",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "遗失物品请联系前台，拾到的物品保留 90 天。",
+      "en": "For lost property, contact the front desk; found items are kept for 90 days."
+    },
+    {
+      "id": "S19",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "屋顶花园每天 10:00–22:00 开放；1910 Bar 每天 17:00–24:00 营业。",
+      "en": "The rooftop garden is open 10:00 am–10:00 pm daily, and the 1910 Bar from 5:00 pm to midnight."
+    },
+    {
+      "id": "S20",
+      "type": "sample",
+      "topic": "policy",
+      "zh": "可以开发票，公司抬头（需提供税号）或个人姓名抬头都可以。退房时告诉前台抬头和税号即可；退房后需要补开也可以联系前台。",
+      "en": "We can issue an invoice (fapiao), made out either to a company (with its tax ID) or to you personally. Just give the front desk the details when you check out, or contact them afterwards if you need one later."
+    },
+    {
+      "id": "S21",
+      "type": "sample",
+      "topic": "breakfast",
+      "zh": "早餐 7:00 才开始。如果更早离店，请提前一晚告诉前台，可视情况准备简单的外带早餐。",
+      "en": "Breakfast starts at 7:00 am. If you're leaving earlier, let the front desk know the evening before and they'll try to prepare a simple breakfast to go."
+    },
+    {
+      "id": "S22",
+      "type": "sample",
+      "topic": "checkin",
+      "zh": "入住登记请到前台办理，出示证件原件即可。这个助手不接收、不保存任何证件号码或证件照片，请不要在聊天里发送。",
+      "en": "Check-in is done at the front desk; just show your original passport or ID there. This assistant doesn't accept or keep any ID numbers or photos, so please don't send them in the chat."
+    },
+    {
+      "id": "S23",
+      "type": "sample",
+      "topic": "contact",
+      "zh": "找前台有三种方式：用房间电话拨 0；外线拨 027-5932 5588；或在本页点「转前台」。",
+      "en": "You can reach the front desk three ways: dial 0 from your room phone, call +86 27 5932 5588, or tap \"Front desk\" on this page."
+    },
+    {
+      "id": "S24",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "需要加毛巾、浴袍或洗漱用品，告诉前台就会送到房间。",
+      "en": "If you need extra towels, bathrobes or toiletries, just let the front desk know and they'll bring them up."
+    },
+    {
+      "id": "S25",
+      "type": "sample",
+      "topic": "other",
+      "zh": "外卖可以送到酒店前台，工作人员会帮您送到房间。",
+      "en": "Food deliveries can be left at the front desk, and staff will bring them up to your room."
+    },
+    {
+      "id": "S26",
+      "type": "sample",
+      "topic": "facility",
+      "zh": "住客参观万里茶道展览馆免费，前台可以安排工作人员讲解。",
+      "en": "Hotel guests can visit the Tea Road exhibition for free, and the front desk can arrange a guided tour."
+    },
+    {
+      "id": "S27",
+      "type": "sample",
+      "topic": "breakfast",
+      "zh": "早餐有素食菜品可选。清真餐请至少提前一天告诉前台安排。",
+      "en": "There are vegetarian dishes at breakfast. For halal meals, please let the front desk know at least a day ahead."
+    },
+    {
+      "id": "H01",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子在汉口江岸区鄱阳街、洞庭街、兰陵路和黎黄陂路的交会处，整栋楼呈三角形。",
+      "en": "Bagong House stands where Poyang Street, Dongting Street, Lanling Road and Lihuangpi Road meet in Jiang'an District, Hankou, and the whole building is laid out as a triangle.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H02",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子 1910 年建成。据新华社等报道，由俄国茶商巴诺夫兄弟建造：哥哥 J·K·巴诺夫人称「大巴公」，弟弟齐诺·巴诺夫人称「小巴公」。两人的身份和关系，史学界有争议。",
+      "en": "Bagong House was completed in 1910. According to Xinhua and other reports, it was built by the Banov (Panoff) brothers, Russian tea merchants: the elder, J. K. Banov, was known as \"Big Bagong\" and his younger brother Zino as \"Little Bagong\". Exactly who they were is still debated.",
+      "source": {
+        "title": "武汉启动“汉口历史风貌区”改造",
+        "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+        "date": "2020-11-30",
+        "publisher": "新华网"
+      }
+    },
+    {
+      "id": "H03",
+      "type": "history",
+      "topic": "history",
+      "zh": "「巴公」是当年汉口人对巴诺夫的尊称，这栋楼因主人而得名「巴公房子」。",
+      "en": "\"Bagong\" (roughly \"Lord Ba\") was the respectful name Hankou people gave Mr Banov, and the building is named after him.",
+      "source": {
+        "title": "百年巴公房子变身酒店对外开放",
+        "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+        "date": "2024-12-07",
+        "publisher": "央视网（转长江日报）"
+      }
+    },
+    {
+      "id": "H04",
+      "type": "history",
+      "topic": "history",
+      "zh": "为什么叫他「巴公」，一种说法是：因为巴诺夫是阜昌茶砖厂的老板。",
+      "en": "As for why he was called \"Bagong\", one account says it was because Banov owned the Fuchang brick-tea factory.",
+      "source": {
+        "title": "百姓摄影·巴公房子",
+        "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+        "date": "",
+        "publisher": "武汉地方志数字方志馆《百姓看武汉》（作者董玉梅等）"
+      }
+    },
+    {
+      "id": "H05",
+      "type": "history",
+      "topic": "history",
+      "zh": "另一种说法是：J·K·巴诺夫身份「显赫」，所以在汉口租界被尊称为「巴公」。",
+      "en": "Another account says J. K. Banov was simply a man of high standing, so people in the Hankou concessions called him \"Bagong\" out of respect.",
+      "source": {
+        "title": "三岔口的巴公房子",
+        "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+        "date": "2026-02-05",
+        "publisher": "中国作家网（原载长江日报）"
+      }
+    },
+    {
+      "id": "H06",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子是两座连在一起的公寓楼：靠兰陵路的叫「大巴公」，靠黎黄陂路的叫「小巴公」，中间围出一个三角形天井。原来两楼之间有隔断，修缮时按消防要求每层都打通了。",
+      "en": "It is really two joined apartment blocks: \"Big Bagong\" on the Lanling Road side and \"Little Bagong\" on the Lihuangpi Road side, wrapped around a triangular courtyard. They used to be walled off from each other; the restoration opened them up on every floor to meet fire-safety rules.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H07",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子属近代古典复兴式建筑，红砖砌成、砖木结构，立面严谨对称，有廊檐、露台、曲栏、拱券和立柱，颇具俄罗斯风格。三角形尖角处尖阁的三楼是一个僧侣帽形的厅室，被称为「俄国缠头尖」。",
+      "en": "It's in the Classical Revival style of the early 20th century: red brick on a brick-and-timber frame, with a strictly symmetrical façade, verandas, balconies, curved railings, arches and columns, and a distinctly Russian flavour. On the third floor of the pointed tower at the tip of the triangle is a room shaped like a monk's cap, nicknamed the \"Russian turban\".",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H08",
+      "type": "history",
+      "topic": "history",
+      "zh": "酒店官网介绍的建筑看点有三样：穹窿顶、石质宝瓶栏杆（都是文艺复兴时期的建筑特征）和不加粉饰的清水红砖。官网还写，巴公房子是武汉最早的高端公寓楼、汉口第一座多层公寓，也是中俄万里茶道的重要遗存；建造者是「J.K.Panoff（俗称“巴公”）」。",
+      "en": "The hotel's website points out three features: the domes, the stone baluster railings (both hallmarks of Renaissance architecture) and the bare, unplastered red brick. It also calls Bagong House Wuhan's earliest upscale apartment building, Hankou's first multi-storey apartment block and an important relic of the China–Russia Tea Road, built by \"J. K. Panoff, known as Bagong\".",
+      "source": {
+        "title": "武汉风貌巴公邸酒店官网首页",
+        "url": "http://www.hotelbanov.com/",
+        "date": "2026-12-18",
+        "publisher": "酒店官网（2026-12-18 查）"
+      }
+    },
+    {
+      "id": "H09",
+      "type": "history",
+      "topic": "history",
+      "zh": "酒店官网写：巴公房子始建于 1901 年、建成于 1910 年。",
+      "en": "The hotel's website says construction began in 1901 and finished in 1910.",
+      "source": {
+        "title": "武汉风貌巴公邸酒店官网首页",
+        "url": "http://www.hotelbanov.com/",
+        "date": "2026-12-18",
+        "publisher": "酒店官网（2026-12-18 查）"
+      }
+    },
+    {
+      "id": "H10",
+      "type": "history",
+      "topic": "history",
+      "zh": "长江日报 2022 年的报道写：巴公房子 1901 年始建，1910 年建成。",
+      "en": "A 2022 Changjiang Daily report says construction began in 1901 and was completed in 1910.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H11",
+      "type": "history",
+      "topic": "history",
+      "zh": "长江日报 2026 年的一篇文章写：巴公房子建于 1909 年（1910 年竣工），耗银 15 万两。",
+      "en": "A 2026 Changjiang Daily article says it was built from 1909 (finished in 1910) at a cost of 150,000 taels of silver.",
+      "source": {
+        "title": "三岔口的巴公房子",
+        "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+        "date": "2026-02-05",
+        "publisher": "中国作家网（原载长江日报）"
+      }
+    },
+    {
+      "id": "H12",
+      "type": "history",
+      "topic": "history",
+      "zh": "武汉地方志网站的条目写巴诺夫在 1901 年前后买下这块地皮，所以「1901」也可能是买地的年份，不一定是开工年份。该条目的配图说明提到楼上标注了建成时间。",
+      "en": "An entry on Wuhan's local-records website says Banov bought the land around 1901, so 1901 may be when the plot was bought rather than when building began. The same entry notes that the completion date is marked on the building.",
+      "source": {
+        "title": "百姓摄影·巴公房子",
+        "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+        "date": "",
+        "publisher": "武汉地方志数字方志馆《百姓看武汉》（作者董玉梅等）"
+      }
+    },
+    {
+      "id": "H13",
+      "type": "history",
+      "topic": "history",
+      "zh": "据记载，巴诺夫 1869 年来汉口做茶叶生意，1874 年同他人合资开设阜昌砖茶厂；之后买下大片土地（一说在 1896 年俄租界设立后，一说在 1901 年前后）。",
+      "en": "The story goes that Banov came to Hankou in 1869 for the tea trade and co-founded the Fuchang brick-tea factory in 1874, later buying a large plot of land (after the Russian Concession opened in 1896, by one account, or around 1901 by another).",
+      "source": {
+        "title": "三岔口的巴公房子",
+        "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+        "date": "2026-02-05",
+        "publisher": "中国作家网（原载长江日报）"
+      }
+    },
+    {
+      "id": "H14",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴诺夫的身世一直有争议：「沙皇亲戚」的说法只是传说；2025 年 8 月研究者王汗吾发文《大巴公和小巴公是兄弟吗》，甚至质疑两人是否真实存在。",
+      "en": "Banov's background is disputed. The idea that he was related to the Tsar is only legend, and in August 2025 researcher Wang Hanwu published an article asking whether \"Big Bagong\" and \"Little Bagong\" were really brothers, even questioning whether they really existed.",
+      "source": {
+        "title": "三岔口的巴公房子",
+        "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+        "date": "2026-02-05",
+        "publisher": "中国作家网（原载长江日报）"
+      }
+    },
+    {
+      "id": "H15",
+      "type": "history",
+      "topic": "history",
+      "zh": "地方志网站的条目把兄弟俩写作「巴诺夫和巴提耶夫」，和新华社写的「齐诺·巴诺夫」不一样。",
+      "en": "The local-records entry names the brothers as Banov and Batiyev, which differs from the \"Zino Banov\" given by Xinhua.",
+      "source": {
+        "title": "百姓摄影·巴公房子",
+        "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+        "date": "",
+        "publisher": "武汉地方志数字方志馆《百姓看武汉》（作者董玉梅等）"
+      }
+    },
+    {
+      "id": "H16",
+      "type": "history",
+      "topic": "history",
+      "zh": "层数说法一：楼高四层，其中三层是清水红砖墙，砖木结构共四层。",
+      "en": "On the number of floors, one report says four storeys, three of them in exposed red brick.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H17",
+      "type": "history",
+      "topic": "history",
+      "zh": "层数说法二：新华社写的是地上四层、地下一层的砖木结构建筑。",
+      "en": "Xinhua describes it as four storeys above ground plus one below.",
+      "source": {
+        "title": "武汉启动“汉口历史风貌区”改造",
+        "url": "https://www.xinhuanet.com/politics/2020-11/30/c_1126803986.htm",
+        "date": "2020-11-30",
+        "publisher": "新华网"
+      }
+    },
+    {
+      "id": "H18",
+      "type": "history",
+      "topic": "history",
+      "zh": "层数说法三：长江日报 2024 年报道写「地下一层地上三层」，但同一篇也写酒店四楼设有 1910 Bar。",
+      "en": "A 2024 report says three storeys above a basement, although the same article mentions the 1910 Bar on the fourth floor.",
+      "source": {
+        "title": "百年巴公房子变身酒店对外开放",
+        "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+        "date": "2024-12-07",
+        "publisher": "央视网（转长江日报）"
+      }
+    },
+    {
+      "id": "H19",
+      "type": "history",
+      "topic": "history",
+      "zh": "修缮设计方说，巴公房子建成之初是 29 套公寓、5 套商铺和少量单间；后来住户越来越多，被隔成了 437 间房，修缮时恢复了 29 套的原始格局。之后按酒店需要分成了现在的 45 间客房。",
+      "en": "According to the restoration architects, it originally held 29 apartments, 5 shops and a few single rooms. Over the years residents divided it into 437 rooms; the restoration brought back the original 29-unit layout, which the hotel then arranged into today's 45 guest rooms.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H20",
+      "type": "history",
+      "topic": "history",
+      "zh": "另有文章写，巴公房子原来有房间 220 间，专供各洋行的外籍员工租住。",
+      "en": "Another article says the building originally had 220 rooms, let to foreign staff of the trading houses.",
+      "source": {
+        "title": "三岔口的巴公房子",
+        "url": "https://www.chinawriter.com.cn/n1/2026/0205/c404019-40660192.html",
+        "date": "2026-02-05",
+        "publisher": "中国作家网（原载长江日报）"
+      }
+    },
+    {
+      "id": "H21",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子的清水红砖墙约 8000 平方米，大约用了 56 万块红砖；墙从下往上逐层变薄，一楼最厚约 70 厘米，四楼只有 24 厘米。",
+      "en": "There are about 8,000 square metres of exposed brick wall, roughly 560,000 bricks. The walls get thinner as they go up: about 70 cm thick on the ground floor and just 24 cm on the fourth.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H22",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子当年是出租的高级公寓，是当时汉口最大的高等公寓楼。",
+      "en": "It was built as upscale rental apartments, the largest apartment building of its kind in Hankou at the time.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H23",
+      "type": "history",
+      "topic": "history",
+      "zh": "后来巴公房子成了普通住宅，曾住过 200 多户人家；2016 年因老旧失修必须改造，住户随后腾退。",
+      "en": "Later it became ordinary housing, home to more than 200 households. By 2016 it was in poor repair and had to be restored, so the residents moved out.",
+      "source": {
+        "title": "百年巴公房子变身酒店对外开放",
+        "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+        "date": "2024-12-07",
+        "publisher": "央视网（转长江日报）"
+      }
+    },
+    {
+      "id": "H24",
+      "type": "history",
+      "topic": "history",
+      "zh": "1993 年，巴公房子被公布为武汉市首批一级优秀历史建筑。",
+      "en": "In 1993 it was named one of Wuhan's first Grade-One Outstanding Historic Buildings.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H25",
+      "type": "history",
+      "topic": "history",
+      "zh": "2019 年国家文物局把「万里茶道」列入《中国世界文化遗产预备名单》；据长江日报报道，巴公房子也在其中。",
+      "en": "In 2019 the National Cultural Heritage Administration put the Tea Road on China's World Heritage Tentative List, and according to Changjiang Daily, Bagong House is included.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H26",
+      "type": "history",
+      "topic": "history",
+      "zh": "2019 年 5 月，国家文物局把万里茶道等项目新列入《中国世界文化遗产预备名单》。",
+      "en": "In May 2019 the Tea Road was among the projects newly added to China's World Heritage Tentative List.",
+      "source": {
+        "title": "万里茶道等新列入《中国世界文化遗产预备名单》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_3516085",
+        "date": "2019-05-23",
+        "publisher": "澎湃新闻"
+      }
+    },
+    {
+      "id": "H27",
+      "type": "history",
+      "topic": "history",
+      "zh": "巴公房子是第八批湖北省文物保护单位，类别是「近现代重要史迹和代表性建筑」。湖北省文旅厅 2022 年 1 月 12 日公布这批名单（媒体多写作 2021 年列入）。",
+      "en": "Bagong House is a Hubei Provincial Cultural Heritage Site, in the eighth batch under \"important modern historic sites and representative buildings\". The provincial culture and tourism department published the list on 12 January 2022 (many news reports date it to 2021).",
+      "source": {
+        "title": "第八批湖北省文物保护单位公布，武汉这些单位上榜",
+        "url": "https://www.peopleapp.com/rmharticle/30026229482",
+        "date": "2022-01-12",
+        "publisher": "人民号·湖北省文化和旅游厅"
+      }
+    },
+    {
+      "id": "H28",
+      "type": "history",
+      "topic": "history",
+      "zh": "2024 年 3 月湖北省政府办公厅公布了保护范围：巴公房子和顺丰茶栈旧址整体保护，以两栋楼的外墙为基准向外延伸 10 米。",
+      "en": "In March 2024 the provincial government set its protection zone: Bagong House and the old Shunfeng Tea Warehouse are protected together, extending 10 metres out from both buildings' outer walls.",
+      "source": {
+        "title": "湖北省人民政府办公厅关于公布第八批湖北省文物保护单位……保护范围与建设控制地带的通知（政务公开转载）",
+        "url": "http://www.chinays.gov.cn/zwgk/grassroots/6638551/1340097.html",
+        "date": "2024-03-28",
+        "publisher": "英山县人民政府网"
+      }
+    },
+    {
+      "id": "H29",
+      "type": "history",
+      "topic": "history",
+      "zh": "2020 年 11 月 28 日，巴公房子保护性改造项目开工，总建筑面积近 1.3 万平方米，总投资 1.4 亿元；到 2021 年 10 月外立面基本完工。",
+      "en": "Restoration officially began on 28 November 2020, covering nearly 13,000 square metres of floor space with a budget of 140 million yuan. By October 2021 the façade was largely finished.",
+      "source": {
+        "title": "巴公房子改造进入收尾阶段",
+        "url": "https://hb.cri.cn/2021-10-12/397fb7a5-4995-6487-decc-ccc11e936773.html",
+        "date": "2021-10-12",
+        "publisher": "国际在线湖北"
+      }
+    },
+    {
+      "id": "H30",
+      "type": "history",
+      "topic": "history",
+      "zh": "据央视网转载的报道，80 多位工匠花了近一年手工修复外墙；原有的 10 座木楼梯都保留了下来，缺损的部件照原样补配。2023 年 5 月外立面全新亮相。",
+      "en": "According to a report carried by CCTV, more than 80 craftspeople spent nearly a year restoring the brickwork by hand, and all ten original wooden staircases were kept, with missing parts replaced to match. The restored façade was unveiled in May 2023.",
+      "source": {
+        "title": "百年巴公房子变身酒店对外开放",
+        "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+        "date": "2024-12-07",
+        "publisher": "央视网（转长江日报）"
+      }
+    },
+    {
+      "id": "H31",
+      "type": "history",
+      "topic": "history",
+      "zh": "长江日报 2022 年的报道说，修缮遵循「最小干预」原则，由中信建筑设计研究总院负责设计；文中写近百位工人用 4 个多月修完清水墙，和其他报道的人数、工期不一样。",
+      "en": "A 2022 Changjiang Daily report says the restoration followed a \"minimum intervention\" approach and was designed by CITIC Architectural Design & Research Institute. It puts the brickwork at nearly 100 workers over four-plus months, which differs from other reports.",
+      "source": {
+        "title": "巴公房子复活记",
+        "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+        "date": "2022-05-25",
+        "publisher": "长江日报（武汉市人民政府门户网站转载）"
+      }
+    },
+    {
+      "id": "H32",
+      "type": "history",
+      "topic": "history",
+      "zh": "2023 年，「巴公房子保护修缮项目」获得柏林设计奖建筑类银奖。",
+      "en": "In 2023 the Bagong House restoration won a silver award for architecture at the Berlin Design Awards.",
+      "source": {
+        "title": "央广网武汉报道（凤凰网转载）",
+        "url": "https://news.ifeng.com/c/8nqaSyLmO5X",
+        "date": "2025-10-29",
+        "publisher": "央广网（凤凰网转载）"
+      }
+    },
+    {
+      "id": "H33",
+      "type": "history",
+      "topic": "history",
+      "zh": "2024 年 12 月 5 日，114 岁的巴公房子以「武汉风貌巴公邸酒店」正式开业，由武汉文旅集团旗下的城市风貌公司运营。",
+      "en": "On 5 December 2024 the 114-year-old building reopened as a hotel, Hotel Banov Townscape Wuhan, run by the Townscape company of Wuhan Culture & Tourism Group.",
+      "source": {
+        "title": "百年巴公房子变身酒店对外开放",
+        "url": "https://local.cctv.com/2024/12/07/ARTISz6yB2Q4mo5FYusFKbsx241207.shtml",
+        "date": "2024-12-07",
+        "publisher": "央视网（转长江日报）"
+      }
+    },
+    {
+      "id": "H34",
+      "type": "history",
+      "topic": "history",
+      "zh": "改造后，曾住过 200 多户人家的空间变成了 45 间各具特色的客房，面积 45 到 170 平方米，其中 3 间巴公套房每间约 170 平方米。",
+      "en": "The space that once housed more than 200 households became 45 guest rooms, each one different, from 45 to 170 square metres, including three Banov Suites of about 170 square metres each.",
+      "source": {
+        "title": "“重生酒店”，如何焕发第二春？",
+        "url": "https://www.jiemian.com/article/12115880.html",
+        "date": "2024-12-13",
+        "publisher": "界面新闻"
+      }
+    },
+    {
+      "id": "H35",
+      "type": "history",
+      "topic": "history",
+      "zh": "武汉地方志网站一个条目说，巴公房子由广大昌营造厂营造，1912 年巴氏把楼卖给了广东银行。这两点只有这一个出处，不能当定论。",
+      "en": "One entry on Wuhan's local-records website says the builder was the Guang Da Chang construction firm and that the Banovs sold the building to the Bank of Canton in 1912. This is the only source for either point, so treat them as unconfirmed.",
+      "source": {
+        "title": "百姓摄影·巴公房子",
+        "url": "https://szfzg.wuhan.gov.cn/book/dfz/bookall/id/727/category_id/210309.html",
+        "date": "",
+        "publisher": "武汉地方志数字方志馆《百姓看武汉》（作者董玉梅等）"
+      }
+    }
+  ]
+}

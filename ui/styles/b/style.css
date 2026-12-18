@@ -1,0 +1,264 @@
+/* 风格 B「茶商旧札」 */
+:root {
+  --paper: #F3E9D2;        /* 茶纸底色 */
+  --paper-card: #FBF5E6;   /* 票据纸 */
+  --paper-deep: #E6D6B3;   /* 深一档茶纸 */
+  --ink: #3B2A1E;          /* 深茶褐，正文 */
+  --ink-soft: #6B5442;     /* 次要文字 */
+  --seal: #A8322A;         /* 朱砂印红 */
+  --pine: #2F5D4A;         /* 墨绿 */
+  --brass: #C9A252;        /* 黄铜（只做装饰） */
+  --rule: #B79F78;         /* 细线 */
+
+  --font-head: "Songti SC", "STSong", "Noto Serif CJK SC", Georgia, serif;
+  --font-body: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+  --font-type: "American Typewriter", "Courier New", monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #D9CBAA;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+.app {
+  height: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--paper);
+  background-image: url("teabrick.svg");
+  background-size: 120px 80px;
+  overflow: hidden;
+}
+
+/* 顶栏 */
+.top {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px 8px 16px;
+  border-bottom: 3px double var(--ink);
+  background: var(--paper);
+}
+.top .mark { width: 30px; height: 30px; flex: none; }
+.top h1 {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  white-space: nowrap;
+}
+.top .demo { font-size: 12px; color: var(--ink-soft); margin-left: -4px; white-space: nowrap; }
+.lang {
+  margin-left: auto;
+  min-height: 44px;
+  min-width: 64px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-type);
+  font-size: 14px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  position: relative;
+  padding: 0 10px 0 20px;
+}
+.lang::before { /* 行李牌形 */
+  content: "";
+  position: absolute;
+  inset: 8px 0;
+  border: 1px solid var(--ink);
+  border-radius: 3px 3px 3px 3px;
+  clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%);
+  background: var(--paper-card);
+  z-index: -1;
+}
+.lang::after { content: ""; position: absolute; left: 8px; top: 50%; width: 4px; height: 4px; margin-top: -2px; border-radius: 50%; border: 1px solid var(--ink); }
+.lang b { color: var(--seal); font-weight: 700; }
+.lang { isolation: isolate; }
+
+/* 中间可滚动区 */
+.main { flex: 1; min-height: 0; overflow-y: auto; padding: 16px 16px 20px; }
+
+/* 首屏：旧票据 */
+.ticket {
+  position: relative;
+  background: var(--paper-card);
+  border: 1px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: -5px;
+  padding: 14px 16px 18px;
+}
+.ticket .pic { position: relative; border-bottom: 1px dashed var(--rule); padding-bottom: 18px; }
+.ticket .pic img { display: block; width: 100%; height: auto; }
+.ticket .note { position: absolute; left: 0; bottom: 2px; font-size: 10px; color: var(--ink-soft); background: var(--paper-card); padding: 0 2px; }
+.postmark {
+  position: absolute;
+  width: 92px; height: 92px;
+  right: 4px; top: 148px;
+  transform: rotate(-12deg);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.ticket h2 {
+  font-family: var(--font-head);
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 700;
+  margin-top: 14px;
+}
+.ticket p { margin-top: 8px; color: var(--ink-soft); font-size: 14.5px; }
+
+/* 快捷问题：索引卡 */
+.quick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.quick button {
+  min-height: 52px;
+  text-align: left;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--ink);
+  background:
+    linear-gradient(var(--seal), var(--seal)) left 0 top 0 / 100% 2px no-repeat,
+    var(--paper-card);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 10px 12px 9px;
+  box-shadow: 2px 2px 0 rgba(59, 42, 30, .12);
+}
+.quick button:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 rgba(59, 42, 30, .12); }
+
+/* 底栏 */
+.dock { flex: none; background: var(--paper); border-top: 3px double var(--ink); padding: 8px 12px 6px; }
+.dock .row { display: flex; align-items: center; gap: 8px; }
+.desk {
+  flex: none;
+  min-height: 44px;
+  display: inline-flex; align-items: center; gap: 4px;
+  font: inherit; font-size: 14px; font-weight: 600;
+  color: var(--ink);
+  background: var(--paper-card);
+  border: 1px solid var(--ink);
+  border-radius: 22px;
+  padding: 0 12px 0 8px;
+}
+.desk img { width: 24px; height: 24px; }
+.ask {
+  flex: 1; min-width: 0;
+  min-height: 44px;
+  font: inherit; font-size: 15px;
+  color: var(--ink);
+  background: var(--paper-card);
+  border: 0;
+  border-bottom: 1.5px solid var(--ink);
+  border-radius: 0;
+  padding: 0 8px;
+}
+.ask::placeholder { color: var(--ink-soft); }
+.send {
+  flex: none;
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  background: var(--seal);
+  border: 0; border-radius: 4px;
+  box-shadow: inset 0 0 0 3px var(--seal), inset 0 0 0 4px #F3D9C9;
+}
+.send svg { width: 22px; height: 22px; }
+.fine { font-size: 11px; line-height: 1.5; color: var(--ink-soft); text-align: center; margin-top: 6px; text-wrap: balance; }
+
+/* 对话 */
+.thread { display: flex; flex-direction: column; gap: 14px; }
+.guest {
+  align-self: flex-end;
+  max-width: 78%;
+  background: var(--ink);
+  color: var(--paper-card);
+  padding: 9px 14px;
+  border-radius: 14px 14px 2px 14px;
+}
+.bot {
+  align-self: flex-start;
+  max-width: 94%;
+  background: var(--paper-card);
+  border: 1px solid var(--ink);
+  outline: 1px solid var(--ink);
+  outline-offset: -4px;
+  padding: 12px 14px 12px;
+  position: relative;
+}
+.who {
+  display: flex; align-items: center; gap: 6px;
+  font-family: var(--font-type); font-size: 11.5px; letter-spacing: .5px;
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+}
+.bot sup { color: var(--seal); font-family: var(--font-type); font-weight: 700; font-size: 11px; }
+
+/* 依据行 */
+.basis {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
+  margin-top: 10px; padding-top: 8px;
+  border-top: 1px dashed var(--rule);
+  font-size: 12.5px; color: var(--ink-soft);
+}
+.tag { font-size: 12px; font-weight: 700; padding: 1px 7px; line-height: 1.6; white-space: nowrap; }
+.tag.public { color: var(--pine); border: 1.5px solid var(--pine); border-radius: 2px; }
+.tag.sample { color: var(--seal); border: 1.5px dashed var(--seal); border-radius: 2px; transform: rotate(-2deg); }
+
+/* 出处：档案索引卡 */
+.index-card {
+  margin-top: 12px;
+  background: #FFFDF6;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--seal);
+  padding: 4px 12px 4px;
+  font-size: 12.5px; line-height: 1.6;
+  position: relative;
+}
+.index-card::after { /* 索引卡打孔 */
+  content: ""; position: absolute; right: 12px; top: 9px;
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--paper-card); box-shadow: inset 0 0 0 1px var(--rule);
+}
+.index-card .tab {
+  display: inline-block;
+  font-family: var(--font-type); font-size: 12px; font-weight: 700;
+  color: var(--paper-card); background: var(--seal);
+  padding: 0 8px; line-height: 20px; margin: 2px 0 5px;
+}
+.index-card ol { list-style: none; }
+.index-card li { color: var(--ink); padding: 5px 0 5px 26px; text-indent: -26px; border-top: 1px solid rgba(47, 93, 74, .25); }
+.index-card li b { display: inline-block; width: 26px; text-indent: 0; color: var(--seal); font-family: var(--font-type); }
+
+/* 状态卡：行李牌 */
+.status {
+  align-self: stretch;
+  display: flex; align-items: center; gap: 10px;
+  background: var(--paper-deep);
+  border: 1px solid var(--ink-soft);
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%);
+  padding: 10px 14px 10px 26px;
+  font-size: 13.5px; color: var(--ink);
+  position: relative;
+}
+.status::before { content: ""; position: absolute; left: 12px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--paper); box-shadow: 0 0 0 1px var(--ink-soft); }
+.status img { width: 26px; height: 26px; flex: none; }
+
+/* 前台人工：墨绿电报单 */
+.desk-reply {
+  align-self: flex-start;
+  max-width: 88%;
+  background: #EAF0E6;
+  border: 1px solid var(--pine);
+  border-left: 5px solid var(--pine);
+  padding: 9px 14px 10px;
+}
+.desk-reply .who { color: var(--pine); font-weight: 700; }

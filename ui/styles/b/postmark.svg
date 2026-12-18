@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="1910 · HANKOW 邮戳">
+<defs><path id="arcT" d="M22 60 A38 38 0 0 1 98 60"/><path id="arcB" d="M18 60 A42 42 0 0 0 102 60"/></defs>
+<g fill="none" stroke="#A8322A" opacity=".88">
+<circle cx="60" cy="60" r="54" stroke-width="2.4"/>
+<circle cx="60" cy="60" r="47" stroke-width="1"/>
+<circle cx="60" cy="60" r="27" stroke-width="1"/>
+</g>
+<g fill="#A8322A" opacity=".9" font-family="'American Typewriter','Courier New',monospace" font-weight="700">
+<text font-size="12.5" letter-spacing="2.2"><textPath href="#arcT" startOffset="50%" text-anchor="middle">HANKOW</textPath></text>
+<text font-size="9" letter-spacing="1.6"><textPath href="#arcB" startOffset="50%" text-anchor="middle">· 汉 口 ·</textPath></text>
+<text x="60" y="66" font-size="17" text-anchor="middle">1910</text>
+</g>
+<g fill="#A8322A" opacity=".9"><circle cx="20" cy="60" r="1.8"/><circle cx="100" cy="60" r="1.8"/></g>
+</svg>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>巴公房子住客助手 · 风格 C 夜色窗灯 · 对话</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <img class="mark" src="mark.svg" alt="">
+    <div class="title"><h1>巴公房子住客助手</h1><span class="demo">演示版</span></div>
+    <div class="lang" aria-label="语言切换"><span>中</span><span>EN</span></div>
+  </header>
+  <main>
+    <div class="thread">
+      <div class="msg guest"><div class="bubble">几点可以入住？几点退房？</div></div>
+
+      <div class="msg bot">
+        <div class="bubble">入住时间是 15:00 以后，退房是 12:00 以前。前台 24 小时有人，办理入住时需要交押金。
+          <div class="basis"><span class="tag tag-public">公开信息</span><span>订房平台酒店页，2026-12-17 查</span></div>
+        </div>
+      </div>
+
+      <div class="msg guest"><div class="bubble">Wi-Fi 怎么连？</div></div>
+
+      <div class="msg bot">
+        <div class="bubble">客房和公共区域都有免费 Wi-Fi。网络名是 Bagong-Guest，密码印在房卡套内侧。
+          <div class="basis"><span class="tag tag-sample">示例须知</span><span>待酒店确认</span></div>
+        </div>
+      </div>
+
+      <div class="msg guest"><div class="bubble">这栋楼有什么故事？</div></div>
+
+      <div class="msg bot">
+        <div class="bubble">巴公房子 1910 年建成，据新华社等报道，由俄国茶商巴诺夫兄弟出资建造。<sup class="ref">[1]</sup> 它是一栋红砖的三角形公寓楼，分「大巴公」和「小巴公」两座，中间围出一个三角形天井。<sup class="ref">[2]</sup>
+          <div class="sources">
+            <h3>出处</h3>
+            <ol>
+              <li><b>1</b><span>武汉启动「汉口历史风貌区」改造 · 新华网 · 2020-11-30</span></li>
+              <li><b>2</b><span>百年巴公房子变身酒店对外开放 · 央视网 · 2024-12-07</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="status" role="status"><span class="lamp" aria-hidden="true"></span><p>已通知前台，正在等待回复，一般几分钟内。</p></div>
+
+      <div class="msg human">
+        <div class="who"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17h16"/><path d="M5.5 17a6.5 6.5 0 0 1 13 0"/><path d="M12 10.5V8.5"/><path d="M10.5 8.5h3"/><path d="M3 20h18"/></svg>前台 · 人工</div>
+        <div class="bubble">您好，工程师傅 10 分钟内到您房间，请稍等。</div>
+      </div>
+    </div>
+  </main>
+  <footer class="dock">
+    <div class="row">
+      <button class="desk" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17h16"/><path d="M5.5 17a6.5 6.5 0 0 1 13 0"/><path d="M12 10.5V8.5"/><path d="M10.5 8.5h3"/><path d="M3 20h18"/></svg>转前台</button>
+      <input class="input" type="text" placeholder="问点什么…" aria-label="输入问题">
+      <button class="send" type="button" aria-label="发送"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg></button>
+    </div>
+    <p class="fine">回答由 AI 生成。住宿须知为示例，以酒店前台为准。<br>请不要在这里发送证件信息。</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,496 @@
+{
+ "hotel_coord_estimate": [
+  30.5885,
+  114.2948
+ ],
+ "facts": [
+  {
+   "id": "H01",
+   "topic": "酒店名称与运营方",
+   "claim_zh": "巴公房子现在是一家精品酒店，名叫「武汉风貌巴公邸酒店」，由武汉文化旅游集团旗下的武汉城市风貌资产管理（集团）有限公司运营，属于「风貌 FEELMORE」品牌。",
+   "claim_en": "Bagong House is now a boutique hotel called Hotel Banov Townscape Wuhan. It's run by Wuhan Townscape Asset Management Group, part of Wuhan Culture & Tourism Group, under its FEELMORE brand.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "酒店由武汉文化旅游集团有限公司旗下武汉城市风貌资产管理（集团）有限公司运营，品牌属风貌公司旗下三大酒店品牌系列的高端型酒店品牌【风貌FEELMORE】"
+    },
+    {
+     "title": "Trip.com: HOTEL BANOV TOWNSCAPE WUHAN",
+     "url": "https://au.trip.com/hotels/wuhan-hotel-detail-124576571/hotel",
+     "type": "hotel",
+     "quote": "Wuhan Townscape Asset Management Group LLC., a subsidiary of Wuhan Culture Tourism Group Co.,Ltd."
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H02",
+   "topic": "开业与客房",
+   "claim_zh": "酒店 2024 年开业，共 45 间客房，大多是套房。",
+   "claim_en": "The hotel opened in 2024 and has 45 rooms, most of them suites.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "开业：2024 客房数：45 …… 酒店客房以独具特色的套房为主"
+    },
+    {
+     "title": "China Daily HK（2026-07-10）",
+     "url": "https://www.chinadailyhk.com/article/636243",
+     "type": "media",
+     "quote": "Today, the building contains 45 guest rooms, most of them suites."
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H03",
+   "topic": "地址与电话",
+   "claim_zh": "地址：湖北省武汉市江岸区洞庭街 73 号（黎黄陂路历史街区里）。酒店电话：027-59325588。",
+   "claim_en": "The address is 73 Dongting Street, Jiang'an District, Wuhan, right in the Lihuangpi Road historic quarter. The hotel's phone number is +86 27 5932 5588.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "湖北武汉江岸区洞庭街73号 …… 电话：027-59325588"
+    },
+    {
+     "title": "Trip.com: HOTEL BANOV TOWNSCAPE WUHAN",
+     "url": "https://au.trip.com/hotels/wuhan-hotel-detail-124576571/hotel",
+     "type": "hotel",
+     "quote": "No. 73 Dongting Street, Jiang'an District, Wuhan, Hubei, China … +86-27-59325588"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H04",
+   "topic": "入住与退房时间",
+   "claim_zh": "入住时间是下午 3 点以后，退房在中午 12 点以前。前台 24 小时有人。办理入住的人需年满 18 岁。",
+   "claim_en": "Check-in is from 3 pm and check-out is by noon. The front desk is open 24 hours, and the person checking in needs to be at least 18.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "入住时间： 15:00后 | 退房时间： 12:00前 | 前台营业时间：24小时营业 | 入住办理人需年满18岁"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H05",
+   "topic": "早餐",
+   "claim_zh": "早餐是单点，中西式都有。周一到周五 7:00–10:00，周末 7:00–10:30。早餐费用按点的菜计算。",
+   "claim_en": "Breakfast is à la carte, with both Chinese and Western dishes. It's served 7 to 10 am on weekdays and 7 to 10:30 am on weekends, and you pay for what you order.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "类型：单点 | 菜品：西式、中式 | 营业时间：周一至周五07:00-10:00开放 | 周六至周日07:00-10:30开放 | 加早费用：实际价格视点餐菜品而定"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H06",
+   "topic": "押金与付款",
+   "claim_zh": "入住要交押金，可以用第三方支付（如微信、支付宝）、现金、信用卡或借记卡；退房当天原路退回。",
+   "claim_en": "A deposit is taken at check-in. You can pay it by mobile payment, cash, credit or debit card, and it goes back to the same account on the day you check out.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "需要收取押金 押金支付方式：第三方支付方式，现金，信用卡，借记卡 押金退还：退房当日押金会原路退还。"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H07",
+   "topic": "设施",
+   "claim_zh": "酒店有餐厅「巴公小酒馆（Le Marchand）」、咖啡厅、大堂吧和酒吧，24 小时健身房、屋顶花园、约 240 平方米的中庭花园，还有讲巴诺夫兄弟和万里茶道的展览馆。公共区域 Wi-Fi 免费，行李寄存免费。",
+   "claim_en": "You'll find a bistro called Le Marchand, a café, a lobby bar and a bar, plus a 24-hour gym, a rooftop garden and a courtyard garden of about 240 square metres. There's also a small exhibition on the Banov brothers and the Tea Road. Wi-Fi in public areas and luggage storage are both free.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "配套万里茶道展览馆……巴公小酒馆（Le Marchand）、近240平方米独具历史建筑美学特色的大巴公中庭花园，多功能会议室、24小时健身房及屋顶花园"
+    },
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "公用区wifi | 免费 …… 行李寄存 | 免费"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H08",
+   "topic": "其他服务",
+   "claim_zh": "酒店提供礼宾、行李员、叫醒、代叫车、旅游票务、送餐服务，可提供清真餐；洗衣、熨烫、干洗另收费。有电梯，可借轮椅。",
+   "claim_en": "Services include a concierge, porters, wake-up calls, taxi booking, tour and ticket help, and room service, and halal meals are available. Laundry, ironing and dry cleaning cost extra. There's a lift, and wheelchairs can be borrowed.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "礼宾服务 …… 专职行李员 | 叫醒服务 | 电子身份证入住 | 旅游票务服务 | 提供清真食品 | 送餐服务 …… 洗衣服务 | 收费 …… 电梯 …… 提供轮椅"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H09",
+   "topic": "宠物、儿童",
+   "claim_zh": "酒店不接待宠物（服务型动物也不行）。欢迎带孩子，17 岁及以下用现有床铺免费，1 岁及以下加婴儿床免费。",
+   "claim_en": "Pets aren't allowed, including service animals. Children are welcome: kids up to 17 stay free in existing beds, and a cot for babies up to one year old is free.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "不可携带宠物 | 服务型动物 | 不可携带服务型动物 …… 2-17岁儿童 | 使用现有床铺 | 免费 …… 1岁及以下儿童 | 加婴儿床 | 免费"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "H10",
+   "topic": "停车",
+   "claim_zh": "酒店所在街区平时车辆进不去，开车来的话请提前打电话给酒店安排。",
+   "claim_en": "Cars normally can't drive into the pedestrian streets around the hotel, so if you're driving, call the hotel ahead and they'll arrange access.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "（住客点评）酒店在汉口步行街内，平时车辆无法驶入，但住客提前联系酒店，可开门直达门口停车"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "S01",
+   "topic": "周边看点：黎黄陂路",
+   "claim_zh": "一出门就是黎黄陂路历史街区，步行 1–2 分钟，街上都是百年老洋房和咖啡馆。",
+   "claim_en": "Lihuangpi Road, a historic street lined with century-old Western-style buildings and cafés, is right on your doorstep, a minute or two on foot.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "地标: 黎黄陂路 | （310米）"
+    },
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "黎黄陂路（步行街）30.5893,114.2952；酒店估算坐标 30.5885,114.2948，直线约 100 米"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "S02",
+   "topic": "周边看点：八七会议旧址",
+   "claim_zh": "八七会议会址纪念馆离酒店约 140 米，步行 2 分钟左右。",
+   "claim_en": "The August 7th Meeting Site, a museum of modern Chinese history, is about 140 metres away, roughly a two-minute walk.",
+   "sources": [
+    {
+     "title": "Trip.com: HOTEL BANOV TOWNSCAPE WUHAN",
+     "url": "https://au.trip.com/hotels/wuhan-hotel-detail-124576571/hotel",
+     "type": "hotel",
+     "quote": "Site of the August 7 Conference: 0.14 km"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "S03",
+   "topic": "周边看点：汉口江滩",
+   "claim_zh": "汉口江滩在东边，往长江方向走约 7–10 分钟，可以沿江散步看夜景。",
+   "claim_en": "Hankou Riverside Park is to the east, about a 7-to-10-minute walk toward the Yangtze. It's a nice place for a riverside stroll, especially at night.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "地标: 汉口江滩 | （970米）"
+    },
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "汉口江滩大舞台 30.5880,114.2991，直线约 415 米（估算）"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "S04",
+   "topic": "周边看点：江汉关、江汉路步行街",
+   "claim_zh": "往西南走约 18–20 分钟，可以到江汉路步行街和江汉关博物馆（老海关大楼）。",
+   "claim_en": "Head southwest for about 18 to 20 minutes and you'll reach Jianghan Road pedestrian street and the Hankow Customs House Museum.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "地标: 江汉路步行街 | （1.4公里）"
+    },
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "江汉关博物馆 沿江大道88号 30.5787,114.2921，直线约 1.1 公里（估算）"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "S05",
+   "topic": "取现、换汇",
+   "claim_zh": "最近的银行是青岛路 9 号的中国银行，往南步行约 9 分钟。中国的商业银行网点能办理外币兑换。",
+   "claim_en": "The nearest bank is Bank of China at 9 Qingdao Road, about a 9-minute walk south. Bank branches in China can exchange foreign currency.",
+   "sources": [
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "中国银行, 9, 青岛路 30.5842,114.2925（amenity=bank），直线约 530 米（估算）"
+    },
+    {
+     "title": "travelchina.org.cn: Mobile Payment（2026-03-25）",
+     "url": "https://www.travelchina.org.cn/en/article/HvW84GBfhtM8",
+     "type": "gov",
+     "quote": "Outlets of China's commercial banks provide exchange services for small RMB notes."
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "S06",
+   "topic": "医院",
+   "claim_zh": "最近的大医院是武汉市中心医院（南京路），往西南步行约 13 分钟或打车 5 分钟。急症请直接打 120。",
+   "claim_en": "The closest major hospital is Wuhan Central Hospital on Nanjing Road, about 13 minutes on foot or five minutes by taxi. In an emergency, call 120 for an ambulance.",
+   "sources": [
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "武汉市中心医院, 南京路 30.5837,114.2896（amenity=hospital），直线约 730 米（估算）"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "S07",
+   "topic": "吃饭、便利店",
+   "claim_zh": "酒店里就有巴公小酒馆和咖啡厅；黎黄陂路一带咖啡馆、西餐多；想吃快餐和逛街，江汉路步行街一带（约 18 分钟）选择最多。",
+   "claim_en": "The hotel has its own bistro and café, and Lihuangpi Road is full of cafés and Western restaurants. For fast food and more choice, the Jianghan Road area is about an 18-minute walk.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "巴公小酒馆（Le Marchand）"
+    },
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "麦当劳 交通巷 30.5809,114.2878；可多便利店 江汉一路60附1号 30.5844,114.2855（均约 1 公里，估算）"
+    }
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "T01",
+   "topic": "最近地铁站",
+   "claim_zh": "最近的地铁站是大智路站（1 号线、6 号线换乘），步行约 15 分钟；江汉路站（2 号线、6 号线）约 18 分钟；三阳路站（1 号线、7 号线）约 25 分钟。",
+   "claim_en": "The nearest metro station is Dazhi Road on Lines 1 and 6, about 15 minutes on foot. Jianghan Road station (Lines 2 and 6) is around 18 minutes away, and Sanyang Road (Lines 1 and 7) about 25.",
+   "sources": [
+    {
+     "title": "Trip.com: HOTEL BANOV TOWNSCAPE WUHAN",
+     "url": "https://au.trip.com/hotels/wuhan-hotel-detail-124576571/hotel",
+     "type": "hotel",
+     "quote": "Metro: Dazhi Road, 1.14 km … Metro station: Jianghan Road (1.3km)"
+    },
+    {
+     "title": "维基百科：大智路站",
+     "url": "https://zh.wikipedia.org/wiki/大智路站",
+     "type": "encyclopedia",
+     "quote": "武汉轨道交通1号线、武汉轨道交通6号线；京汉大道、球场街与大智路交叉口"
+    },
+    {
+     "title": "维基百科：三阳路站",
+     "url": "https://zh.wikipedia.org/wiki/三阳路站",
+     "type": "encyclopedia",
+     "quote": "京汉大道与三阳路交叉口；1号线与7号线换乘"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "T02",
+   "topic": "去天河机场",
+   "claim_zh": "去天河机场约 27 公里：坐地铁 2 号线从江汉路站直达机场，大约 50 分钟；打车约 40 分钟（看路况）。也可以先到汉口站坐城际铁路，约 14 分钟到机场站。",
+   "claim_en": "Tianhe Airport is about 27 km away. Metro Line 2 runs straight there from Jianghan Road in roughly 50 minutes, and a taxi takes about 40 minutes depending on traffic. You can also take the intercity train from Hankou Station, which gets to the airport in about 14 minutes.",
+   "sources": [
+    {
+     "title": "Trip.com: HOTEL BANOV TOWNSCAPE WUHAN",
+     "url": "https://au.trip.com/hotels/wuhan-hotel-detail-124576571/hotel",
+     "type": "hotel",
+     "quote": "Wuhan Tianhe International Airport, 27.02 km"
+    },
+    {
+     "title": "Travel China Guide: Wuhan Tianhe International Airport",
+     "url": "https://www.travelchinaguide.com/cityguides/hubei/wuhan/airport.htm",
+     "type": "other",
+     "quote": "Take metro line 2, and arrive at T3 of Tianhe Airport … The journey to Hankou Railway Station only takes 14 minutes"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "T03",
+   "topic": "去汉口站、武汉站、武昌站",
+   "claim_zh": "汉口站：江汉路站坐 2 号线，约 20 分钟。武昌站：三阳路站坐 7 号线直达，约 25 分钟。武汉站（高铁）：坐 2 号线到洪山广场换 4 号线，约 50 分钟；打车约 30–40 分钟。出发前请用地图 App 查实时路线。",
+   "claim_en": "For Hankou Station, take Line 2 from Jianghan Road, about 20 minutes. For Wuchang Station, Line 7 runs direct from Sanyang Road in about 25 minutes. For Wuhan Station, the high-speed rail hub, take Line 2 to Hongshan Square and change to Line 4, about 50 minutes in all, or 30 to 40 minutes by taxi. Do check a map app for live routes before you set off.",
+   "sources": [
+    {
+     "title": "Travel China Guide: Wuhan Railway Station",
+     "url": "https://www.travelchinaguide.com/china-trains/wuhan-station.htm",
+     "type": "other",
+     "quote": "take metro line 4 to Hongshan Square, and then change to line 2 to Hankou station"
+    }
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "T04",
+   "topic": "轮渡",
+   "claim_zh": "过江可以坐轮渡：从汉口武汉关码头到武昌中华路码头，票价 1.5 元，大约 20 分钟一班。码头在江汉关对面江边，从酒店步行约 18 分钟。",
+   "claim_en": "You can cross the Yangtze by ferry, from Wuhanguan Pier in Hankou to Zhonghua Road Pier in Wuchang. It costs 1.5 yuan and runs about every 20 minutes. The pier is on the riverfront opposite the old Customs House, around 18 minutes' walk from the hotel.",
+   "sources": [
+    {
+     "title": "光明网转极目新闻（2026-05-02）",
+     "url": "https://m.gmw.cn/2026-05/02/content_1304441279.htm",
+     "type": "media",
+     "quote": "票价1.5元，武汉顶流回归"
+    },
+    {
+     "title": "环球网转长江日报",
+     "url": "https://china.huanqiu.com/article/3zvvoIaHiTY",
+     "type": "media",
+     "quote": "武中线 6:30 开班、20:00 收班，约 20 分钟一班（搜索摘要，原文待核）"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "T05",
+   "topic": "打车",
+   "claim_zh": "打车可以请前台帮忙叫车。司机多数只收微信或支付宝，建议提前绑好卡；把中文地址「洞庭街73号 巴公房子」给司机看最省事。",
+   "claim_en": "The front desk can call a taxi for you. Most drivers take only WeChat Pay or Alipay, so set one up with your card beforehand. Showing the driver the Chinese address, 洞庭街73号 巴公房子, is the easiest way to get here.",
+   "sources": [
+    {
+     "title": "携程酒店：武汉风貌巴公邸酒店",
+     "url": "https://hotels.ctrip.com/hotels/124576571.html",
+     "type": "hotel",
+     "quote": "叫车服务"
+    },
+    {
+     "title": "Trip.com: What Not to Do in China (2026)",
+     "url": "https://www.trip.com/guide/info/what-not-to-do-in-china.html",
+     "type": "other",
+     "quote": "Small merchants, taxis, street food vendors, and many restaurants accept only Alipay or WeChat Pay."
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "C01",
+   "topic": "去 SAIG 会场平和打包厂",
+   "claim_zh": "SAIG 会场在平和打包厂旧址（江岸区青岛路 10 号），离酒店直线约 450 米，往南步行 8–10 分钟。",
+   "claim_en": "The SAIG venue is at the former Peace Packing Factory, 10 Qingdao Road. It's about 450 metres south of the hotel as the crow flies, an 8-to-10-minute walk.",
+   "sources": [
+    {
+     "title": "去哪儿：平和打包厂旧址",
+     "url": "https://touch.travel.qunar.com/poi/20030612",
+     "type": "other",
+     "quote": "湖北省武汉市江岸区青岛路10号"
+    },
+    {
+     "title": "OpenStreetMap Nominatim 坐标查询（按直线距离×1.3、75 米/分钟估算步行）",
+     "url": "https://nominatim.openstreetmap.org/",
+     "type": "map",
+     "quote": "多牛世界（平和打包厂旧址）30.5851,114.2923，直线约 450 米（估算）"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "G01",
+   "topic": "电压与插头",
+   "claim_zh": "中国大陆电压是 220V，插座有 A、C、I 三种，建议带万能转换插头；从北美来的客人请注意电器是否支持 220V。",
+   "claim_en": "Mainland China uses 220V, with type A, C and I sockets, so a universal adapter is handy. If you're from North America, check that your devices can take 220V.",
+   "sources": [
+    {
+     "title": "Cathay Pacific: How to prepare when travelling to the Chinese Mainland",
+     "url": "https://www.cathaypacific.com/cx/en_AU/inspiration/travel/how-to-prepare-travelling-china.html",
+     "type": "other",
+     "quote": "Three types of plugs are used in the Chinese Mainland: A (the most common), C and I … the standard voltage in the Chinese Mainland is 220V"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "G02",
+   "topic": "手机支付",
+   "claim_zh": "外国客人可以下载微信或支付宝，绑定 Visa、Mastercard 等境外卡来付款；建议也带点现金备用。",
+   "claim_en": "You can download WeChat or Alipay and link a foreign card such as Visa or Mastercard. It's still a good idea to carry a little cash as backup.",
+   "sources": [
+    {
+     "title": "travelchina.org.cn: Mobile Payment（2026-03-25）",
+     "url": "https://www.travelchina.org.cn/en/article/HvW84GBfhtM8",
+     "type": "gov",
+     "quote": "Foreigners can download and install WeChat, Alipay or UnionPay apps on their mobile phones … To bind a bank card to a payment product, it must be verified by the issuer."
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "G03",
+   "topic": "紧急电话",
+   "claim_zh": "紧急电话都免费：报警 110，火警 119，急救 120，交通事故 122。",
+   "claim_en": "Emergency numbers are free to call: 110 for police, 119 for fire, 120 for an ambulance and 122 for traffic accidents.",
+   "sources": [
+    {
+     "title": "Cathay Pacific: How to prepare when travelling to the Chinese Mainland",
+     "url": "https://www.cathaypacific.com/cx/en_AU/inspiration/travel/how-to-prepare-travelling-china.html",
+     "type": "other",
+     "quote": "Police: 110 National Fire and Rescue Administration: 119 Ambulance service: 120 Traffic accidents: 122"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "G04",
+   "topic": "饮用水",
+   "claim_zh": "自来水不建议直接喝，请喝烧开的水或瓶装水。",
+   "claim_en": "It's best not to drink tap water straight. Stick to boiled or bottled water.",
+   "sources": [],
+   "confidence": "low"
+  }
+ ]
+}

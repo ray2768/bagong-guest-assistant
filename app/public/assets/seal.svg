@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 108">
+<defs>
+<path id="top" d="M23 54a31 31 0 1 1 62 0"/><path id="bottom" d="M14 54a40 40 0 0 0 80 0"/>
+<path id="wave" d="M94 38c19 6 23-6 49 1"/>
+</defs>
+<g stroke="#ffedcb" fill="none"><circle cx="54" cy="54" r="48" stroke-width="1.7"/><circle cx="54" cy="54" r="44"/><circle cx="54" cy="54" r="28"/>
+<path d="M33 63h42m-42-18h42"/><use href="#wave"/><use href="#wave" y="6"/><use href="#wave" y="12"/><use href="#wave" y="18"/><use href="#wave" y="24"/></g>
+<g fill="#ffedcb" text-anchor="middle" font-family="Georgia,serif">
+<text letter-spacing="2" font-size="10"><textPath href="#top" startOffset="50%">HANKOW</textPath></text>
+<text letter-spacing="1.9" font-size="9"><textPath href="#bottom" startOffset="50%">BAGONG HOUSE</textPath></text>
+<text x="55" y="59.3" font-size="16" letter-spacing="2">1910</text>
+<path d="M54 31l1.5 4.5L60 37l-4.5 1.5L54 43l-1.5-4.5L48 37l4.5-1.5Z"/><text x="55" y="76" font-size="8.5" letter-spacing="2">汉口</text>
+<circle r="2" cx="18" cy="51"/><circle r="2" cx="90" cy="51"/></g></svg>
